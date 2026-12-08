@@ -1,0 +1,73 @@
+{
+  "accuracy": {
+    "gpt-oss-120b|tr": {
+      "correct": 50,
+      "total": 50,
+      "invalid": 0
+    },
+    "gpt-oss-120b|en": {
+      "correct": 50,
+      "total": 50,
+      "invalid": 0
+    },
+    "gpt-oss-20b|tr": {
+      "correct": 49,
+      "total": 50,
+      "invalid": 0
+    },
+    "gpt-oss-20b|en": {
+      "correct": 50,
+      "total": 50,
+      "invalid": 0
+    },
+    "qwen3.8-27b|tr": {
+      "correct": 33,
+      "total": 50,
+      "invalid": 0
+    },
+    "qwen3.8-27b|en": {
+      "correct": 50,
+      "total": 50,
+      "invalid": 0
+    }
+  },
+  "flips": {
+    "gpt-oss-120b": {
+      "only_tr": [],
+      "only_en": []
+    },
+    "gpt-oss-20b": {
+      "only_tr": [],
+      "only_en": [
+        "S020"
+      ]
+    },
+    "qwen3.8-27b": {
+      "only_tr": [],
+      "only_en": [
+        "S012",
+        "S022",
+        "S026",
+        "S027",
+        "S028",
+        "S035",
+        "S039",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S050"
+      ]
+    }
+  },
+  "majority_baseline": {
+    "label": "north",
+    "count": 7,
+    "total": 50
+  }
+}
