@@ -18,8 +18,8 @@ from grid import DIRS, LABELS, direction_of, solve
 from render import NAMES, TR_LABEL, render_en, render_tr
 
 SEED = 2026
-HOPS = [1, 2, 3, 4, 5]   # number of relations combined
-CASES_PER_HOP = 10       # 5 x 10 = 50 base cases
+HOPS = list(range(1, 11))   # number of relations combined: 1 to 10
+CASES_PER_HOP = 5           # 10 x 5 = 50 base cases
 ROOT = Path(__file__).resolve().parent.parent
 
 

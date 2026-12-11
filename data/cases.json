@@ -156,10 +156,11 @@
   },
   {
     "id": "S006",
-    "hops": 1,
+    "hops": 2,
     "people": [
-      "Emre",
-      "Cem"
+      "Ayşe",
+      "Ece",
+      "Zeynep"
     ],
     "positions": [
       [
@@ -169,275 +170,37 @@
       [
         -1,
         1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Cem",
-        "dir": "northwest",
-        "object": "Emre"
-      }
-    ],
-    "target": "Cem",
-    "reference": "Emre",
-    "answer": "northwest",
-    "answer_tr": "kuzeybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCem, Emre'nin hemen kuzeybatısında duruyor.\n\nSoru: Cem, Emre'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCem stands immediately northwest of Emre.\n\nQuestion: In which direction is Cem from Emre?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S007",
-    "hops": 1,
-    "people": [
-      "Cem",
-      "Ayşe"
-    ],
-    "positions": [
-      [
-        0,
-        0
       ],
       [
-        1,
-        -1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ayşe",
-        "dir": "southeast",
-        "object": "Cem"
-      }
-    ],
-    "target": "Ayşe",
-    "reference": "Cem",
-    "answer": "southeast",
-    "answer_tr": "güneydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Cem'in hemen güneydoğusunda duruyor.\n\nSoru: Ayşe, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately southeast of Cem.\n\nQuestion: In which direction is Ayşe from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S008",
-    "hops": 1,
-    "people": [
-      "Elif",
-      "Mert"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        -1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Mert",
-        "dir": "southwest",
-        "object": "Elif"
-      }
-    ],
-    "target": "Mert",
-    "reference": "Elif",
-    "answer": "southwest",
-    "answer_tr": "güneybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nMert, Elif'in hemen güneybatısında duruyor.\n\nSoru: Mert, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nMert stands immediately southwest of Elif.\n\nQuestion: In which direction is Mert from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S009",
-    "hops": 1,
-    "people": [
-      "Elif",
-      "Ayşe"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        0,
-        1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ayşe",
-        "dir": "north",
-        "object": "Elif"
-      }
-    ],
-    "target": "Ayşe",
-    "reference": "Elif",
-    "answer": "north",
-    "answer_tr": "kuzey",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Elif'in hemen kuzeyinde duruyor.\n\nSoru: Ayşe, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately north of Elif.\n\nQuestion: In which direction is Ayşe from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S010",
-    "hops": 1,
-    "people": [
-      "Ali",
-      "Ece"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        0,
-        -1
+        -2,
+        2
       ]
     ],
     "facts": [
       {
         "subject": "Ece",
-        "dir": "south",
-        "object": "Ali"
-      }
-    ],
-    "target": "Ece",
-    "reference": "Ali",
-    "answer": "south",
-    "answer_tr": "güney",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Ali'nin hemen güneyinde duruyor.\n\nSoru: Ece, Ali'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately south of Ali.\n\nQuestion: In which direction is Ece from Ali?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S011",
-    "hops": 2,
-    "people": [
-      "Mert",
-      "Burak",
-      "Cem"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        0,
-        1
-      ],
-      [
-        1,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Burak",
-        "dir": "north",
-        "object": "Mert"
+        "dir": "northwest",
+        "object": "Ayşe"
       },
-      {
-        "subject": "Cem",
-        "dir": "southeast",
-        "object": "Burak"
-      }
-    ],
-    "target": "Cem",
-    "reference": "Mert",
-    "answer": "east",
-    "answer_tr": "doğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nBurak, Mert'in hemen kuzeyinde duruyor.\nCem, Burak'ın hemen güneydoğusunda duruyor.\n\nSoru: Cem, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nBurak stands immediately north of Mert.\nCem stands immediately southeast of Burak.\n\nQuestion: In which direction is Cem from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S012",
-    "hops": 2,
-    "people": [
-      "Cem",
-      "Selin",
-      "Can"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        -1
-      ],
-      [
-        -1,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Selin",
-        "dir": "southwest",
-        "object": "Cem"
-      },
-      {
-        "subject": "Can",
-        "dir": "north",
-        "object": "Selin"
-      }
-    ],
-    "target": "Can",
-    "reference": "Cem",
-    "answer": "west",
-    "answer_tr": "batı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nSelin, Cem'in hemen güneybatısında duruyor.\nCan, Selin'in hemen kuzeyinde duruyor.\n\nSoru: Can, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nSelin stands immediately southwest of Cem.\nCan stands immediately north of Selin.\n\nQuestion: In which direction is Can from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S013",
-    "hops": 2,
-    "people": [
-      "Emre",
-      "Zeynep",
-      "Selin"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        0,
-        1
-      ],
-      [
-        1,
-        1
-      ]
-    ],
-    "facts": [
       {
         "subject": "Zeynep",
-        "dir": "north",
-        "object": "Emre"
-      },
-      {
-        "subject": "Selin",
-        "dir": "east",
-        "object": "Zeynep"
+        "dir": "northwest",
+        "object": "Ece"
       }
     ],
-    "target": "Selin",
-    "reference": "Emre",
-    "answer": "northeast",
-    "answer_tr": "kuzeydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nZeynep, Emre'nin hemen kuzeyinde duruyor.\nSelin, Zeynep'in hemen doğusunda duruyor.\n\nSoru: Selin, Emre'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nZeynep stands immediately north of Emre.\nSelin stands immediately east of Zeynep.\n\nQuestion: In which direction is Selin from Emre?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "target": "Zeynep",
+    "reference": "Ayşe",
+    "answer": "northwest",
+    "answer_tr": "kuzeybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Ayşe'nin hemen kuzeybatısında duruyor.\nZeynep, Ece'nin hemen kuzeybatısında duruyor.\n\nSoru: Zeynep, Ayşe'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately northwest of Ayşe.\nZeynep stands immediately northwest of Ece.\n\nQuestion: In which direction is Zeynep from Ayşe?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S014",
+    "id": "S007",
     "hops": 2,
     "people": [
-      "Mert",
-      "Emre",
+      "Deniz",
+      "Zeynep",
       "Ali"
     ],
     "positions": [
@@ -447,121 +210,80 @@
       ],
       [
         0,
-        1
+        -1
       ],
       [
-        -1,
-        1
+        1,
+        -1
       ]
     ],
     "facts": [
       {
-        "subject": "Emre",
-        "dir": "north",
-        "object": "Mert"
+        "subject": "Zeynep",
+        "dir": "south",
+        "object": "Deniz"
       },
       {
         "subject": "Ali",
-        "dir": "west",
-        "object": "Emre"
+        "dir": "east",
+        "object": "Zeynep"
       }
     ],
     "target": "Ali",
-    "reference": "Mert",
-    "answer": "northwest",
-    "answer_tr": "kuzeybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Mert'in hemen kuzeyinde duruyor.\nAli, Emre'nin hemen batısında duruyor.\n\nSoru: Ali, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately north of Mert.\nAli stands immediately west of Emre.\n\nQuestion: In which direction is Ali from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S015",
-    "hops": 2,
-    "people": [
-      "Burak",
-      "Selin",
-      "Zeynep"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        1,
-        0
-      ],
-      [
-        1,
-        -1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Selin",
-        "dir": "east",
-        "object": "Burak"
-      },
-      {
-        "subject": "Zeynep",
-        "dir": "south",
-        "object": "Selin"
-      }
-    ],
-    "target": "Zeynep",
-    "reference": "Burak",
+    "reference": "Deniz",
     "answer": "southeast",
     "answer_tr": "güneydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nSelin, Burak'ın hemen doğusunda duruyor.\nZeynep, Selin'in hemen güneyinde duruyor.\n\nSoru: Zeynep, Burak'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nSelin stands immediately east of Burak.\nZeynep stands immediately south of Selin.\n\nQuestion: In which direction is Zeynep from Burak?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nZeynep, Deniz'in hemen güneyinde duruyor.\nAli, Zeynep'in hemen doğusunda duruyor.\n\nSoru: Ali, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nZeynep stands immediately south of Deniz.\nAli stands immediately east of Zeynep.\n\nQuestion: In which direction is Ali from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S016",
+    "id": "S008",
     "hops": 2,
     "people": [
       "Emre",
-      "Ali",
-      "Can"
+      "Ece",
+      "Mert"
     ],
     "positions": [
       [
         0,
-        0
-      ],
-      [
-        -1,
         0
       ],
       [
         -1,
         -1
+      ],
+      [
+        -2,
+        -2
       ]
     ],
     "facts": [
       {
-        "subject": "Ali",
-        "dir": "west",
+        "subject": "Ece",
+        "dir": "southwest",
         "object": "Emre"
       },
       {
-        "subject": "Can",
-        "dir": "south",
-        "object": "Ali"
+        "subject": "Mert",
+        "dir": "southwest",
+        "object": "Ece"
       }
     ],
-    "target": "Can",
+    "target": "Mert",
     "reference": "Emre",
     "answer": "southwest",
     "answer_tr": "güneybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Emre'nin hemen batısında duruyor.\nCan, Ali'nin hemen güneyinde duruyor.\n\nSoru: Can, Emre'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately west of Emre.\nCan stands immediately south of Ali.\n\nQuestion: In which direction is Can from Emre?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Emre'nin hemen güneybatısında duruyor.\nMert, Ece'nin hemen güneybatısında duruyor.\n\nSoru: Mert, Emre'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately southwest of Emre.\nMert stands immediately southwest of Ece.\n\nQuestion: In which direction is Mert from Emre?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S017",
+    "id": "S009",
     "hops": 2,
     "people": [
-      "Elif",
-      "Deniz",
-      "Zeynep"
+      "Ece",
+      "Ayşe",
+      "Ali"
     ],
     "positions": [
       [
@@ -570,213 +292,80 @@
       ],
       [
         -1,
-        1
+        0
       ],
       [
         0,
-        2
+        1
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ayşe",
+        "dir": "west",
+        "object": "Ece"
+      },
+      {
+        "subject": "Ali",
+        "dir": "northeast",
+        "object": "Ayşe"
+      }
+    ],
+    "target": "Ali",
+    "reference": "Ece",
+    "answer": "north",
+    "answer_tr": "kuzey",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Ece'nin hemen batısında duruyor.\nAli, Ayşe'nin hemen kuzeydoğusunda duruyor.\n\nSoru: Ali, Ece'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately west of Ece.\nAli stands immediately northeast of Ayşe.\n\nQuestion: In which direction is Ali from Ece?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S010",
+    "hops": 2,
+    "people": [
+      "Selin",
+      "Deniz",
+      "Ali"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        -2
       ]
     ],
     "facts": [
       {
         "subject": "Deniz",
-        "dir": "northwest",
-        "object": "Elif"
+        "dir": "southwest",
+        "object": "Selin"
       },
       {
-        "subject": "Zeynep",
-        "dir": "northeast",
+        "subject": "Ali",
+        "dir": "southeast",
         "object": "Deniz"
       }
     ],
-    "target": "Zeynep",
-    "reference": "Elif",
-    "answer": "north",
-    "answer_tr": "kuzey",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Elif'in hemen kuzeybatısında duruyor.\nZeynep, Deniz'in hemen kuzeydoğusunda duruyor.\n\nSoru: Zeynep, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately northwest of Elif.\nZeynep stands immediately northeast of Deniz.\n\nQuestion: In which direction is Zeynep from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S018",
-    "hops": 2,
-    "people": [
-      "Burak",
-      "Ayşe",
-      "Zeynep"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        1,
-        0
-      ],
-      [
-        0,
-        -1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ayşe",
-        "dir": "east",
-        "object": "Burak"
-      },
-      {
-        "subject": "Zeynep",
-        "dir": "southwest",
-        "object": "Ayşe"
-      }
-    ],
-    "target": "Zeynep",
-    "reference": "Burak",
+    "target": "Ali",
+    "reference": "Selin",
     "answer": "south",
     "answer_tr": "güney",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Burak'ın hemen doğusunda duruyor.\nZeynep, Ayşe'nin hemen güneybatısında duruyor.\n\nSoru: Zeynep, Burak'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately east of Burak.\nZeynep stands immediately southwest of Ayşe.\n\nQuestion: In which direction is Zeynep from Burak?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Selin'in hemen güneybatısında duruyor.\nAli, Deniz'in hemen güneydoğusunda duruyor.\n\nSoru: Ali, Selin'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately southwest of Selin.\nAli stands immediately southeast of Deniz.\n\nQuestion: In which direction is Ali from Selin?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S019",
-    "hops": 2,
+    "id": "S011",
+    "hops": 3,
     "people": [
-      "Mert",
       "Cem",
-      "Burak"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        1,
-        0
-      ],
-      [
-        2,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Cem",
-        "dir": "east",
-        "object": "Mert"
-      },
-      {
-        "subject": "Burak",
-        "dir": "east",
-        "object": "Cem"
-      }
-    ],
-    "target": "Burak",
-    "reference": "Mert",
-    "answer": "east",
-    "answer_tr": "doğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCem, Mert'in hemen doğusunda duruyor.\nBurak, Cem'in hemen doğusunda duruyor.\n\nSoru: Burak, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCem stands immediately east of Mert.\nBurak stands immediately east of Cem.\n\nQuestion: In which direction is Burak from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S020",
-    "hops": 2,
-    "people": [
+      "Emre",
       "Ece",
-      "Ali",
-      "Ayşe"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        0
-      ],
-      [
-        -2,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ali",
-        "dir": "west",
-        "object": "Ece"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "west",
-        "object": "Ali"
-      }
-    ],
-    "target": "Ayşe",
-    "reference": "Ece",
-    "answer": "west",
-    "answer_tr": "batı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Ece'nin hemen batısında duruyor.\nAyşe, Ali'nin hemen batısında duruyor.\n\nSoru: Ayşe, Ece'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately west of Ece.\nAyşe stands immediately west of Ali.\n\nQuestion: In which direction is Ayşe from Ece?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S021",
-    "hops": 3,
-    "people": [
-      "Burak",
-      "Zeynep",
-      "Mert",
-      "Ayşe"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        0,
-        1
-      ],
-      [
-        1,
-        2
-      ],
-      [
-        2,
-        2
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Zeynep",
-        "dir": "north",
-        "object": "Burak"
-      },
-      {
-        "subject": "Mert",
-        "dir": "northeast",
-        "object": "Zeynep"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "east",
-        "object": "Mert"
-      }
-    ],
-    "target": "Ayşe",
-    "reference": "Burak",
-    "answer": "northeast",
-    "answer_tr": "kuzeydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nZeynep, Burak'ın hemen kuzeyinde duruyor.\nMert, Zeynep'in hemen kuzeydoğusunda duruyor.\nAyşe, Mert'in hemen doğusunda duruyor.\n\nSoru: Ayşe, Burak'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nZeynep stands immediately north of Burak.\nMert stands immediately northeast of Zeynep.\nAyşe stands immediately east of Mert.\n\nQuestion: In which direction is Ayşe from Burak?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S022",
-    "hops": 3,
-    "people": [
-      "Ece",
-      "Mert",
-      "Zeynep",
       "Can"
     ],
     "positions": [
@@ -785,55 +374,8 @@
         0
       ],
       [
-        -1,
-        0
-      ],
-      [
-        -2,
-        1
-      ],
-      [
-        -1,
-        1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Mert",
-        "dir": "west",
-        "object": "Ece"
-      },
-      {
-        "subject": "Zeynep",
-        "dir": "northwest",
-        "object": "Mert"
-      },
-      {
-        "subject": "Can",
-        "dir": "east",
-        "object": "Zeynep"
-      }
-    ],
-    "target": "Can",
-    "reference": "Ece",
-    "answer": "northwest",
-    "answer_tr": "kuzeybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nMert, Ece'nin hemen batısında duruyor.\nZeynep, Mert'in hemen kuzeybatısında duruyor.\nCan, Zeynep'in hemen doğusunda duruyor.\n\nSoru: Can, Ece'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nMert stands immediately west of Ece.\nZeynep stands immediately northwest of Mert.\nCan stands immediately east of Zeynep.\n\nQuestion: In which direction is Can from Ece?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S023",
-    "hops": 3,
-    "people": [
-      "Deniz",
-      "Can",
-      "Ayşe",
-      "Cem"
-    ],
-    "positions": [
-      [
         0,
-        0
+        -1
       ],
       [
         1,
@@ -841,300 +383,92 @@
       ],
       [
         2,
-        -2
-      ],
-      [
-        3,
-        -3
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Can",
-        "dir": "southeast",
-        "object": "Deniz"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "southeast",
-        "object": "Can"
-      },
-      {
-        "subject": "Cem",
-        "dir": "southeast",
-        "object": "Ayşe"
-      }
-    ],
-    "target": "Cem",
-    "reference": "Deniz",
-    "answer": "southeast",
-    "answer_tr": "güneydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCan, Deniz'in hemen güneydoğusunda duruyor.\nAyşe, Can'ın hemen güneydoğusunda duruyor.\nCem, Ayşe'nin hemen güneydoğusunda duruyor.\n\nSoru: Cem, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCan stands immediately southeast of Deniz.\nAyşe stands immediately southeast of Can.\nCem stands immediately southeast of Ayşe.\n\nQuestion: In which direction is Cem from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S024",
-    "hops": 3,
-    "people": [
-      "Ali",
-      "Elif",
-      "Ece",
-      "Zeynep"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        0
-      ],
-      [
-        -2,
-        -1
-      ],
-      [
-        -2,
-        -2
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Elif",
-        "dir": "west",
-        "object": "Ali"
-      },
-      {
-        "subject": "Ece",
-        "dir": "southwest",
-        "object": "Elif"
-      },
-      {
-        "subject": "Zeynep",
-        "dir": "south",
-        "object": "Ece"
-      }
-    ],
-    "target": "Zeynep",
-    "reference": "Ali",
-    "answer": "southwest",
-    "answer_tr": "güneybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nElif, Ali'nin hemen batısında duruyor.\nEce, Elif'in hemen güneybatısında duruyor.\nZeynep, Ece'nin hemen güneyinde duruyor.\n\nSoru: Zeynep, Ali'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nElif stands immediately west of Ali.\nEce stands immediately southwest of Elif.\nZeynep stands immediately south of Ece.\n\nQuestion: In which direction is Zeynep from Ali?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S025",
-    "hops": 3,
-    "people": [
-      "Elif",
-      "Mert",
-      "Ece",
-      "Burak"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        0,
-        1
-      ],
-      [
-        -1,
-        2
-      ],
-      [
-        0,
-        3
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Mert",
-        "dir": "north",
-        "object": "Elif"
-      },
-      {
-        "subject": "Ece",
-        "dir": "northwest",
-        "object": "Mert"
-      },
-      {
-        "subject": "Burak",
-        "dir": "northeast",
-        "object": "Ece"
-      }
-    ],
-    "target": "Burak",
-    "reference": "Elif",
-    "answer": "north",
-    "answer_tr": "kuzey",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nMert, Elif'in hemen kuzeyinde duruyor.\nEce, Mert'in hemen kuzeybatısında duruyor.\nBurak, Ece'nin hemen kuzeydoğusunda duruyor.\n\nSoru: Burak, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nMert stands immediately north of Elif.\nEce stands immediately northwest of Mert.\nBurak stands immediately northeast of Ece.\n\nQuestion: In which direction is Burak from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S026",
-    "hops": 3,
-    "people": [
-      "Elif",
-      "Ece",
-      "Ayşe",
-      "Zeynep"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        1,
-        -1
-      ],
-      [
-        1,
-        -2
-      ],
-      [
-        0,
-        -2
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ece",
-        "dir": "southeast",
-        "object": "Elif"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "south",
-        "object": "Ece"
-      },
-      {
-        "subject": "Zeynep",
-        "dir": "west",
-        "object": "Ayşe"
-      }
-    ],
-    "target": "Zeynep",
-    "reference": "Elif",
-    "answer": "south",
-    "answer_tr": "güney",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Elif'in hemen güneydoğusunda duruyor.\nAyşe, Ece'nin hemen güneyinde duruyor.\nZeynep, Ayşe'nin hemen batısında duruyor.\n\nSoru: Zeynep, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately southeast of Elif.\nAyşe stands immediately south of Ece.\nZeynep stands immediately west of Ayşe.\n\nQuestion: In which direction is Zeynep from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S027",
-    "hops": 3,
-    "people": [
-      "Zeynep",
-      "Emre",
-      "Deniz",
-      "Ayşe"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        1,
-        -1
-      ],
-      [
-        2,
-        -1
-      ],
-      [
-        3,
         0
       ]
     ],
     "facts": [
       {
         "subject": "Emre",
-        "dir": "southeast",
-        "object": "Zeynep"
+        "dir": "south",
+        "object": "Cem"
       },
       {
-        "subject": "Deniz",
+        "subject": "Ece",
         "dir": "east",
         "object": "Emre"
       },
       {
-        "subject": "Ayşe",
+        "subject": "Can",
         "dir": "northeast",
-        "object": "Deniz"
+        "object": "Ece"
+      }
+    ],
+    "target": "Can",
+    "reference": "Cem",
+    "answer": "east",
+    "answer_tr": "doğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Cem'in hemen güneyinde duruyor.\nEce, Emre'nin hemen doğusunda duruyor.\nCan, Ece'nin hemen kuzeydoğusunda duruyor.\n\nSoru: Can, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately south of Cem.\nEce stands immediately east of Emre.\nCan stands immediately northeast of Ece.\n\nQuestion: In which direction is Can from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S012",
+    "hops": 3,
+    "people": [
+      "Zeynep",
+      "Ece",
+      "Selin",
+      "Ayşe"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -2,
+        0
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ece",
+        "dir": "west",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Selin",
+        "dir": "north",
+        "object": "Ece"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "southwest",
+        "object": "Selin"
       }
     ],
     "target": "Ayşe",
     "reference": "Zeynep",
-    "answer": "east",
-    "answer_tr": "doğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Zeynep'in hemen güneydoğusunda duruyor.\nDeniz, Emre'nin hemen doğusunda duruyor.\nAyşe, Deniz'in hemen kuzeydoğusunda duruyor.\n\nSoru: Ayşe, Zeynep'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately southeast of Zeynep.\nDeniz stands immediately east of Emre.\nAyşe stands immediately northeast of Deniz.\n\nQuestion: In which direction is Ayşe from Zeynep?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S028",
-    "hops": 3,
-    "people": [
-      "Deniz",
-      "Emre",
-      "Ayşe",
-      "Burak"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        1
-      ],
-      [
-        -2,
-        1
-      ],
-      [
-        -3,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Emre",
-        "dir": "northwest",
-        "object": "Deniz"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "west",
-        "object": "Emre"
-      },
-      {
-        "subject": "Burak",
-        "dir": "southwest",
-        "object": "Ayşe"
-      }
-    ],
-    "target": "Burak",
-    "reference": "Deniz",
     "answer": "west",
     "answer_tr": "batı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Deniz'in hemen kuzeybatısında duruyor.\nAyşe, Emre'nin hemen batısında duruyor.\nBurak, Ayşe'nin hemen güneybatısında duruyor.\n\nSoru: Burak, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately northwest of Deniz.\nAyşe stands immediately west of Emre.\nBurak stands immediately southwest of Ayşe.\n\nQuestion: In which direction is Burak from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Zeynep'in hemen batısında duruyor.\nSelin, Ece'nin hemen kuzeyinde duruyor.\nAyşe, Selin'in hemen güneybatısında duruyor.\n\nSoru: Ayşe, Zeynep'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately west of Zeynep.\nSelin stands immediately north of Ece.\nAyşe stands immediately southwest of Selin.\n\nQuestion: In which direction is Ayşe from Zeynep?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S029",
+    "id": "S013",
     "hops": 3,
     "people": [
-      "Ayşe",
-      "Can",
-      "Emre",
-      "Cem"
+      "Cem",
+      "Selin",
+      "Deniz",
+      "Ece"
     ],
     "positions": [
       [
@@ -1147,7 +481,7 @@
       ],
       [
         1,
-        2
+        1
       ],
       [
         2,
@@ -1156,36 +490,36 @@
     ],
     "facts": [
       {
-        "subject": "Can",
+        "subject": "Selin",
         "dir": "north",
-        "object": "Ayşe"
+        "object": "Cem"
       },
       {
-        "subject": "Emre",
-        "dir": "northeast",
-        "object": "Can"
-      },
-      {
-        "subject": "Cem",
+        "subject": "Deniz",
         "dir": "east",
-        "object": "Emre"
+        "object": "Selin"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northeast",
+        "object": "Deniz"
       }
     ],
-    "target": "Cem",
-    "reference": "Ayşe",
+    "target": "Ece",
+    "reference": "Cem",
     "answer": "northeast",
     "answer_tr": "kuzeydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCan, Ayşe'nin hemen kuzeyinde duruyor.\nEmre, Can'ın hemen kuzeydoğusunda duruyor.\nCem, Emre'nin hemen doğusunda duruyor.\n\nSoru: Cem, Ayşe'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCan stands immediately north of Ayşe.\nEmre stands immediately northeast of Can.\nCem stands immediately east of Emre.\n\nQuestion: In which direction is Cem from Ayşe?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nSelin, Cem'in hemen kuzeyinde duruyor.\nDeniz, Selin'in hemen doğusunda duruyor.\nEce, Deniz'in hemen kuzeydoğusunda duruyor.\n\nSoru: Ece, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nSelin stands immediately north of Cem.\nDeniz stands immediately east of Selin.\nEce stands immediately northeast of Deniz.\n\nQuestion: In which direction is Ece from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S030",
+    "id": "S014",
     "hops": 3,
     "people": [
-      "Mert",
       "Ayşe",
-      "Elif",
-      "Selin"
+      "Burak",
+      "Zeynep",
+      "Ali"
     ],
     "positions": [
       [
@@ -1194,50 +528,49 @@
       ],
       [
         -1,
-        1
+        0
       ],
       [
         -2,
-        2
+        0
       ],
       [
-        -3,
-        3
+        -1,
+        1
       ]
     ],
     "facts": [
       {
-        "subject": "Ayşe",
-        "dir": "northwest",
-        "object": "Mert"
-      },
-      {
-        "subject": "Elif",
-        "dir": "northwest",
+        "subject": "Burak",
+        "dir": "west",
         "object": "Ayşe"
       },
       {
-        "subject": "Selin",
-        "dir": "northwest",
-        "object": "Elif"
+        "subject": "Zeynep",
+        "dir": "west",
+        "object": "Burak"
+      },
+      {
+        "subject": "Ali",
+        "dir": "northeast",
+        "object": "Zeynep"
       }
     ],
-    "target": "Selin",
-    "reference": "Mert",
+    "target": "Ali",
+    "reference": "Ayşe",
     "answer": "northwest",
     "answer_tr": "kuzeybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Mert'in hemen kuzeybatısında duruyor.\nElif, Ayşe'nin hemen kuzeybatısında duruyor.\nSelin, Elif'in hemen kuzeybatısında duruyor.\n\nSoru: Selin, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately northwest of Mert.\nElif stands immediately northwest of Ayşe.\nSelin stands immediately northwest of Elif.\n\nQuestion: In which direction is Selin from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nBurak, Ayşe'nin hemen batısında duruyor.\nZeynep, Burak'ın hemen batısında duruyor.\nAli, Zeynep'in hemen kuzeydoğusunda duruyor.\n\nSoru: Ali, Ayşe'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nBurak stands immediately west of Ayşe.\nZeynep stands immediately west of Burak.\nAli stands immediately northeast of Zeynep.\n\nQuestion: In which direction is Ali from Ayşe?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S031",
-    "hops": 4,
+    "id": "S015",
+    "hops": 3,
     "people": [
-      "Can",
-      "Ayşe",
-      "Ece",
-      "Ali",
-      "Selin"
+      "Selin",
+      "Zeynep",
+      "Deniz",
+      "Ali"
     ],
     "positions": [
       [
@@ -1253,50 +586,418 @@
         -2
       ],
       [
-        2,
-        -3
-      ],
-      [
         3,
         -3
       ]
     ],
     "facts": [
       {
-        "subject": "Ayşe",
+        "subject": "Zeynep",
         "dir": "southeast",
-        "object": "Can"
+        "object": "Selin"
       },
       {
-        "subject": "Ece",
+        "subject": "Deniz",
         "dir": "southeast",
-        "object": "Ayşe"
+        "object": "Zeynep"
       },
       {
         "subject": "Ali",
-        "dir": "south",
-        "object": "Ece"
-      },
-      {
-        "subject": "Selin",
-        "dir": "east",
-        "object": "Ali"
+        "dir": "southeast",
+        "object": "Deniz"
       }
     ],
-    "target": "Selin",
-    "reference": "Can",
+    "target": "Ali",
+    "reference": "Selin",
     "answer": "southeast",
     "answer_tr": "güneydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Can'ın hemen güneydoğusunda duruyor.\nEce, Ayşe'nin hemen güneydoğusunda duruyor.\nAli, Ece'nin hemen güneyinde duruyor.\nSelin, Ali'nin hemen doğusunda duruyor.\n\nSoru: Selin, Can'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately southeast of Can.\nEce stands immediately southeast of Ayşe.\nAli stands immediately south of Ece.\nSelin stands immediately east of Ali.\n\nQuestion: In which direction is Selin from Can?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nZeynep, Selin'in hemen güneydoğusunda duruyor.\nDeniz, Zeynep'in hemen güneydoğusunda duruyor.\nAli, Deniz'in hemen güneydoğusunda duruyor.\n\nSoru: Ali, Selin'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nZeynep stands immediately southeast of Selin.\nDeniz stands immediately southeast of Zeynep.\nAli stands immediately southeast of Deniz.\n\nQuestion: In which direction is Ali from Selin?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S032",
+    "id": "S016",
+    "hops": 4,
+    "people": [
+      "Can",
+      "Selin",
+      "Burak",
+      "Emre",
+      "Cem"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -2,
+        -2
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Selin",
+        "dir": "west",
+        "object": "Can"
+      },
+      {
+        "subject": "Burak",
+        "dir": "southwest",
+        "object": "Selin"
+      },
+      {
+        "subject": "Emre",
+        "dir": "east",
+        "object": "Burak"
+      },
+      {
+        "subject": "Cem",
+        "dir": "southwest",
+        "object": "Emre"
+      }
+    ],
+    "target": "Cem",
+    "reference": "Can",
+    "answer": "southwest",
+    "answer_tr": "güneybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nSelin, Can'ın hemen batısında duruyor.\nBurak, Selin'in hemen güneybatısında duruyor.\nEmre, Burak'ın hemen doğusunda duruyor.\nCem, Emre'nin hemen güneybatısında duruyor.\n\nSoru: Cem, Can'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nSelin stands immediately west of Can.\nBurak stands immediately southwest of Selin.\nEmre stands immediately east of Burak.\nCem stands immediately southwest of Emre.\n\nQuestion: In which direction is Cem from Can?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S017",
     "hops": 4,
     "people": [
       "Deniz",
-      "Ali",
+      "Zeynep",
+      "Emre",
+      "Selin",
+      "Ali"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Zeynep",
+        "dir": "southwest",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Emre",
+        "dir": "north",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Selin",
+        "dir": "north",
+        "object": "Emre"
+      },
+      {
+        "subject": "Ali",
+        "dir": "east",
+        "object": "Selin"
+      }
+    ],
+    "target": "Ali",
+    "reference": "Deniz",
+    "answer": "north",
+    "answer_tr": "kuzey",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nZeynep, Deniz'in hemen güneybatısında duruyor.\nEmre, Zeynep'in hemen kuzeyinde duruyor.\nSelin, Emre'nin hemen kuzeyinde duruyor.\nAli, Selin'in hemen doğusunda duruyor.\n\nSoru: Ali, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nZeynep stands immediately southwest of Deniz.\nEmre stands immediately north of Zeynep.\nSelin stands immediately north of Emre.\nAli stands immediately east of Selin.\n\nQuestion: In which direction is Ali from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S018",
+    "hops": 4,
+    "people": [
+      "Burak",
+      "Deniz",
+      "Mert",
+      "Zeynep",
+      "Ece"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        0,
+        -3
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Deniz",
+        "dir": "west",
+        "object": "Burak"
+      },
+      {
+        "subject": "Mert",
+        "dir": "southeast",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "southeast",
+        "object": "Mert"
+      },
+      {
+        "subject": "Ece",
+        "dir": "southwest",
+        "object": "Zeynep"
+      }
+    ],
+    "target": "Ece",
+    "reference": "Burak",
+    "answer": "south",
+    "answer_tr": "güney",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Burak'ın hemen batısında duruyor.\nMert, Deniz'in hemen güneydoğusunda duruyor.\nZeynep, Mert'in hemen güneydoğusunda duruyor.\nEce, Zeynep'in hemen güneybatısında duruyor.\n\nSoru: Ece, Burak'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately west of Burak.\nMert stands immediately southeast of Deniz.\nZeynep stands immediately southeast of Mert.\nEce stands immediately southwest of Zeynep.\n\nQuestion: In which direction is Ece from Burak?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S019",
+    "hops": 4,
+    "people": [
+      "Ece",
+      "Can",
+      "Deniz",
       "Elif",
+      "Burak"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Can",
+        "dir": "north",
+        "object": "Ece"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "east",
+        "object": "Can"
+      },
+      {
+        "subject": "Elif",
+        "dir": "east",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Burak",
+        "dir": "southeast",
+        "object": "Elif"
+      }
+    ],
+    "target": "Burak",
+    "reference": "Ece",
+    "answer": "east",
+    "answer_tr": "doğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCan, Ece'nin hemen kuzeyinde duruyor.\nDeniz, Can'ın hemen doğusunda duruyor.\nElif, Deniz'in hemen doğusunda duruyor.\nBurak, Elif'in hemen güneydoğusunda duruyor.\n\nSoru: Burak, Ece'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCan stands immediately north of Ece.\nDeniz stands immediately east of Can.\nElif stands immediately east of Deniz.\nBurak stands immediately southeast of Elif.\n\nQuestion: In which direction is Burak from Ece?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S020",
+    "hops": 4,
+    "people": [
+      "Mert",
+      "Ali",
+      "Deniz",
+      "Selin",
+      "Ayşe"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -3,
+        -1
+      ],
+      [
+        -3,
+        0
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ali",
+        "dir": "west",
+        "object": "Mert"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southwest",
+        "object": "Ali"
+      },
+      {
+        "subject": "Selin",
+        "dir": "west",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "north",
+        "object": "Selin"
+      }
+    ],
+    "target": "Ayşe",
+    "reference": "Mert",
+    "answer": "west",
+    "answer_tr": "batı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Mert'in hemen batısında duruyor.\nDeniz, Ali'nin hemen güneybatısında duruyor.\nSelin, Deniz'in hemen batısında duruyor.\nAyşe, Selin'in hemen kuzeyinde duruyor.\n\nSoru: Ayşe, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately west of Mert.\nDeniz stands immediately southwest of Ali.\nSelin stands immediately west of Deniz.\nAyşe stands immediately north of Selin.\n\nQuestion: In which direction is Ayşe from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S021",
+    "hops": 5,
+    "people": [
+      "Zeynep",
+      "Ece",
+      "Mert",
+      "Elif",
+      "Emre",
+      "Burak"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ece",
+        "dir": "northeast",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Mert",
+        "dir": "east",
+        "object": "Ece"
+      },
+      {
+        "subject": "Elif",
+        "dir": "northeast",
+        "object": "Mert"
+      },
+      {
+        "subject": "Emre",
+        "dir": "northwest",
+        "object": "Elif"
+      },
+      {
+        "subject": "Burak",
+        "dir": "east",
+        "object": "Emre"
+      }
+    ],
+    "target": "Burak",
+    "reference": "Zeynep",
+    "answer": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Zeynep'in hemen kuzeydoğusunda duruyor.\nMert, Ece'nin hemen doğusunda duruyor.\nElif, Mert'in hemen kuzeydoğusunda duruyor.\nEmre, Elif'in hemen kuzeybatısında duruyor.\nBurak, Emre'nin hemen doğusunda duruyor.\n\nSoru: Burak, Zeynep'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately northeast of Zeynep.\nMert stands immediately east of Ece.\nElif stands immediately northeast of Mert.\nEmre stands immediately northwest of Elif.\nBurak stands immediately east of Emre.\n\nQuestion: In which direction is Burak from Zeynep?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S022",
+    "hops": 5,
+    "people": [
+      "Can",
+      "Deniz",
+      "Zeynep",
+      "Mert",
       "Cem",
       "Emre"
     ],
@@ -1306,255 +1007,7 @@
         0
       ],
       [
-        1,
-        1
-      ],
-      [
-        1,
-        0
-      ],
-      [
-        0,
-        -1
-      ],
-      [
         -1,
-        -1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ali",
-        "dir": "northeast",
-        "object": "Deniz"
-      },
-      {
-        "subject": "Elif",
-        "dir": "south",
-        "object": "Ali"
-      },
-      {
-        "subject": "Cem",
-        "dir": "southwest",
-        "object": "Elif"
-      },
-      {
-        "subject": "Emre",
-        "dir": "west",
-        "object": "Cem"
-      }
-    ],
-    "target": "Emre",
-    "reference": "Deniz",
-    "answer": "southwest",
-    "answer_tr": "güneybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Deniz'in hemen kuzeydoğusunda duruyor.\nElif, Ali'nin hemen güneyinde duruyor.\nCem, Elif'in hemen güneybatısında duruyor.\nEmre, Cem'in hemen batısında duruyor.\n\nSoru: Emre, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately northeast of Deniz.\nElif stands immediately south of Ali.\nCem stands immediately southwest of Elif.\nEmre stands immediately west of Cem.\n\nQuestion: In which direction is Emre from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S033",
-    "hops": 4,
-    "people": [
-      "Ayşe",
-      "Cem",
-      "Selin",
-      "Emre",
-      "Zeynep"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        -1
-      ],
-      [
-        0,
-        -1
-      ],
-      [
-        -1,
-        0
-      ],
-      [
-        0,
-        1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Cem",
-        "dir": "southwest",
-        "object": "Ayşe"
-      },
-      {
-        "subject": "Selin",
-        "dir": "east",
-        "object": "Cem"
-      },
-      {
-        "subject": "Emre",
-        "dir": "northwest",
-        "object": "Selin"
-      },
-      {
-        "subject": "Zeynep",
-        "dir": "northeast",
-        "object": "Emre"
-      }
-    ],
-    "target": "Zeynep",
-    "reference": "Ayşe",
-    "answer": "north",
-    "answer_tr": "kuzey",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCem, Ayşe'nin hemen güneybatısında duruyor.\nSelin, Cem'in hemen doğusunda duruyor.\nEmre, Selin'in hemen kuzeybatısında duruyor.\nZeynep, Emre'nin hemen kuzeydoğusunda duruyor.\n\nSoru: Zeynep, Ayşe'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCem stands immediately southwest of Ayşe.\nSelin stands immediately east of Cem.\nEmre stands immediately northwest of Selin.\nZeynep stands immediately northeast of Emre.\n\nQuestion: In which direction is Zeynep from Ayşe?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S034",
-    "hops": 4,
-    "people": [
-      "Ali",
-      "Mert",
-      "Ayşe",
-      "Ece",
-      "Burak"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        0
-      ],
-      [
-        0,
-        -1
-      ],
-      [
-        1,
-        -1
-      ],
-      [
-        0,
-        -2
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Mert",
-        "dir": "west",
-        "object": "Ali"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "southeast",
-        "object": "Mert"
-      },
-      {
-        "subject": "Ece",
-        "dir": "east",
-        "object": "Ayşe"
-      },
-      {
-        "subject": "Burak",
-        "dir": "southwest",
-        "object": "Ece"
-      }
-    ],
-    "target": "Burak",
-    "reference": "Ali",
-    "answer": "south",
-    "answer_tr": "güney",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nMert, Ali'nin hemen batısında duruyor.\nAyşe, Mert'in hemen güneydoğusunda duruyor.\nEce, Ayşe'nin hemen doğusunda duruyor.\nBurak, Ece'nin hemen güneybatısında duruyor.\n\nSoru: Burak, Ali'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nMert stands immediately west of Ali.\nAyşe stands immediately southeast of Mert.\nEce stands immediately east of Ayşe.\nBurak stands immediately southwest of Ece.\n\nQuestion: In which direction is Burak from Ali?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S035",
-    "hops": 4,
-    "people": [
-      "Mert",
-      "Ece",
-      "Ayşe",
-      "Can",
-      "Cem"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        1,
-        1
-      ],
-      [
-        2,
-        0
-      ],
-      [
-        3,
-        0
-      ],
-      [
-        4,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ece",
-        "dir": "northeast",
-        "object": "Mert"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "southeast",
-        "object": "Ece"
-      },
-      {
-        "subject": "Can",
-        "dir": "east",
-        "object": "Ayşe"
-      },
-      {
-        "subject": "Cem",
-        "dir": "east",
-        "object": "Can"
-      }
-    ],
-    "target": "Cem",
-    "reference": "Mert",
-    "answer": "east",
-    "answer_tr": "doğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Mert'in hemen kuzeydoğusunda duruyor.\nAyşe, Ece'nin hemen güneydoğusunda duruyor.\nCan, Ayşe'nin hemen doğusunda duruyor.\nCem, Can'ın hemen doğusunda duruyor.\n\nSoru: Cem, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately northeast of Mert.\nAyşe stands immediately southeast of Ece.\nCan stands immediately east of Ayşe.\nCem stands immediately east of Can.\n\nQuestion: In which direction is Cem from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S036",
-    "hops": 4,
-    "people": [
-      "Deniz",
-      "Ali",
-      "Can",
-      "Ece",
-      "Burak"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        1
-      ],
-      [
-        -2,
         0
       ],
       [
@@ -1563,124 +1016,10 @@
       ],
       [
         -3,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ali",
-        "dir": "northwest",
-        "object": "Deniz"
-      },
-      {
-        "subject": "Can",
-        "dir": "southwest",
-        "object": "Ali"
-      },
-      {
-        "subject": "Ece",
-        "dir": "north",
-        "object": "Can"
-      },
-      {
-        "subject": "Burak",
-        "dir": "southwest",
-        "object": "Ece"
-      }
-    ],
-    "target": "Burak",
-    "reference": "Deniz",
-    "answer": "west",
-    "answer_tr": "batı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Deniz'in hemen kuzeybatısında duruyor.\nCan, Ali'nin hemen güneybatısında duruyor.\nEce, Can'ın hemen kuzeyinde duruyor.\nBurak, Ece'nin hemen güneybatısında duruyor.\n\nSoru: Burak, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately northwest of Deniz.\nCan stands immediately southwest of Ali.\nEce stands immediately north of Can.\nBurak stands immediately southwest of Ece.\n\nQuestion: In which direction is Burak from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S037",
-    "hops": 4,
-    "people": [
-      "Ali",
-      "Deniz",
-      "Burak",
-      "Elif",
-      "Ece"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        1,
-        -1
-      ],
-      [
-        1,
-        0
-      ],
-      [
-        1,
-        1
-      ],
-      [
-        2,
-        2
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Deniz",
-        "dir": "southeast",
-        "object": "Ali"
-      },
-      {
-        "subject": "Burak",
-        "dir": "north",
-        "object": "Deniz"
-      },
-      {
-        "subject": "Elif",
-        "dir": "north",
-        "object": "Burak"
-      },
-      {
-        "subject": "Ece",
-        "dir": "northeast",
-        "object": "Elif"
-      }
-    ],
-    "target": "Ece",
-    "reference": "Ali",
-    "answer": "northeast",
-    "answer_tr": "kuzeydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Ali'nin hemen güneydoğusunda duruyor.\nBurak, Deniz'in hemen kuzeyinde duruyor.\nElif, Burak'ın hemen kuzeyinde duruyor.\nEce, Elif'in hemen kuzeydoğusunda duruyor.\n\nSoru: Ece, Ali'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately southeast of Ali.\nBurak stands immediately north of Deniz.\nElif stands immediately north of Burak.\nEce stands immediately northeast of Elif.\n\nQuestion: In which direction is Ece from Ali?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S038",
-    "hops": 4,
-    "people": [
-      "Mert",
-      "Ece",
-      "Selin",
-      "Emre",
-      "Deniz"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        1
-      ],
-      [
-        -1,
         2
       ],
       [
-        -2,
+        -4,
         2
       ],
       [
@@ -1690,42 +1029,48 @@
     ],
     "facts": [
       {
-        "subject": "Ece",
+        "subject": "Deniz",
+        "dir": "west",
+        "object": "Can"
+      },
+      {
+        "subject": "Zeynep",
         "dir": "northwest",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Mert",
+        "dir": "northwest",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Cem",
+        "dir": "west",
         "object": "Mert"
       },
       {
-        "subject": "Selin",
-        "dir": "north",
-        "object": "Ece"
-      },
-      {
         "subject": "Emre",
-        "dir": "west",
-        "object": "Selin"
-      },
-      {
-        "subject": "Deniz",
-        "dir": "northwest",
-        "object": "Emre"
+        "dir": "northeast",
+        "object": "Cem"
       }
     ],
-    "target": "Deniz",
-    "reference": "Mert",
+    "target": "Emre",
+    "reference": "Can",
     "answer": "northwest",
     "answer_tr": "kuzeybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Mert'in hemen kuzeybatısında duruyor.\nSelin, Ece'nin hemen kuzeyinde duruyor.\nEmre, Selin'in hemen batısında duruyor.\nDeniz, Emre'nin hemen kuzeybatısında duruyor.\n\nSoru: Deniz, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately northwest of Mert.\nSelin stands immediately north of Ece.\nEmre stands immediately west of Selin.\nDeniz stands immediately northwest of Emre.\n\nQuestion: In which direction is Deniz from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Can'ın hemen batısında duruyor.\nZeynep, Deniz'in hemen kuzeybatısında duruyor.\nMert, Zeynep'in hemen kuzeybatısında duruyor.\nCem, Mert'in hemen batısında duruyor.\nEmre, Cem'in hemen kuzeydoğusunda duruyor.\n\nSoru: Emre, Can'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately west of Can.\nZeynep stands immediately northwest of Deniz.\nMert stands immediately northwest of Zeynep.\nCem stands immediately west of Mert.\nEmre stands immediately northeast of Cem.\n\nQuestion: In which direction is Emre from Can?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S039",
-    "hops": 4,
+    "id": "S023",
+    "hops": 5,
     "people": [
-      "Can",
-      "Ali",
-      "Zeynep",
       "Deniz",
-      "Cem"
+      "Mert",
+      "Zeynep",
+      "Emre",
+      "Ece",
+      "Ali"
     ],
     "positions": [
       [
@@ -1737,12 +1082,16 @@
         1
       ],
       [
+        2,
+        1
+      ],
+      [
         1,
         0
       ],
       [
-        2,
-        0
+        0,
+        -1
       ],
       [
         1,
@@ -1751,42 +1100,48 @@
     ],
     "facts": [
       {
-        "subject": "Ali",
+        "subject": "Mert",
         "dir": "northeast",
-        "object": "Can"
+        "object": "Deniz"
       },
       {
         "subject": "Zeynep",
-        "dir": "south",
-        "object": "Ali"
+        "dir": "east",
+        "object": "Mert"
       },
       {
-        "subject": "Deniz",
-        "dir": "east",
+        "subject": "Emre",
+        "dir": "southwest",
         "object": "Zeynep"
       },
       {
-        "subject": "Cem",
+        "subject": "Ece",
         "dir": "southwest",
-        "object": "Deniz"
+        "object": "Emre"
+      },
+      {
+        "subject": "Ali",
+        "dir": "east",
+        "object": "Ece"
       }
     ],
-    "target": "Cem",
-    "reference": "Can",
+    "target": "Ali",
+    "reference": "Deniz",
     "answer": "southeast",
     "answer_tr": "güneydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Can'ın hemen kuzeydoğusunda duruyor.\nZeynep, Ali'nin hemen güneyinde duruyor.\nDeniz, Zeynep'in hemen doğusunda duruyor.\nCem, Deniz'in hemen güneybatısında duruyor.\n\nSoru: Cem, Can'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately northeast of Can.\nZeynep stands immediately south of Ali.\nDeniz stands immediately east of Zeynep.\nCem stands immediately southwest of Deniz.\n\nQuestion: In which direction is Cem from Can?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nMert, Deniz'in hemen kuzeydoğusunda duruyor.\nZeynep, Mert'in hemen doğusunda duruyor.\nEmre, Zeynep'in hemen güneybatısında duruyor.\nEce, Emre'nin hemen güneybatısında duruyor.\nAli, Ece'nin hemen doğusunda duruyor.\n\nSoru: Ali, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nMert stands immediately northeast of Deniz.\nZeynep stands immediately east of Mert.\nEmre stands immediately southwest of Zeynep.\nEce stands immediately southwest of Emre.\nAli stands immediately east of Ece.\n\nQuestion: In which direction is Ali from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S040",
-    "hops": 4,
+    "id": "S024",
+    "hops": 5,
     "people": [
-      "Ayşe",
-      "Zeynep",
       "Elif",
-      "Ali",
-      "Mert"
+      "Cem",
+      "Burak",
+      "Ece",
+      "Ayşe",
+      "Can"
     ],
     "positions": [
       [
@@ -1794,11 +1149,15 @@
         0
       ],
       [
-        -1,
-        0
+        1,
+        -1
       ],
       [
-        -2,
+        1,
+        -2
+      ],
+      [
+        0,
         -1
       ],
       [
@@ -1812,43 +1171,201 @@
     ],
     "facts": [
       {
-        "subject": "Zeynep",
-        "dir": "west",
-        "object": "Ayşe"
-      },
-      {
-        "subject": "Elif",
-        "dir": "southwest",
-        "object": "Zeynep"
-      },
-      {
-        "subject": "Ali",
-        "dir": "east",
+        "subject": "Cem",
+        "dir": "southeast",
         "object": "Elif"
+      },
+      {
+        "subject": "Burak",
+        "dir": "south",
+        "object": "Cem"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northwest",
+        "object": "Burak"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "west",
+        "object": "Ece"
+      },
+      {
+        "subject": "Can",
+        "dir": "southwest",
+        "object": "Ayşe"
+      }
+    ],
+    "target": "Can",
+    "reference": "Elif",
+    "answer": "southwest",
+    "answer_tr": "güneybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCem, Elif'in hemen güneydoğusunda duruyor.\nBurak, Cem'in hemen güneyinde duruyor.\nEce, Burak'ın hemen kuzeybatısında duruyor.\nAyşe, Ece'nin hemen batısında duruyor.\nCan, Ayşe'nin hemen güneybatısında duruyor.\n\nSoru: Can, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCem stands immediately southeast of Elif.\nBurak stands immediately south of Cem.\nEce stands immediately northwest of Burak.\nAyşe stands immediately west of Ece.\nCan stands immediately southwest of Ayşe.\n\nQuestion: In which direction is Can from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S025",
+    "hops": 5,
+    "people": [
+      "Selin",
+      "Ayşe",
+      "Mert",
+      "Cem",
+      "Ece",
+      "Emre"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ayşe",
+        "dir": "south",
+        "object": "Selin"
       },
       {
         "subject": "Mert",
         "dir": "southwest",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Cem",
+        "dir": "north",
+        "object": "Mert"
+      },
+      {
+        "subject": "Ece",
+        "dir": "north",
+        "object": "Cem"
+      },
+      {
+        "subject": "Emre",
+        "dir": "northeast",
+        "object": "Ece"
+      }
+    ],
+    "target": "Emre",
+    "reference": "Selin",
+    "answer": "north",
+    "answer_tr": "kuzey",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Selin'in hemen güneyinde duruyor.\nMert, Ayşe'nin hemen güneybatısında duruyor.\nCem, Mert'in hemen kuzeyinde duruyor.\nEce, Cem'in hemen kuzeyinde duruyor.\nEmre, Ece'nin hemen kuzeydoğusunda duruyor.\n\nSoru: Emre, Selin'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately south of Selin.\nMert stands immediately southwest of Ayşe.\nCem stands immediately north of Mert.\nEce stands immediately north of Cem.\nEmre stands immediately northeast of Ece.\n\nQuestion: In which direction is Emre from Selin?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S026",
+    "hops": 6,
+    "people": [
+      "Deniz",
+      "Elif",
+      "Selin",
+      "Ayşe",
+      "Ece",
+      "Ali",
+      "Cem"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        0,
+        -4
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Elif",
+        "dir": "southeast",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Selin",
+        "dir": "west",
+        "object": "Elif"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "southeast",
+        "object": "Selin"
+      },
+      {
+        "subject": "Ece",
+        "dir": "east",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Ali",
+        "dir": "southwest",
+        "object": "Ece"
+      },
+      {
+        "subject": "Cem",
+        "dir": "southwest",
         "object": "Ali"
       }
     ],
-    "target": "Mert",
-    "reference": "Ayşe",
-    "answer": "southwest",
-    "answer_tr": "güneybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nZeynep, Ayşe'nin hemen batısında duruyor.\nElif, Zeynep'in hemen güneybatısında duruyor.\nAli, Elif'in hemen doğusunda duruyor.\nMert, Ali'nin hemen güneybatısında duruyor.\n\nSoru: Mert, Ayşe'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nZeynep stands immediately west of Ayşe.\nElif stands immediately southwest of Zeynep.\nAli stands immediately east of Elif.\nMert stands immediately southwest of Ali.\n\nQuestion: In which direction is Mert from Ayşe?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "target": "Cem",
+    "reference": "Deniz",
+    "answer": "south",
+    "answer_tr": "güney",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nElif, Deniz'in hemen güneydoğusunda duruyor.\nSelin, Elif'in hemen batısında duruyor.\nAyşe, Selin'in hemen güneydoğusunda duruyor.\nEce, Ayşe'nin hemen doğusunda duruyor.\nAli, Ece'nin hemen güneybatısında duruyor.\nCem, Ali'nin hemen güneybatısında duruyor.\n\nSoru: Cem, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nElif stands immediately southeast of Deniz.\nSelin stands immediately west of Elif.\nAyşe stands immediately southeast of Selin.\nEce stands immediately east of Ayşe.\nAli stands immediately southwest of Ece.\nCem stands immediately southwest of Ali.\n\nQuestion: In which direction is Cem from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S041",
-    "hops": 5,
+    "id": "S027",
+    "hops": 6,
     "people": [
-      "Ali",
-      "Emre",
+      "Mert",
+      "Ayşe",
       "Ece",
-      "Cem",
+      "Deniz",
+      "Selin",
       "Can",
-      "Mert"
+      "Cem"
     ],
     "positions": [
       [
@@ -1857,68 +1374,78 @@
       ],
       [
         -1,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
         0
       ],
       [
-        0,
-        1
+        1,
+        -1
       ],
       [
-        -1,
-        1
-      ],
-      [
-        -1,
-        2
-      ],
-      [
-        0,
-        2
+        2,
+        0
       ]
     ],
     "facts": [
       {
-        "subject": "Emre",
-        "dir": "west",
-        "object": "Ali"
+        "subject": "Ayşe",
+        "dir": "northwest",
+        "object": "Mert"
       },
       {
         "subject": "Ece",
         "dir": "northeast",
-        "object": "Emre"
+        "object": "Ayşe"
       },
       {
-        "subject": "Cem",
-        "dir": "west",
+        "subject": "Deniz",
+        "dir": "southeast",
         "object": "Ece"
       },
       {
-        "subject": "Can",
-        "dir": "north",
-        "object": "Cem"
+        "subject": "Selin",
+        "dir": "south",
+        "object": "Deniz"
       },
       {
-        "subject": "Mert",
-        "dir": "east",
+        "subject": "Can",
+        "dir": "south",
+        "object": "Selin"
+      },
+      {
+        "subject": "Cem",
+        "dir": "northeast",
         "object": "Can"
       }
     ],
-    "target": "Mert",
-    "reference": "Ali",
-    "answer": "north",
-    "answer_tr": "kuzey",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Ali'nin hemen batısında duruyor.\nEce, Emre'nin hemen kuzeydoğusunda duruyor.\nCem, Ece'nin hemen batısında duruyor.\nCan, Cem'in hemen kuzeyinde duruyor.\nMert, Can'ın hemen doğusunda duruyor.\n\nSoru: Mert, Ali'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately west of Ali.\nEce stands immediately northeast of Emre.\nCem stands immediately west of Ece.\nCan stands immediately north of Cem.\nMert stands immediately east of Can.\n\nQuestion: In which direction is Mert from Ali?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "target": "Cem",
+    "reference": "Mert",
+    "answer": "east",
+    "answer_tr": "doğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Mert'in hemen kuzeybatısında duruyor.\nEce, Ayşe'nin hemen kuzeydoğusunda duruyor.\nDeniz, Ece'nin hemen güneydoğusunda duruyor.\nSelin, Deniz'in hemen güneyinde duruyor.\nCan, Selin'in hemen güneyinde duruyor.\nCem, Can'ın hemen kuzeydoğusunda duruyor.\n\nSoru: Cem, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately northwest of Mert.\nEce stands immediately northeast of Ayşe.\nDeniz stands immediately southeast of Ece.\nSelin stands immediately south of Deniz.\nCan stands immediately south of Selin.\nCem stands immediately northeast of Can.\n\nQuestion: In which direction is Cem from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S042",
-    "hops": 5,
+    "id": "S028",
+    "hops": 6,
     "people": [
-      "Zeynep",
-      "Deniz",
-      "Burak",
-      "Ece",
+      "Selin",
+      "Emre",
+      "Ali",
       "Mert",
+      "Ece",
+      "Deniz",
       "Elif"
     ],
     "positions": [
@@ -1935,204 +1462,72 @@
         -2
       ],
       [
-        -1,
-        -3
-      ],
-      [
-        0,
-        -4
-      ],
-      [
-        0,
-        -3
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Deniz",
-        "dir": "southwest",
-        "object": "Zeynep"
-      },
-      {
-        "subject": "Burak",
-        "dir": "southwest",
-        "object": "Deniz"
-      },
-      {
-        "subject": "Ece",
-        "dir": "southeast",
-        "object": "Burak"
-      },
-      {
-        "subject": "Mert",
-        "dir": "southeast",
-        "object": "Ece"
-      },
-      {
-        "subject": "Elif",
-        "dir": "north",
-        "object": "Mert"
-      }
-    ],
-    "target": "Elif",
-    "reference": "Zeynep",
-    "answer": "south",
-    "answer_tr": "güney",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Zeynep'in hemen güneybatısında duruyor.\nBurak, Deniz'in hemen güneybatısında duruyor.\nEce, Burak'ın hemen güneydoğusunda duruyor.\nMert, Ece'nin hemen güneydoğusunda duruyor.\nElif, Mert'in hemen kuzeyinde duruyor.\n\nSoru: Elif, Zeynep'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately southwest of Zeynep.\nBurak stands immediately southwest of Deniz.\nEce stands immediately southeast of Burak.\nMert stands immediately southeast of Ece.\nElif stands immediately north of Mert.\n\nQuestion: In which direction is Elif from Zeynep?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S043",
-    "hops": 5,
-    "people": [
-      "Emre",
-      "Deniz",
-      "Cem",
-      "Mert",
-      "Can",
-      "Ali"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        -1
-      ],
-      [
-        0,
-        -2
-      ],
-      [
-        1,
-        -1
-      ],
-      [
-        1,
-        0
-      ],
-      [
-        2,
-        0
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Deniz",
-        "dir": "southwest",
-        "object": "Emre"
-      },
-      {
-        "subject": "Cem",
-        "dir": "southeast",
-        "object": "Deniz"
-      },
-      {
-        "subject": "Mert",
-        "dir": "northeast",
-        "object": "Cem"
-      },
-      {
-        "subject": "Can",
-        "dir": "north",
-        "object": "Mert"
-      },
-      {
-        "subject": "Ali",
-        "dir": "east",
-        "object": "Can"
-      }
-    ],
-    "target": "Ali",
-    "reference": "Emre",
-    "answer": "east",
-    "answer_tr": "doğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Emre'nin hemen güneybatısında duruyor.\nCem, Deniz'in hemen güneydoğusunda duruyor.\nMert, Cem'in hemen kuzeydoğusunda duruyor.\nCan, Mert'in hemen kuzeyinde duruyor.\nAli, Can'ın hemen doğusunda duruyor.\n\nSoru: Ali, Emre'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately southwest of Emre.\nCem stands immediately southeast of Deniz.\nMert stands immediately northeast of Cem.\nCan stands immediately north of Mert.\nAli stands immediately east of Can.\n\nQuestion: In which direction is Ali from Emre?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S044",
-    "hops": 5,
-    "people": [
-      "Mert",
-      "Cem",
-      "Ayşe",
-      "Selin",
-      "Can",
-      "Ali"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        -1
-      ],
-      [
         -2,
-        -1
-      ],
-      [
-        -2,
-        -2
+        -3
       ],
       [
         -3,
+        -2
+      ],
+      [
+        -2,
         -1
       ],
       [
-        -4,
+        -3,
         0
       ]
     ],
     "facts": [
       {
-        "subject": "Cem",
+        "subject": "Emre",
         "dir": "southwest",
-        "object": "Mert"
-      },
-      {
-        "subject": "Ayşe",
-        "dir": "west",
-        "object": "Cem"
-      },
-      {
-        "subject": "Selin",
-        "dir": "south",
-        "object": "Ayşe"
-      },
-      {
-        "subject": "Can",
-        "dir": "northwest",
         "object": "Selin"
       },
       {
         "subject": "Ali",
+        "dir": "southwest",
+        "object": "Emre"
+      },
+      {
+        "subject": "Mert",
+        "dir": "south",
+        "object": "Ali"
+      },
+      {
+        "subject": "Ece",
         "dir": "northwest",
-        "object": "Can"
+        "object": "Mert"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "northeast",
+        "object": "Ece"
+      },
+      {
+        "subject": "Elif",
+        "dir": "northwest",
+        "object": "Deniz"
       }
     ],
-    "target": "Ali",
-    "reference": "Mert",
+    "target": "Elif",
+    "reference": "Selin",
     "answer": "west",
     "answer_tr": "batı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCem, Mert'in hemen güneybatısında duruyor.\nAyşe, Cem'in hemen batısında duruyor.\nSelin, Ayşe'nin hemen güneyinde duruyor.\nCan, Selin'in hemen kuzeybatısında duruyor.\nAli, Can'ın hemen kuzeybatısında duruyor.\n\nSoru: Ali, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCem stands immediately southwest of Mert.\nAyşe stands immediately west of Cem.\nSelin stands immediately south of Ayşe.\nCan stands immediately northwest of Selin.\nAli stands immediately northwest of Can.\n\nQuestion: In which direction is Ali from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Selin'in hemen güneybatısında duruyor.\nAli, Emre'nin hemen güneybatısında duruyor.\nMert, Ali'nin hemen güneyinde duruyor.\nEce, Mert'in hemen kuzeybatısında duruyor.\nDeniz, Ece'nin hemen kuzeydoğusunda duruyor.\nElif, Deniz'in hemen kuzeybatısında duruyor.\n\nSoru: Elif, Selin'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately southwest of Selin.\nAli stands immediately southwest of Emre.\nMert stands immediately south of Ali.\nEce stands immediately northwest of Mert.\nDeniz stands immediately northeast of Ece.\nElif stands immediately northwest of Deniz.\n\nQuestion: In which direction is Elif from Selin?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S045",
-    "hops": 5,
+    "id": "S029",
+    "hops": 6,
     "people": [
-      "Ayşe",
+      "Selin",
+      "Ali",
+      "Emre",
+      "Cem",
       "Burak",
-      "Mert",
-      "Deniz",
-      "Zeynep",
-      "Cem"
+      "Ayşe",
+      "Can"
     ],
     "positions": [
       [
@@ -2140,141 +1535,162 @@
         0
       ],
       [
-        1,
-        -1
-      ],
-      [
-        2,
-        -1
-      ],
-      [
-        1,
+        -1,
         0
       ],
       [
-        2,
+        0,
         1
       ],
       [
-        2,
+        -1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ali",
+        "dir": "west",
+        "object": "Selin"
+      },
+      {
+        "subject": "Emre",
+        "dir": "northeast",
+        "object": "Ali"
+      },
+      {
+        "subject": "Cem",
+        "dir": "west",
+        "object": "Emre"
+      },
+      {
+        "subject": "Burak",
+        "dir": "north",
+        "object": "Cem"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "east",
+        "object": "Burak"
+      },
+      {
+        "subject": "Can",
+        "dir": "southeast",
+        "object": "Ayşe"
+      }
+    ],
+    "target": "Can",
+    "reference": "Selin",
+    "answer": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Selin'in hemen batısında duruyor.\nEmre, Ali'nin hemen kuzeydoğusunda duruyor.\nCem, Emre'nin hemen batısında duruyor.\nBurak, Cem'in hemen kuzeyinde duruyor.\nAyşe, Burak'ın hemen doğusunda duruyor.\nCan, Ayşe'nin hemen güneydoğusunda duruyor.\n\nSoru: Can, Selin'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately west of Selin.\nEmre stands immediately northeast of Ali.\nCem stands immediately west of Emre.\nBurak stands immediately north of Cem.\nAyşe stands immediately east of Burak.\nCan stands immediately southeast of Ayşe.\n\nQuestion: In which direction is Can from Selin?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S030",
+    "hops": 6,
+    "people": [
+      "Cem",
+      "Deniz",
+      "Burak",
+      "Emre",
+      "Selin",
+      "Elif",
+      "Can"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -3,
+        2
+      ],
+      [
+        -2,
         2
       ]
     ],
     "facts": [
       {
-        "subject": "Burak",
-        "dir": "southeast",
-        "object": "Ayşe"
-      },
-      {
-        "subject": "Mert",
-        "dir": "east",
-        "object": "Burak"
-      },
-      {
         "subject": "Deniz",
         "dir": "northwest",
-        "object": "Mert"
+        "object": "Cem"
       },
       {
-        "subject": "Zeynep",
-        "dir": "northeast",
+        "subject": "Burak",
+        "dir": "west",
         "object": "Deniz"
       },
       {
-        "subject": "Cem",
-        "dir": "north",
-        "object": "Zeynep"
-      }
-    ],
-    "target": "Cem",
-    "reference": "Ayşe",
-    "answer": "northeast",
-    "answer_tr": "kuzeydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nBurak, Ayşe'nin hemen güneydoğusunda duruyor.\nMert, Burak'ın hemen doğusunda duruyor.\nDeniz, Mert'in hemen kuzeybatısında duruyor.\nZeynep, Deniz'in hemen kuzeydoğusunda duruyor.\nCem, Zeynep'in hemen kuzeyinde duruyor.\n\nSoru: Cem, Ayşe'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nBurak stands immediately southeast of Ayşe.\nMert stands immediately east of Burak.\nDeniz stands immediately northwest of Mert.\nZeynep stands immediately northeast of Deniz.\nCem stands immediately north of Zeynep.\n\nQuestion: In which direction is Cem from Ayşe?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
-  },
-  {
-    "id": "S046",
-    "hops": 5,
-    "people": [
-      "Elif",
-      "Ece",
-      "Emre",
-      "Can",
-      "Mert",
-      "Selin"
-    ],
-    "positions": [
-      [
-        0,
-        0
-      ],
-      [
-        -1,
-        -1
-      ],
-      [
-        -1,
-        0
-      ],
-      [
-        -2,
-        -1
-      ],
-      [
-        -2,
-        0
-      ],
-      [
-        -1,
-        1
-      ]
-    ],
-    "facts": [
-      {
-        "subject": "Ece",
-        "dir": "southwest",
-        "object": "Elif"
-      },
-      {
         "subject": "Emre",
-        "dir": "north",
-        "object": "Ece"
-      },
-      {
-        "subject": "Can",
-        "dir": "southwest",
-        "object": "Emre"
-      },
-      {
-        "subject": "Mert",
-        "dir": "north",
-        "object": "Can"
+        "dir": "west",
+        "object": "Burak"
       },
       {
         "subject": "Selin",
+        "dir": "west",
+        "object": "Emre"
+      },
+      {
+        "subject": "Elif",
         "dir": "northeast",
-        "object": "Mert"
+        "object": "Selin"
+      },
+      {
+        "subject": "Can",
+        "dir": "east",
+        "object": "Elif"
       }
     ],
-    "target": "Selin",
-    "reference": "Elif",
+    "target": "Can",
+    "reference": "Cem",
     "answer": "northwest",
     "answer_tr": "kuzeybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Elif'in hemen güneybatısında duruyor.\nEmre, Ece'nin hemen kuzeyinde duruyor.\nCan, Emre'nin hemen güneybatısında duruyor.\nMert, Can'ın hemen kuzeyinde duruyor.\nSelin, Mert'in hemen kuzeydoğusunda duruyor.\n\nSoru: Selin, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately southwest of Elif.\nEmre stands immediately north of Ece.\nCan stands immediately southwest of Emre.\nMert stands immediately north of Can.\nSelin stands immediately northeast of Mert.\n\nQuestion: In which direction is Selin from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Cem'in hemen kuzeybatısında duruyor.\nBurak, Deniz'in hemen batısında duruyor.\nEmre, Burak'ın hemen batısında duruyor.\nSelin, Emre'nin hemen batısında duruyor.\nElif, Selin'in hemen kuzeydoğusunda duruyor.\nCan, Elif'in hemen doğusunda duruyor.\n\nSoru: Can, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately northwest of Cem.\nBurak stands immediately west of Deniz.\nEmre stands immediately west of Burak.\nSelin stands immediately west of Emre.\nElif stands immediately northeast of Selin.\nCan stands immediately east of Elif.\n\nQuestion: In which direction is Can from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S047",
-    "hops": 5,
+    "id": "S031",
+    "hops": 7,
     "people": [
+      "Selin",
+      "Mert",
+      "Zeynep",
       "Ece",
-      "Emre",
-      "Deniz",
+      "Elif",
       "Ali",
-      "Can",
-      "Selin"
+      "Ayşe",
+      "Deniz"
     ],
     "positions": [
       [
@@ -2282,11 +1698,19 @@
         0
       ],
       [
-        1,
-        -1
+        0,
+        1
       ],
       [
         1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
         0
       ],
       [
@@ -2304,48 +1728,526 @@
     ],
     "facts": [
       {
-        "subject": "Emre",
+        "subject": "Mert",
+        "dir": "north",
+        "object": "Selin"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "east",
+        "object": "Mert"
+      },
+      {
+        "subject": "Ece",
         "dir": "southeast",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Elif",
+        "dir": "east",
         "object": "Ece"
       },
       {
-        "subject": "Deniz",
-        "dir": "north",
-        "object": "Emre"
-      },
-      {
         "subject": "Ali",
-        "dir": "southeast",
-        "object": "Deniz"
+        "dir": "southwest",
+        "object": "Elif"
       },
       {
-        "subject": "Can",
+        "subject": "Ayşe",
         "dir": "southeast",
         "object": "Ali"
       },
       {
-        "subject": "Selin",
+        "subject": "Deniz",
         "dir": "south",
+        "object": "Ayşe"
+      }
+    ],
+    "target": "Deniz",
+    "reference": "Selin",
+    "answer": "southeast",
+    "answer_tr": "güneydoğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nMert, Selin'in hemen kuzeyinde duruyor.\nZeynep, Mert'in hemen doğusunda duruyor.\nEce, Zeynep'in hemen güneydoğusunda duruyor.\nElif, Ece'nin hemen doğusunda duruyor.\nAli, Elif'in hemen güneybatısında duruyor.\nAyşe, Ali'nin hemen güneydoğusunda duruyor.\nDeniz, Ayşe'nin hemen güneyinde duruyor.\n\nSoru: Deniz, Selin'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nMert stands immediately north of Selin.\nZeynep stands immediately east of Mert.\nEce stands immediately southeast of Zeynep.\nElif stands immediately east of Ece.\nAli stands immediately southwest of Elif.\nAyşe stands immediately southeast of Ali.\nDeniz stands immediately south of Ayşe.\n\nQuestion: In which direction is Deniz from Selin?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S032",
+    "hops": 7,
+    "people": [
+      "Cem",
+      "Zeynep",
+      "Emre",
+      "Ece",
+      "Elif",
+      "Can",
+      "Mert",
+      "Ali"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        -3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Zeynep",
+        "dir": "west",
+        "object": "Cem"
+      },
+      {
+        "subject": "Emre",
+        "dir": "southwest",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Ece",
+        "dir": "south",
+        "object": "Emre"
+      },
+      {
+        "subject": "Elif",
+        "dir": "southeast",
+        "object": "Ece"
+      },
+      {
+        "subject": "Can",
+        "dir": "west",
+        "object": "Elif"
+      },
+      {
+        "subject": "Mert",
+        "dir": "northeast",
         "object": "Can"
+      },
+      {
+        "subject": "Ali",
+        "dir": "north",
+        "object": "Mert"
+      }
+    ],
+    "target": "Ali",
+    "reference": "Cem",
+    "answer": "southwest",
+    "answer_tr": "güneybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nZeynep, Cem'in hemen batısında duruyor.\nEmre, Zeynep'in hemen güneybatısında duruyor.\nEce, Emre'nin hemen güneyinde duruyor.\nElif, Ece'nin hemen güneydoğusunda duruyor.\nCan, Elif'in hemen batısında duruyor.\nMert, Can'ın hemen kuzeydoğusunda duruyor.\nAli, Mert'in hemen kuzeyinde duruyor.\n\nSoru: Ali, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nZeynep stands immediately west of Cem.\nEmre stands immediately southwest of Zeynep.\nEce stands immediately south of Emre.\nElif stands immediately southeast of Ece.\nCan stands immediately west of Elif.\nMert stands immediately northeast of Can.\nAli stands immediately north of Mert.\n\nQuestion: In which direction is Ali from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S033",
+    "hops": 7,
+    "people": [
+      "Deniz",
+      "Ece",
+      "Zeynep",
+      "Emre",
+      "Ali",
+      "Mert",
+      "Cem",
+      "Selin"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ece",
+        "dir": "northeast",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "east",
+        "object": "Ece"
+      },
+      {
+        "subject": "Emre",
+        "dir": "east",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Ali",
+        "dir": "northwest",
+        "object": "Emre"
+      },
+      {
+        "subject": "Mert",
+        "dir": "north",
+        "object": "Ali"
+      },
+      {
+        "subject": "Cem",
+        "dir": "southwest",
+        "object": "Mert"
+      },
+      {
+        "subject": "Selin",
+        "dir": "southwest",
+        "object": "Cem"
       }
     ],
     "target": "Selin",
-    "reference": "Ece",
-    "answer": "southeast",
-    "answer_tr": "güneydoğu",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Ece'nin hemen güneydoğusunda duruyor.\nDeniz, Emre'nin hemen kuzeyinde duruyor.\nAli, Deniz'in hemen güneydoğusunda duruyor.\nCan, Ali'nin hemen güneydoğusunda duruyor.\nSelin, Can'ın hemen güneyinde duruyor.\n\nSoru: Selin, Ece'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately southeast of Ece.\nDeniz stands immediately north of Emre.\nAli stands immediately southeast of Deniz.\nCan stands immediately southeast of Ali.\nSelin stands immediately south of Can.\n\nQuestion: In which direction is Selin from Ece?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "reference": "Deniz",
+    "answer": "north",
+    "answer_tr": "kuzey",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Deniz'in hemen kuzeydoğusunda duruyor.\nZeynep, Ece'nin hemen doğusunda duruyor.\nEmre, Zeynep'in hemen doğusunda duruyor.\nAli, Emre'nin hemen kuzeybatısında duruyor.\nMert, Ali'nin hemen kuzeyinde duruyor.\nCem, Mert'in hemen güneybatısında duruyor.\nSelin, Cem'in hemen güneybatısında duruyor.\n\nSoru: Selin, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately northeast of Deniz.\nZeynep stands immediately east of Ece.\nEmre stands immediately east of Zeynep.\nAli stands immediately northwest of Emre.\nMert stands immediately north of Ali.\nCem stands immediately southwest of Mert.\nSelin stands immediately southwest of Cem.\n\nQuestion: In which direction is Selin from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S048",
-    "hops": 5,
+    "id": "S034",
+    "hops": 7,
     "people": [
-      "Zeynep",
-      "Ece",
       "Selin",
-      "Deniz",
+      "Mert",
       "Emre",
-      "Cem"
+      "Can",
+      "Deniz",
+      "Ali",
+      "Elif",
+      "Ece"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Mert",
+        "dir": "northeast",
+        "object": "Selin"
+      },
+      {
+        "subject": "Emre",
+        "dir": "northwest",
+        "object": "Mert"
+      },
+      {
+        "subject": "Can",
+        "dir": "south",
+        "object": "Emre"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southwest",
+        "object": "Can"
+      },
+      {
+        "subject": "Ali",
+        "dir": "southwest",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Elif",
+        "dir": "southeast",
+        "object": "Ali"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northeast",
+        "object": "Elif"
+      }
+    ],
+    "target": "Ece",
+    "reference": "Selin",
+    "answer": "south",
+    "answer_tr": "güney",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nMert, Selin'in hemen kuzeydoğusunda duruyor.\nEmre, Mert'in hemen kuzeybatısında duruyor.\nCan, Emre'nin hemen güneyinde duruyor.\nDeniz, Can'ın hemen güneybatısında duruyor.\nAli, Deniz'in hemen güneybatısında duruyor.\nElif, Ali'nin hemen güneydoğusunda duruyor.\nEce, Elif'in hemen kuzeydoğusunda duruyor.\n\nSoru: Ece, Selin'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nMert stands immediately northeast of Selin.\nEmre stands immediately northwest of Mert.\nCan stands immediately south of Emre.\nDeniz stands immediately southwest of Can.\nAli stands immediately southwest of Deniz.\nElif stands immediately southeast of Ali.\nEce stands immediately northeast of Elif.\n\nQuestion: In which direction is Ece from Selin?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S035",
+    "hops": 7,
+    "people": [
+      "Cem",
+      "Elif",
+      "Zeynep",
+      "Emre",
+      "Deniz",
+      "Ali",
+      "Mert",
+      "Ayşe"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Elif",
+        "dir": "east",
+        "object": "Cem"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "northwest",
+        "object": "Elif"
+      },
+      {
+        "subject": "Emre",
+        "dir": "northeast",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "south",
+        "object": "Emre"
+      },
+      {
+        "subject": "Ali",
+        "dir": "northeast",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Mert",
+        "dir": "southeast",
+        "object": "Ali"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "southeast",
+        "object": "Mert"
+      }
+    ],
+    "target": "Ayşe",
+    "reference": "Cem",
+    "answer": "east",
+    "answer_tr": "doğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nElif, Cem'in hemen doğusunda duruyor.\nZeynep, Elif'in hemen kuzeybatısında duruyor.\nEmre, Zeynep'in hemen kuzeydoğusunda duruyor.\nDeniz, Emre'nin hemen güneyinde duruyor.\nAli, Deniz'in hemen kuzeydoğusunda duruyor.\nMert, Ali'nin hemen güneydoğusunda duruyor.\nAyşe, Mert'in hemen güneydoğusunda duruyor.\n\nSoru: Ayşe, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nElif stands immediately east of Cem.\nZeynep stands immediately northwest of Elif.\nEmre stands immediately northeast of Zeynep.\nDeniz stands immediately south of Emre.\nAli stands immediately northeast of Deniz.\nMert stands immediately southeast of Ali.\nAyşe stands immediately southeast of Mert.\n\nQuestion: In which direction is Ayşe from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S036",
+    "hops": 8,
+    "people": [
+      "Mert",
+      "Emre",
+      "Can",
+      "Deniz",
+      "Burak",
+      "Elif",
+      "Ayşe",
+      "Zeynep",
+      "Ece"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -3,
+        -1
+      ],
+      [
+        -3,
+        0
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Emre",
+        "dir": "south",
+        "object": "Mert"
+      },
+      {
+        "subject": "Can",
+        "dir": "east",
+        "object": "Emre"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southwest",
+        "object": "Can"
+      },
+      {
+        "subject": "Burak",
+        "dir": "northwest",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Elif",
+        "dir": "northwest",
+        "object": "Burak"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "south",
+        "object": "Elif"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "west",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Ece",
+        "dir": "north",
+        "object": "Zeynep"
+      }
+    ],
+    "target": "Ece",
+    "reference": "Mert",
+    "answer": "west",
+    "answer_tr": "batı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Mert'in hemen güneyinde duruyor.\nCan, Emre'nin hemen doğusunda duruyor.\nDeniz, Can'ın hemen güneybatısında duruyor.\nBurak, Deniz'in hemen kuzeybatısında duruyor.\nElif, Burak'ın hemen kuzeybatısında duruyor.\nAyşe, Elif'in hemen güneyinde duruyor.\nZeynep, Ayşe'nin hemen batısında duruyor.\nEce, Zeynep'in hemen kuzeyinde duruyor.\n\nSoru: Ece, Mert'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately south of Mert.\nCan stands immediately east of Emre.\nDeniz stands immediately southwest of Can.\nBurak stands immediately northwest of Deniz.\nElif stands immediately northwest of Burak.\nAyşe stands immediately south of Elif.\nZeynep stands immediately west of Ayşe.\nEce stands immediately north of Zeynep.\n\nQuestion: In which direction is Ece from Mert?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S037",
+    "hops": 8,
+    "people": [
+      "Ayşe",
+      "Ali",
+      "Mert",
+      "Ece",
+      "Emre",
+      "Burak",
+      "Deniz",
+      "Elif",
+      "Can"
     ],
     "positions": [
       [
@@ -2357,64 +2259,94 @@
         1
       ],
       [
-        -2,
-        0
-      ],
-      [
-        -3,
-        -1
-      ],
-      [
-        -2,
-        -2
-      ],
-      [
         -1,
-        -1
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
       ]
     ],
     "facts": [
       {
-        "subject": "Ece",
+        "subject": "Ali",
         "dir": "northwest",
-        "object": "Zeynep"
+        "object": "Ayşe"
       },
       {
-        "subject": "Selin",
-        "dir": "southwest",
-        "object": "Ece"
+        "subject": "Mert",
+        "dir": "north",
+        "object": "Ali"
       },
       {
-        "subject": "Deniz",
-        "dir": "southwest",
-        "object": "Selin"
+        "subject": "Ece",
+        "dir": "east",
+        "object": "Mert"
       },
       {
         "subject": "Emre",
-        "dir": "southeast",
+        "dir": "east",
+        "object": "Ece"
+      },
+      {
+        "subject": "Burak",
+        "dir": "northwest",
+        "object": "Emre"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "east",
+        "object": "Burak"
+      },
+      {
+        "subject": "Elif",
+        "dir": "east",
         "object": "Deniz"
       },
       {
-        "subject": "Cem",
-        "dir": "northeast",
-        "object": "Emre"
+        "subject": "Can",
+        "dir": "east",
+        "object": "Elif"
       }
     ],
-    "target": "Cem",
-    "reference": "Zeynep",
-    "answer": "southwest",
-    "answer_tr": "güneybatı",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEce, Zeynep'in hemen kuzeybatısında duruyor.\nSelin, Ece'nin hemen güneybatısında duruyor.\nDeniz, Selin'in hemen güneybatısında duruyor.\nEmre, Deniz'in hemen güneydoğusunda duruyor.\nCem, Emre'nin hemen kuzeydoğusunda duruyor.\n\nSoru: Cem, Zeynep'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEce stands immediately northwest of Zeynep.\nSelin stands immediately southwest of Ece.\nDeniz stands immediately southwest of Selin.\nEmre stands immediately southeast of Deniz.\nCem stands immediately northeast of Emre.\n\nQuestion: In which direction is Cem from Zeynep?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "target": "Can",
+    "reference": "Ayşe",
+    "answer": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Ayşe'nin hemen kuzeybatısında duruyor.\nMert, Ali'nin hemen kuzeyinde duruyor.\nEce, Mert'in hemen doğusunda duruyor.\nEmre, Ece'nin hemen doğusunda duruyor.\nBurak, Emre'nin hemen kuzeybatısında duruyor.\nDeniz, Burak'ın hemen doğusunda duruyor.\nElif, Deniz'in hemen doğusunda duruyor.\nCan, Elif'in hemen doğusunda duruyor.\n\nSoru: Can, Ayşe'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately northwest of Ayşe.\nMert stands immediately north of Ali.\nEce stands immediately east of Mert.\nEmre stands immediately east of Ece.\nBurak stands immediately northwest of Emre.\nDeniz stands immediately east of Burak.\nElif stands immediately east of Deniz.\nCan stands immediately east of Elif.\n\nQuestion: In which direction is Can from Ayşe?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S049",
-    "hops": 5,
+    "id": "S038",
+    "hops": 8,
     "people": [
+      "Cem",
       "Can",
-      "Elif",
       "Ece",
+      "Emre",
       "Ali",
+      "Burak",
+      "Ayşe",
       "Selin",
       "Deniz"
     ],
@@ -2428,42 +2360,69 @@
         -1
       ],
       [
-        -1,
-        0
-      ],
-      [
         -2,
+        -2
+      ],
+      [
+        -3,
+        -1
+      ],
+      [
+        -4,
         0
       ],
       [
-        -1,
+        -4,
         1
       ],
       [
-        0,
+        -3,
+        0
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -2,
         2
       ]
     ],
     "facts": [
       {
-        "subject": "Elif",
+        "subject": "Can",
+        "dir": "southwest",
+        "object": "Cem"
+      },
+      {
+        "subject": "Ece",
         "dir": "southwest",
         "object": "Can"
       },
       {
-        "subject": "Ece",
-        "dir": "north",
-        "object": "Elif"
-      },
-      {
-        "subject": "Ali",
-        "dir": "west",
+        "subject": "Emre",
+        "dir": "northwest",
         "object": "Ece"
       },
       {
-        "subject": "Selin",
-        "dir": "northeast",
+        "subject": "Ali",
+        "dir": "northwest",
+        "object": "Emre"
+      },
+      {
+        "subject": "Burak",
+        "dir": "north",
         "object": "Ali"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "southeast",
+        "object": "Burak"
+      },
+      {
+        "subject": "Selin",
+        "dir": "north",
+        "object": "Ayşe"
       },
       {
         "subject": "Deniz",
@@ -2472,22 +2431,339 @@
       }
     ],
     "target": "Deniz",
-    "reference": "Can",
-    "answer": "north",
-    "answer_tr": "kuzey",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nElif, Can'ın hemen güneybatısında duruyor.\nEce, Elif'in hemen kuzeyinde duruyor.\nAli, Ece'nin hemen batısında duruyor.\nSelin, Ali'nin hemen kuzeydoğusunda duruyor.\nDeniz, Selin'in hemen kuzeydoğusunda duruyor.\n\nSoru: Deniz, Can'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nElif stands immediately southwest of Can.\nEce stands immediately north of Elif.\nAli stands immediately west of Ece.\nSelin stands immediately northeast of Ali.\nDeniz stands immediately northeast of Selin.\n\nQuestion: In which direction is Deniz from Can?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "reference": "Cem",
+    "answer": "northwest",
+    "answer_tr": "kuzeybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCan, Cem'in hemen güneybatısında duruyor.\nEce, Can'ın hemen güneybatısında duruyor.\nEmre, Ece'nin hemen kuzeybatısında duruyor.\nAli, Emre'nin hemen kuzeybatısında duruyor.\nBurak, Ali'nin hemen kuzeyinde duruyor.\nAyşe, Burak'ın hemen güneydoğusunda duruyor.\nSelin, Ayşe'nin hemen kuzeyinde duruyor.\nDeniz, Selin'in hemen kuzeydoğusunda duruyor.\n\nSoru: Deniz, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCan stands immediately southwest of Cem.\nEce stands immediately southwest of Can.\nEmre stands immediately northwest of Ece.\nAli stands immediately northwest of Emre.\nBurak stands immediately north of Ali.\nAyşe stands immediately southeast of Burak.\nSelin stands immediately north of Ayşe.\nDeniz stands immediately northeast of Selin.\n\nQuestion: In which direction is Deniz from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   },
   {
-    "id": "S050",
-    "hops": 5,
+    "id": "S039",
+    "hops": 8,
     "people": [
-      "Ece",
-      "Emre",
-      "Ali",
+      "Can",
+      "Ayşe",
+      "Mert",
       "Deniz",
+      "Ece",
+      "Cem",
+      "Emre",
+      "Zeynep",
+      "Ali"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -3
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ayşe",
+        "dir": "southwest",
+        "object": "Can"
+      },
+      {
+        "subject": "Mert",
+        "dir": "southeast",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "northeast",
+        "object": "Mert"
+      },
+      {
+        "subject": "Ece",
+        "dir": "east",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Cem",
+        "dir": "east",
+        "object": "Ece"
+      },
+      {
+        "subject": "Emre",
+        "dir": "southwest",
+        "object": "Cem"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "east",
+        "object": "Emre"
+      },
+      {
+        "subject": "Ali",
+        "dir": "south",
+        "object": "Zeynep"
+      }
+    ],
+    "target": "Ali",
+    "reference": "Can",
+    "answer": "southeast",
+    "answer_tr": "güneydoğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Can'ın hemen güneybatısında duruyor.\nMert, Ayşe'nin hemen güneydoğusunda duruyor.\nDeniz, Mert'in hemen kuzeydoğusunda duruyor.\nEce, Deniz'in hemen doğusunda duruyor.\nCem, Ece'nin hemen doğusunda duruyor.\nEmre, Cem'in hemen güneybatısında duruyor.\nZeynep, Emre'nin hemen doğusunda duruyor.\nAli, Zeynep'in hemen güneyinde duruyor.\n\nSoru: Ali, Can'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately southwest of Can.\nMert stands immediately southeast of Ayşe.\nDeniz stands immediately northeast of Mert.\nEce stands immediately east of Deniz.\nCem stands immediately east of Ece.\nEmre stands immediately southwest of Cem.\nZeynep stands immediately east of Emre.\nAli stands immediately south of Zeynep.\n\nQuestion: In which direction is Ali from Can?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S040",
+    "hops": 8,
+    "people": [
+      "Emre",
+      "Can",
+      "Zeynep",
+      "Ece",
       "Elif",
-      "Selin"
+      "Deniz",
+      "Selin",
+      "Ayşe",
+      "Ali"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -3,
+        -2
+      ],
+      [
+        -3,
+        -3
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Can",
+        "dir": "east",
+        "object": "Emre"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "northwest",
+        "object": "Can"
+      },
+      {
+        "subject": "Ece",
+        "dir": "southwest",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Elif",
+        "dir": "southeast",
+        "object": "Ece"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southwest",
+        "object": "Elif"
+      },
+      {
+        "subject": "Selin",
+        "dir": "northwest",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "southwest",
+        "object": "Selin"
+      },
+      {
+        "subject": "Ali",
+        "dir": "south",
+        "object": "Ayşe"
+      }
+    ],
+    "target": "Ali",
+    "reference": "Emre",
+    "answer": "southwest",
+    "answer_tr": "güneybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCan, Emre'nin hemen doğusunda duruyor.\nZeynep, Can'ın hemen kuzeybatısında duruyor.\nEce, Zeynep'in hemen güneybatısında duruyor.\nElif, Ece'nin hemen güneydoğusunda duruyor.\nDeniz, Elif'in hemen güneybatısında duruyor.\nSelin, Deniz'in hemen kuzeybatısında duruyor.\nAyşe, Selin'in hemen güneybatısında duruyor.\nAli, Ayşe'nin hemen güneyinde duruyor.\n\nSoru: Ali, Emre'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCan stands immediately east of Emre.\nZeynep stands immediately northwest of Can.\nEce stands immediately southwest of Zeynep.\nElif stands immediately southeast of Ece.\nDeniz stands immediately southwest of Elif.\nSelin stands immediately northwest of Deniz.\nAyşe stands immediately southwest of Selin.\nAli stands immediately south of Ayşe.\n\nQuestion: In which direction is Ali from Emre?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S041",
+    "hops": 9,
+    "people": [
+      "Elif",
+      "Deniz",
+      "Selin",
+      "Ayşe",
+      "Cem",
+      "Ece",
+      "Zeynep",
+      "Burak",
+      "Mert",
+      "Ali"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        -2,
+        4
+      ],
+      [
+        -2,
+        5
+      ],
+      [
+        -1,
+        5
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Deniz",
+        "dir": "east",
+        "object": "Elif"
+      },
+      {
+        "subject": "Selin",
+        "dir": "north",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "north",
+        "object": "Selin"
+      },
+      {
+        "subject": "Cem",
+        "dir": "west",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northwest",
+        "object": "Cem"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "northwest",
+        "object": "Ece"
+      },
+      {
+        "subject": "Burak",
+        "dir": "north",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Mert",
+        "dir": "east",
+        "object": "Burak"
+      },
+      {
+        "subject": "Ali",
+        "dir": "southeast",
+        "object": "Mert"
+      }
+    ],
+    "target": "Ali",
+    "reference": "Elif",
+    "answer": "north",
+    "answer_tr": "kuzey",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nDeniz, Elif'in hemen doğusunda duruyor.\nSelin, Deniz'in hemen kuzeyinde duruyor.\nAyşe, Selin'in hemen kuzeyinde duruyor.\nCem, Ayşe'nin hemen batısında duruyor.\nEce, Cem'in hemen kuzeybatısında duruyor.\nZeynep, Ece'nin hemen kuzeybatısında duruyor.\nBurak, Zeynep'in hemen kuzeyinde duruyor.\nMert, Burak'ın hemen doğusunda duruyor.\nAli, Mert'in hemen güneydoğusunda duruyor.\n\nSoru: Ali, Elif'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nDeniz stands immediately east of Elif.\nSelin stands immediately north of Deniz.\nAyşe stands immediately north of Selin.\nCem stands immediately west of Ayşe.\nEce stands immediately northwest of Cem.\nZeynep stands immediately northwest of Ece.\nBurak stands immediately north of Zeynep.\nMert stands immediately east of Burak.\nAli stands immediately southeast of Mert.\n\nQuestion: In which direction is Ali from Elif?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S042",
+    "hops": 9,
+    "people": [
+      "Burak",
+      "Elif",
+      "Ece",
+      "Zeynep",
+      "Ali",
+      "Selin",
+      "Can",
+      "Mert",
+      "Ayşe",
+      "Cem"
     ],
     "positions": [
       [
@@ -2499,12 +2775,20 @@
         -1
       ],
       [
-        1,
+        -1,
         -2
       ],
       [
-        1,
+        -2,
         -3
+      ],
+      [
+        -1,
+        -3
+      ],
+      [
+        0,
+        -4
       ],
       [
         1,
@@ -2513,40 +2797,1006 @@
       [
         0,
         -5
+      ],
+      [
+        1,
+        -5
+      ],
+      [
+        0,
+        -6
       ]
     ],
     "facts": [
       {
-        "subject": "Emre",
+        "subject": "Elif",
         "dir": "south",
+        "object": "Burak"
+      },
+      {
+        "subject": "Ece",
+        "dir": "southwest",
+        "object": "Elif"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "southwest",
         "object": "Ece"
       },
       {
         "subject": "Ali",
-        "dir": "southeast",
-        "object": "Emre"
+        "dir": "east",
+        "object": "Zeynep"
       },
       {
-        "subject": "Deniz",
-        "dir": "south",
+        "subject": "Selin",
+        "dir": "southeast",
         "object": "Ali"
+      },
+      {
+        "subject": "Can",
+        "dir": "east",
+        "object": "Selin"
+      },
+      {
+        "subject": "Mert",
+        "dir": "southwest",
+        "object": "Can"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "east",
+        "object": "Mert"
+      },
+      {
+        "subject": "Cem",
+        "dir": "southwest",
+        "object": "Ayşe"
+      }
+    ],
+    "target": "Cem",
+    "reference": "Burak",
+    "answer": "south",
+    "answer_tr": "güney",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nElif, Burak'ın hemen güneyinde duruyor.\nEce, Elif'in hemen güneybatısında duruyor.\nZeynep, Ece'nin hemen güneybatısında duruyor.\nAli, Zeynep'in hemen doğusunda duruyor.\nSelin, Ali'nin hemen güneydoğusunda duruyor.\nCan, Selin'in hemen doğusunda duruyor.\nMert, Can'ın hemen güneybatısında duruyor.\nAyşe, Mert'in hemen doğusunda duruyor.\nCem, Ayşe'nin hemen güneybatısında duruyor.\n\nSoru: Cem, Burak'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nElif stands immediately south of Burak.\nEce stands immediately southwest of Elif.\nZeynep stands immediately southwest of Ece.\nAli stands immediately east of Zeynep.\nSelin stands immediately southeast of Ali.\nCan stands immediately east of Selin.\nMert stands immediately southwest of Can.\nAyşe stands immediately east of Mert.\nCem stands immediately southwest of Ayşe.\n\nQuestion: In which direction is Cem from Burak?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S043",
+    "hops": 9,
+    "people": [
+      "Cem",
+      "Burak",
+      "Zeynep",
+      "Elif",
+      "Emre",
+      "Deniz",
+      "Ali",
+      "Mert",
+      "Ece",
+      "Selin"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -3
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Burak",
+        "dir": "southwest",
+        "object": "Cem"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "south",
+        "object": "Burak"
       },
       {
         "subject": "Elif",
         "dir": "south",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Emre",
+        "dir": "northeast",
+        "object": "Elif"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "northeast",
+        "object": "Emre"
+      },
+      {
+        "subject": "Ali",
+        "dir": "south",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Mert",
+        "dir": "northeast",
+        "object": "Ali"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northeast",
+        "object": "Mert"
+      },
+      {
+        "subject": "Selin",
+        "dir": "west",
+        "object": "Ece"
+      }
+    ],
+    "target": "Selin",
+    "reference": "Cem",
+    "answer": "east",
+    "answer_tr": "doğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nBurak, Cem'in hemen güneybatısında duruyor.\nZeynep, Burak'ın hemen güneyinde duruyor.\nElif, Zeynep'in hemen güneyinde duruyor.\nEmre, Elif'in hemen kuzeydoğusunda duruyor.\nDeniz, Emre'nin hemen kuzeydoğusunda duruyor.\nAli, Deniz'in hemen güneyinde duruyor.\nMert, Ali'nin hemen kuzeydoğusunda duruyor.\nEce, Mert'in hemen kuzeydoğusunda duruyor.\nSelin, Ece'nin hemen batısında duruyor.\n\nSoru: Selin, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nBurak stands immediately southwest of Cem.\nZeynep stands immediately south of Burak.\nElif stands immediately south of Zeynep.\nEmre stands immediately northeast of Elif.\nDeniz stands immediately northeast of Emre.\nAli stands immediately south of Deniz.\nMert stands immediately northeast of Ali.\nEce stands immediately northeast of Mert.\nSelin stands immediately west of Ece.\n\nQuestion: In which direction is Selin from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S044",
+    "hops": 9,
+    "people": [
+      "Burak",
+      "Can",
+      "Cem",
+      "Emre",
+      "Ece",
+      "Deniz",
+      "Zeynep",
+      "Selin",
+      "Ayşe",
+      "Elif"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -3,
+        0
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Can",
+        "dir": "east",
+        "object": "Burak"
+      },
+      {
+        "subject": "Cem",
+        "dir": "north",
+        "object": "Can"
+      },
+      {
+        "subject": "Emre",
+        "dir": "east",
+        "object": "Cem"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northwest",
+        "object": "Emre"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "west",
+        "object": "Ece"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "southwest",
         "object": "Deniz"
       },
       {
         "subject": "Selin",
         "dir": "southwest",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "south",
+        "object": "Selin"
+      },
+      {
+        "subject": "Elif",
+        "dir": "northwest",
+        "object": "Ayşe"
+      }
+    ],
+    "target": "Elif",
+    "reference": "Burak",
+    "answer": "west",
+    "answer_tr": "batı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCan, Burak'ın hemen doğusunda duruyor.\nCem, Can'ın hemen kuzeyinde duruyor.\nEmre, Cem'in hemen doğusunda duruyor.\nEce, Emre'nin hemen kuzeybatısında duruyor.\nDeniz, Ece'nin hemen batısında duruyor.\nZeynep, Deniz'in hemen güneybatısında duruyor.\nSelin, Zeynep'in hemen güneybatısında duruyor.\nAyşe, Selin'in hemen güneyinde duruyor.\nElif, Ayşe'nin hemen kuzeybatısında duruyor.\n\nSoru: Elif, Burak'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCan stands immediately east of Burak.\nCem stands immediately north of Can.\nEmre stands immediately east of Cem.\nEce stands immediately northwest of Emre.\nDeniz stands immediately west of Ece.\nZeynep stands immediately southwest of Deniz.\nSelin stands immediately southwest of Zeynep.\nAyşe stands immediately south of Selin.\nElif stands immediately northwest of Ayşe.\n\nQuestion: In which direction is Elif from Burak?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S045",
+    "hops": 9,
+    "people": [
+      "Deniz",
+      "Cem",
+      "Ece",
+      "Zeynep",
+      "Elif",
+      "Ali",
+      "Mert",
+      "Can",
+      "Emre",
+      "Burak"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        -1,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Cem",
+        "dir": "north",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northeast",
+        "object": "Cem"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "north",
+        "object": "Ece"
+      },
+      {
+        "subject": "Elif",
+        "dir": "northwest",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Ali",
+        "dir": "northwest",
+        "object": "Elif"
+      },
+      {
+        "subject": "Mert",
+        "dir": "northeast",
+        "object": "Ali"
+      },
+      {
+        "subject": "Can",
+        "dir": "southeast",
+        "object": "Mert"
+      },
+      {
+        "subject": "Emre",
+        "dir": "southeast",
+        "object": "Can"
+      },
+      {
+        "subject": "Burak",
+        "dir": "southeast",
+        "object": "Emre"
+      }
+    ],
+    "target": "Burak",
+    "reference": "Deniz",
+    "answer": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nCem, Deniz'in hemen kuzeyinde duruyor.\nEce, Cem'in hemen kuzeydoğusunda duruyor.\nZeynep, Ece'nin hemen kuzeyinde duruyor.\nElif, Zeynep'in hemen kuzeybatısında duruyor.\nAli, Elif'in hemen kuzeybatısında duruyor.\nMert, Ali'nin hemen kuzeydoğusunda duruyor.\nCan, Mert'in hemen güneydoğusunda duruyor.\nEmre, Can'ın hemen güneydoğusunda duruyor.\nBurak, Emre'nin hemen güneydoğusunda duruyor.\n\nSoru: Burak, Deniz'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nCem stands immediately north of Deniz.\nEce stands immediately northeast of Cem.\nZeynep stands immediately north of Ece.\nElif stands immediately northwest of Zeynep.\nAli stands immediately northwest of Elif.\nMert stands immediately northeast of Ali.\nCan stands immediately southeast of Mert.\nEmre stands immediately southeast of Can.\nBurak stands immediately southeast of Emre.\n\nQuestion: In which direction is Burak from Deniz?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S046",
+    "hops": 10,
+    "people": [
+      "Cem",
+      "Ali",
+      "Zeynep",
+      "Emre",
+      "Ece",
+      "Ayşe",
+      "Deniz",
+      "Burak",
+      "Elif",
+      "Can",
+      "Mert"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -3,
+        -1
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -4,
+        2
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -2,
+        3
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ali",
+        "dir": "west",
+        "object": "Cem"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "northwest",
+        "object": "Ali"
+      },
+      {
+        "subject": "Emre",
+        "dir": "southwest",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Ece",
+        "dir": "south",
+        "object": "Emre"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "northwest",
+        "object": "Ece"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "northeast",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Burak",
+        "dir": "northwest",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Elif",
+        "dir": "northeast",
+        "object": "Burak"
+      },
+      {
+        "subject": "Can",
+        "dir": "east",
+        "object": "Elif"
+      },
+      {
+        "subject": "Mert",
+        "dir": "south",
+        "object": "Can"
+      }
+    ],
+    "target": "Mert",
+    "reference": "Cem",
+    "answer": "northwest",
+    "answer_tr": "kuzeybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAli, Cem'in hemen batısında duruyor.\nZeynep, Ali'nin hemen kuzeybatısında duruyor.\nEmre, Zeynep'in hemen güneybatısında duruyor.\nEce, Emre'nin hemen güneyinde duruyor.\nAyşe, Ece'nin hemen kuzeybatısında duruyor.\nDeniz, Ayşe'nin hemen kuzeydoğusunda duruyor.\nBurak, Deniz'in hemen kuzeybatısında duruyor.\nElif, Burak'ın hemen kuzeydoğusunda duruyor.\nCan, Elif'in hemen doğusunda duruyor.\nMert, Can'ın hemen güneyinde duruyor.\n\nSoru: Mert, Cem'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAli stands immediately west of Cem.\nZeynep stands immediately northwest of Ali.\nEmre stands immediately southwest of Zeynep.\nEce stands immediately south of Emre.\nAyşe stands immediately northwest of Ece.\nDeniz stands immediately northeast of Ayşe.\nBurak stands immediately northwest of Deniz.\nElif stands immediately northeast of Burak.\nCan stands immediately east of Elif.\nMert stands immediately south of Can.\n\nQuestion: In which direction is Mert from Cem?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S047",
+    "hops": 10,
+    "people": [
+      "Zeynep",
+      "Burak",
+      "Deniz",
+      "Ayşe",
+      "Cem",
+      "Emre",
+      "Ali",
+      "Can",
+      "Mert",
+      "Elif",
+      "Selin"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        4,
+        -3
+      ],
+      [
+        4,
+        -4
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Burak",
+        "dir": "north",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southeast",
+        "object": "Burak"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "south",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Cem",
+        "dir": "southeast",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Emre",
+        "dir": "north",
+        "object": "Cem"
+      },
+      {
+        "subject": "Ali",
+        "dir": "east",
+        "object": "Emre"
+      },
+      {
+        "subject": "Can",
+        "dir": "south",
+        "object": "Ali"
+      },
+      {
+        "subject": "Mert",
+        "dir": "south",
+        "object": "Can"
+      },
+      {
+        "subject": "Elif",
+        "dir": "east",
+        "object": "Mert"
+      },
+      {
+        "subject": "Selin",
+        "dir": "south",
         "object": "Elif"
       }
     ],
     "target": "Selin",
+    "reference": "Zeynep",
+    "answer": "southeast",
+    "answer_tr": "güneydoğu",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nBurak, Zeynep'in hemen kuzeyinde duruyor.\nDeniz, Burak'ın hemen güneydoğusunda duruyor.\nAyşe, Deniz'in hemen güneyinde duruyor.\nCem, Ayşe'nin hemen güneydoğusunda duruyor.\nEmre, Cem'in hemen kuzeyinde duruyor.\nAli, Emre'nin hemen doğusunda duruyor.\nCan, Ali'nin hemen güneyinde duruyor.\nMert, Can'ın hemen güneyinde duruyor.\nElif, Mert'in hemen doğusunda duruyor.\nSelin, Elif'in hemen güneyinde duruyor.\n\nSoru: Selin, Zeynep'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nBurak stands immediately north of Zeynep.\nDeniz stands immediately southeast of Burak.\nAyşe stands immediately south of Deniz.\nCem stands immediately southeast of Ayşe.\nEmre stands immediately north of Cem.\nAli stands immediately east of Emre.\nCan stands immediately south of Ali.\nMert stands immediately south of Can.\nElif stands immediately east of Mert.\nSelin stands immediately south of Elif.\n\nQuestion: In which direction is Selin from Zeynep?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S048",
+    "hops": 10,
+    "people": [
+      "Zeynep",
+      "Elif",
+      "Selin",
+      "Emre",
+      "Ayşe",
+      "Deniz",
+      "Ece",
+      "Burak",
+      "Cem",
+      "Can",
+      "Ali"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -3,
+        -1
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        -4,
+        -1
+      ],
+      [
+        -5,
+        -2
+      ],
+      [
+        -4,
+        -3
+      ],
+      [
+        -3,
+        -3
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Elif",
+        "dir": "northwest",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Selin",
+        "dir": "south",
+        "object": "Elif"
+      },
+      {
+        "subject": "Emre",
+        "dir": "southwest",
+        "object": "Selin"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "north",
+        "object": "Emre"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southwest",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northwest",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Burak",
+        "dir": "south",
+        "object": "Ece"
+      },
+      {
+        "subject": "Cem",
+        "dir": "southwest",
+        "object": "Burak"
+      },
+      {
+        "subject": "Can",
+        "dir": "southeast",
+        "object": "Cem"
+      },
+      {
+        "subject": "Ali",
+        "dir": "east",
+        "object": "Can"
+      }
+    ],
+    "target": "Ali",
+    "reference": "Zeynep",
+    "answer": "southwest",
+    "answer_tr": "güneybatı",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nElif, Zeynep'in hemen kuzeybatısında duruyor.\nSelin, Elif'in hemen güneyinde duruyor.\nEmre, Selin'in hemen güneybatısında duruyor.\nAyşe, Emre'nin hemen kuzeyinde duruyor.\nDeniz, Ayşe'nin hemen güneybatısında duruyor.\nEce, Deniz'in hemen kuzeybatısında duruyor.\nBurak, Ece'nin hemen güneyinde duruyor.\nCem, Burak'ın hemen güneybatısında duruyor.\nCan, Cem'in hemen güneydoğusunda duruyor.\nAli, Can'ın hemen doğusunda duruyor.\n\nSoru: Ali, Zeynep'e göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nElif stands immediately northwest of Zeynep.\nSelin stands immediately south of Elif.\nEmre stands immediately southwest of Selin.\nAyşe stands immediately north of Emre.\nDeniz stands immediately southwest of Ayşe.\nEce stands immediately northwest of Deniz.\nBurak stands immediately south of Ece.\nCem stands immediately southwest of Burak.\nCan stands immediately southeast of Cem.\nAli stands immediately east of Can.\n\nQuestion: In which direction is Ali from Zeynep?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S049",
+    "hops": 10,
+    "people": [
+      "Burak",
+      "Elif",
+      "Can",
+      "Selin",
+      "Zeynep",
+      "Ayşe",
+      "Ece",
+      "Cem",
+      "Mert",
+      "Emre",
+      "Deniz"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Elif",
+        "dir": "northeast",
+        "object": "Burak"
+      },
+      {
+        "subject": "Can",
+        "dir": "northwest",
+        "object": "Elif"
+      },
+      {
+        "subject": "Selin",
+        "dir": "north",
+        "object": "Can"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "southwest",
+        "object": "Selin"
+      },
+      {
+        "subject": "Ayşe",
+        "dir": "north",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Ece",
+        "dir": "northeast",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Cem",
+        "dir": "northeast",
+        "object": "Ece"
+      },
+      {
+        "subject": "Mert",
+        "dir": "north",
+        "object": "Cem"
+      },
+      {
+        "subject": "Emre",
+        "dir": "north",
+        "object": "Mert"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southwest",
+        "object": "Emre"
+      }
+    ],
+    "target": "Deniz",
+    "reference": "Burak",
+    "answer": "north",
+    "answer_tr": "kuzey",
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nElif, Burak'ın hemen kuzeydoğusunda duruyor.\nCan, Elif'in hemen kuzeybatısında duruyor.\nSelin, Can'ın hemen kuzeyinde duruyor.\nZeynep, Selin'in hemen güneybatısında duruyor.\nAyşe, Zeynep'in hemen kuzeyinde duruyor.\nEce, Ayşe'nin hemen kuzeydoğusunda duruyor.\nCem, Ece'nin hemen kuzeydoğusunda duruyor.\nMert, Cem'in hemen kuzeyinde duruyor.\nEmre, Mert'in hemen kuzeyinde duruyor.\nDeniz, Emre'nin hemen güneybatısında duruyor.\n\nSoru: Deniz, Burak'a göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nElif stands immediately northeast of Burak.\nCan stands immediately northwest of Elif.\nSelin stands immediately north of Can.\nZeynep stands immediately southwest of Selin.\nAyşe stands immediately north of Zeynep.\nEce stands immediately northeast of Ayşe.\nCem stands immediately northeast of Ece.\nMert stands immediately north of Cem.\nEmre stands immediately north of Mert.\nDeniz stands immediately southwest of Emre.\n\nQuestion: In which direction is Deniz from Burak?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+  },
+  {
+    "id": "S050",
+    "hops": 10,
+    "people": [
+      "Ece",
+      "Ayşe",
+      "Elif",
+      "Deniz",
+      "Ali",
+      "Mert",
+      "Burak",
+      "Selin",
+      "Zeynep",
+      "Emre",
+      "Can"
+    ],
+    "positions": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        1,
+        -4
+      ],
+      [
+        1,
+        -5
+      ],
+      [
+        0,
+        -6
+      ],
+      [
+        -1,
+        -6
+      ],
+      [
+        0,
+        -7
+      ],
+      [
+        0,
+        -8
+      ]
+    ],
+    "facts": [
+      {
+        "subject": "Ayşe",
+        "dir": "southwest",
+        "object": "Ece"
+      },
+      {
+        "subject": "Elif",
+        "dir": "east",
+        "object": "Ayşe"
+      },
+      {
+        "subject": "Deniz",
+        "dir": "southwest",
+        "object": "Elif"
+      },
+      {
+        "subject": "Ali",
+        "dir": "southeast",
+        "object": "Deniz"
+      },
+      {
+        "subject": "Mert",
+        "dir": "southeast",
+        "object": "Ali"
+      },
+      {
+        "subject": "Burak",
+        "dir": "south",
+        "object": "Mert"
+      },
+      {
+        "subject": "Selin",
+        "dir": "southwest",
+        "object": "Burak"
+      },
+      {
+        "subject": "Zeynep",
+        "dir": "west",
+        "object": "Selin"
+      },
+      {
+        "subject": "Emre",
+        "dir": "southeast",
+        "object": "Zeynep"
+      },
+      {
+        "subject": "Can",
+        "dir": "south",
+        "object": "Emre"
+      }
+    ],
+    "target": "Can",
     "reference": "Ece",
     "answer": "south",
     "answer_tr": "güney",
-    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nEmre, Ece'nin hemen güneyinde duruyor.\nAli, Emre'nin hemen güneydoğusunda duruyor.\nDeniz, Ali'nin hemen güneyinde duruyor.\nElif, Deniz'in hemen güneyinde duruyor.\nSelin, Elif'in hemen güneybatısında duruyor.\n\nSoru: Selin, Ece'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
-    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nEmre stands immediately south of Ece.\nAli stands immediately southeast of Emre.\nDeniz stands immediately south of Ali.\nElif stands immediately south of Deniz.\nSelin stands immediately southwest of Elif.\n\nQuestion: In which direction is Selin from Ece?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
+    "prompt_tr": "Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.\nHer cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).\n\nAyşe, Ece'nin hemen güneybatısında duruyor.\nElif, Ayşe'nin hemen doğusunda duruyor.\nDeniz, Elif'in hemen güneybatısında duruyor.\nAli, Deniz'in hemen güneydoğusunda duruyor.\nMert, Ali'nin hemen güneydoğusunda duruyor.\nBurak, Mert'in hemen güneyinde duruyor.\nSelin, Burak'ın hemen güneybatısında duruyor.\nZeynep, Selin'in hemen batısında duruyor.\nEmre, Zeynep'in hemen güneydoğusunda duruyor.\nCan, Emre'nin hemen güneyinde duruyor.\n\nSoru: Can, Ece'ye göre hangi yöndedir?\nSeçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.\nYalnızca tek satır yaz: Cevap: <yön>",
+    "prompt_en": "People stand on a square grid. North is up and east is to the right.\nEach sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).\n\nAyşe stands immediately southwest of Ece.\nElif stands immediately east of Ayşe.\nDeniz stands immediately southwest of Elif.\nAli stands immediately southeast of Deniz.\nMert stands immediately southeast of Ali.\nBurak stands immediately south of Mert.\nSelin stands immediately southwest of Burak.\nZeynep stands immediately west of Selin.\nEmre stands immediately southeast of Zeynep.\nCan stands immediately south of Emre.\n\nQuestion: In which direction is Can from Ece?\nOptions: north, south, east, west, northeast, northwest, southeast, southwest.\nWrite only one line: Answer: <direction>"
   }
 ]

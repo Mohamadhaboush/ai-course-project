@@ -54,6 +54,9 @@ def test_parse():
     assert parse_answer("Answer: north or northeast", "en") is None
     assert parse_answer("Cevap: northeast", "tr") is None          # wrong language label
     assert parse_answer("I think it is northeast of him.", "en") is None
+    assert parse_answer("Bu yüzden doğudadır. Cevap: doğu ", "tr") == "east"  # same line
+    assert parse_answer("So it is east. Answer: east", "en") == "east"
+    assert parse_answer("Ece, Zeynep'in kuzeyindedir.", "tr") is None  # no label given
     assert parse_answer("", "en") is None
     assert parse_answer(None, "en") is None
 

@@ -2,7 +2,7 @@
 
 Usage:
   python src/run_models.py --list-models     # show models available with your key
-  python src/run_models.py --pilot           # 8 cases (covering all hop counts)
+  python src/run_models.py --pilot           # 10 cases (one per hop count)
   python src/run_models.py                   # all 50 cases
 
 Needs the GROQ_API_KEY environment variable. Uses only the Python standard library.
@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://api.groq.com/openai/v1"
-PILOT_INDEXES = [0, 10, 20, 30, 40, 5, 15, 25]   # hops 1-5, plus three more
+PILOT_INDEXES = list(range(0, 50, 5))   # the first case of each hop count (1-10)
 
 
 def api_key():

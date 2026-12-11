@@ -74,878 +74,1128 @@ Zeynep stands immediately northeast of Burak.
 Question: In which direction is Zeynep from Burak?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S006,1,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S006,2,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Cem, Emre'nin hemen kuzeybatısında duruyor.
-
-Soru: Cem, Emre'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Cem stands immediately northwest of Emre.
-
-Question: In which direction is Cem from Emre?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S007,1,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ayşe, Cem'in hemen güneydoğusunda duruyor.
-
-Soru: Ayşe, Cem'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ayşe stands immediately southeast of Cem.
-
-Question: In which direction is Ayşe from Cem?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S008,1,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Mert, Elif'in hemen güneybatısında duruyor.
-
-Soru: Mert, Elif'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Mert stands immediately southwest of Elif.
-
-Question: In which direction is Mert from Elif?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S009,1,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ayşe, Elif'in hemen kuzeyinde duruyor.
-
-Soru: Ayşe, Elif'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ayşe stands immediately north of Elif.
-
-Question: In which direction is Ayşe from Elif?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S010,1,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ece, Ali'nin hemen güneyinde duruyor.
-
-Soru: Ece, Ali'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ece stands immediately south of Ali.
-
-Question: In which direction is Ece from Ali?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S011,2,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Burak, Mert'in hemen kuzeyinde duruyor.
-Cem, Burak'ın hemen güneydoğusunda duruyor.
-
-Soru: Cem, Mert'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Burak stands immediately north of Mert.
-Cem stands immediately southeast of Burak.
-
-Question: In which direction is Cem from Mert?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S012,2,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Selin, Cem'in hemen güneybatısında duruyor.
-Can, Selin'in hemen kuzeyinde duruyor.
-
-Soru: Can, Cem'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Selin stands immediately southwest of Cem.
-Can stands immediately north of Selin.
-
-Question: In which direction is Can from Cem?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S013,2,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Zeynep, Emre'nin hemen kuzeyinde duruyor.
-Selin, Zeynep'in hemen doğusunda duruyor.
-
-Soru: Selin, Emre'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Zeynep stands immediately north of Emre.
-Selin stands immediately east of Zeynep.
-
-Question: In which direction is Selin from Emre?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S014,2,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Emre, Mert'in hemen kuzeyinde duruyor.
-Ali, Emre'nin hemen batısında duruyor.
-
-Soru: Ali, Mert'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Emre stands immediately north of Mert.
-Ali stands immediately west of Emre.
-
-Question: In which direction is Ali from Mert?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S015,2,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Selin, Burak'ın hemen doğusunda duruyor.
-Zeynep, Selin'in hemen güneyinde duruyor.
-
-Soru: Zeynep, Burak'a göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Selin stands immediately east of Burak.
-Zeynep stands immediately south of Selin.
-
-Question: In which direction is Zeynep from Burak?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S016,2,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ali, Emre'nin hemen batısında duruyor.
-Can, Ali'nin hemen güneyinde duruyor.
-
-Soru: Can, Emre'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ali stands immediately west of Emre.
-Can stands immediately south of Ali.
-
-Question: In which direction is Can from Emre?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S017,2,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Deniz, Elif'in hemen kuzeybatısında duruyor.
-Zeynep, Deniz'in hemen kuzeydoğusunda duruyor.
-
-Soru: Zeynep, Elif'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Deniz stands immediately northwest of Elif.
-Zeynep stands immediately northeast of Deniz.
-
-Question: In which direction is Zeynep from Elif?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S018,2,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ayşe, Burak'ın hemen doğusunda duruyor.
-Zeynep, Ayşe'nin hemen güneybatısında duruyor.
-
-Soru: Zeynep, Burak'a göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ayşe stands immediately east of Burak.
-Zeynep stands immediately southwest of Ayşe.
-
-Question: In which direction is Zeynep from Burak?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S019,2,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Cem, Mert'in hemen doğusunda duruyor.
-Burak, Cem'in hemen doğusunda duruyor.
-
-Soru: Burak, Mert'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Cem stands immediately east of Mert.
-Burak stands immediately east of Cem.
-
-Question: In which direction is Burak from Mert?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S020,2,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ali, Ece'nin hemen batısında duruyor.
-Ayşe, Ali'nin hemen batısında duruyor.
-
-Soru: Ayşe, Ece'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ali stands immediately west of Ece.
-Ayşe stands immediately west of Ali.
-
-Question: In which direction is Ayşe from Ece?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S021,3,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Zeynep, Burak'ın hemen kuzeyinde duruyor.
-Mert, Zeynep'in hemen kuzeydoğusunda duruyor.
-Ayşe, Mert'in hemen doğusunda duruyor.
-
-Soru: Ayşe, Burak'a göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Zeynep stands immediately north of Burak.
-Mert stands immediately northeast of Zeynep.
-Ayşe stands immediately east of Mert.
-
-Question: In which direction is Ayşe from Burak?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S022,3,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Mert, Ece'nin hemen batısında duruyor.
-Zeynep, Mert'in hemen kuzeybatısında duruyor.
-Can, Zeynep'in hemen doğusunda duruyor.
-
-Soru: Can, Ece'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Mert stands immediately west of Ece.
-Zeynep stands immediately northwest of Mert.
-Can stands immediately east of Zeynep.
-
-Question: In which direction is Can from Ece?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S023,3,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Can, Deniz'in hemen güneydoğusunda duruyor.
-Ayşe, Can'ın hemen güneydoğusunda duruyor.
-Cem, Ayşe'nin hemen güneydoğusunda duruyor.
-
-Soru: Cem, Deniz'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Can stands immediately southeast of Deniz.
-Ayşe stands immediately southeast of Can.
-Cem stands immediately southeast of Ayşe.
-
-Question: In which direction is Cem from Deniz?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S024,3,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Elif, Ali'nin hemen batısında duruyor.
-Ece, Elif'in hemen güneybatısında duruyor.
-Zeynep, Ece'nin hemen güneyinde duruyor.
-
-Soru: Zeynep, Ali'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Elif stands immediately west of Ali.
-Ece stands immediately southwest of Elif.
-Zeynep stands immediately south of Ece.
-
-Question: In which direction is Zeynep from Ali?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S025,3,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Mert, Elif'in hemen kuzeyinde duruyor.
-Ece, Mert'in hemen kuzeybatısında duruyor.
-Burak, Ece'nin hemen kuzeydoğusunda duruyor.
-
-Soru: Burak, Elif'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Mert stands immediately north of Elif.
-Ece stands immediately northwest of Mert.
-Burak stands immediately northeast of Ece.
-
-Question: In which direction is Burak from Elif?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S026,3,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ece, Elif'in hemen güneydoğusunda duruyor.
-Ayşe, Ece'nin hemen güneyinde duruyor.
-Zeynep, Ayşe'nin hemen batısında duruyor.
-
-Soru: Zeynep, Elif'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ece stands immediately southeast of Elif.
-Ayşe stands immediately south of Ece.
-Zeynep stands immediately west of Ayşe.
-
-Question: In which direction is Zeynep from Elif?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S027,3,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Emre, Zeynep'in hemen güneydoğusunda duruyor.
-Deniz, Emre'nin hemen doğusunda duruyor.
-Ayşe, Deniz'in hemen kuzeydoğusunda duruyor.
-
-Soru: Ayşe, Zeynep'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Emre stands immediately southeast of Zeynep.
-Deniz stands immediately east of Emre.
-Ayşe stands immediately northeast of Deniz.
-
-Question: In which direction is Ayşe from Zeynep?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S028,3,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Emre, Deniz'in hemen kuzeybatısında duruyor.
-Ayşe, Emre'nin hemen batısında duruyor.
-Burak, Ayşe'nin hemen güneybatısında duruyor.
-
-Soru: Burak, Deniz'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Emre stands immediately northwest of Deniz.
-Ayşe stands immediately west of Emre.
-Burak stands immediately southwest of Ayşe.
-
-Question: In which direction is Burak from Deniz?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S029,3,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Can, Ayşe'nin hemen kuzeyinde duruyor.
-Emre, Can'ın hemen kuzeydoğusunda duruyor.
-Cem, Emre'nin hemen doğusunda duruyor.
-
-Soru: Cem, Ayşe'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Can stands immediately north of Ayşe.
-Emre stands immediately northeast of Can.
-Cem stands immediately east of Emre.
-
-Question: In which direction is Cem from Ayşe?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S030,3,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ayşe, Mert'in hemen kuzeybatısında duruyor.
-Elif, Ayşe'nin hemen kuzeybatısında duruyor.
-Selin, Elif'in hemen kuzeybatısında duruyor.
-
-Soru: Selin, Mert'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ayşe stands immediately northwest of Mert.
-Elif stands immediately northwest of Ayşe.
-Selin stands immediately northwest of Elif.
-
-Question: In which direction is Selin from Mert?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S031,4,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ayşe, Can'ın hemen güneydoğusunda duruyor.
-Ece, Ayşe'nin hemen güneydoğusunda duruyor.
-Ali, Ece'nin hemen güneyinde duruyor.
-Selin, Ali'nin hemen doğusunda duruyor.
-
-Soru: Selin, Can'a göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ayşe stands immediately southeast of Can.
-Ece stands immediately southeast of Ayşe.
-Ali stands immediately south of Ece.
-Selin stands immediately east of Ali.
-
-Question: In which direction is Selin from Can?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S032,4,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ali, Deniz'in hemen kuzeydoğusunda duruyor.
-Elif, Ali'nin hemen güneyinde duruyor.
-Cem, Elif'in hemen güneybatısında duruyor.
-Emre, Cem'in hemen batısında duruyor.
-
-Soru: Emre, Deniz'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ali stands immediately northeast of Deniz.
-Elif stands immediately south of Ali.
-Cem stands immediately southwest of Elif.
-Emre stands immediately west of Cem.
-
-Question: In which direction is Emre from Deniz?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S033,4,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Cem, Ayşe'nin hemen güneybatısında duruyor.
-Selin, Cem'in hemen doğusunda duruyor.
-Emre, Selin'in hemen kuzeybatısında duruyor.
-Zeynep, Emre'nin hemen kuzeydoğusunda duruyor.
+Ece, Ayşe'nin hemen kuzeybatısında duruyor.
+Zeynep, Ece'nin hemen kuzeybatısında duruyor.
 
 Soru: Zeynep, Ayşe'ye göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Cem stands immediately southwest of Ayşe.
-Selin stands immediately east of Cem.
-Emre stands immediately northwest of Selin.
-Zeynep stands immediately northeast of Emre.
+Ece stands immediately northwest of Ayşe.
+Zeynep stands immediately northwest of Ece.
 
 Question: In which direction is Zeynep from Ayşe?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S034,4,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S007,2,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Mert, Ali'nin hemen batısında duruyor.
-Ayşe, Mert'in hemen güneydoğusunda duruyor.
-Ece, Ayşe'nin hemen doğusunda duruyor.
-Burak, Ece'nin hemen güneybatısında duruyor.
+Zeynep, Deniz'in hemen güneyinde duruyor.
+Ali, Zeynep'in hemen doğusunda duruyor.
 
-Soru: Burak, Ali'ye göre hangi yöndedir?
+Soru: Ali, Deniz'e göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Mert stands immediately west of Ali.
-Ayşe stands immediately southeast of Mert.
-Ece stands immediately east of Ayşe.
-Burak stands immediately southwest of Ece.
+Zeynep stands immediately south of Deniz.
+Ali stands immediately east of Zeynep.
 
-Question: In which direction is Burak from Ali?
+Question: In which direction is Ali from Deniz?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S035,4,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S008,2,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Ece, Mert'in hemen kuzeydoğusunda duruyor.
-Ayşe, Ece'nin hemen güneydoğusunda duruyor.
-Can, Ayşe'nin hemen doğusunda duruyor.
-Cem, Can'ın hemen doğusunda duruyor.
+Ece, Emre'nin hemen güneybatısında duruyor.
+Mert, Ece'nin hemen güneybatısında duruyor.
 
-Soru: Cem, Mert'e göre hangi yöndedir?
+Soru: Mert, Emre'ye göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Ece stands immediately northeast of Mert.
-Ayşe stands immediately southeast of Ece.
-Can stands immediately east of Ayşe.
-Cem stands immediately east of Can.
+Ece stands immediately southwest of Emre.
+Mert stands immediately southwest of Ece.
 
-Question: In which direction is Cem from Mert?
+Question: In which direction is Mert from Emre?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S036,4,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S009,2,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Ali, Deniz'in hemen kuzeybatısında duruyor.
-Can, Ali'nin hemen güneybatısında duruyor.
-Ece, Can'ın hemen kuzeyinde duruyor.
-Burak, Ece'nin hemen güneybatısında duruyor.
+Ayşe, Ece'nin hemen batısında duruyor.
+Ali, Ayşe'nin hemen kuzeydoğusunda duruyor.
 
-Soru: Burak, Deniz'e göre hangi yöndedir?
+Soru: Ali, Ece'ye göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Ali stands immediately northwest of Deniz.
-Can stands immediately southwest of Ali.
-Ece stands immediately north of Can.
-Burak stands immediately southwest of Ece.
+Ayşe stands immediately west of Ece.
+Ali stands immediately northeast of Ayşe.
 
-Question: In which direction is Burak from Deniz?
+Question: In which direction is Ali from Ece?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S037,4,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S010,2,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Deniz, Ali'nin hemen güneydoğusunda duruyor.
-Burak, Deniz'in hemen kuzeyinde duruyor.
-Elif, Burak'ın hemen kuzeyinde duruyor.
-Ece, Elif'in hemen kuzeydoğusunda duruyor.
+Deniz, Selin'in hemen güneybatısında duruyor.
+Ali, Deniz'in hemen güneydoğusunda duruyor.
 
-Soru: Ece, Ali'ye göre hangi yöndedir?
+Soru: Ali, Selin'e göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Deniz stands immediately southeast of Ali.
-Burak stands immediately north of Deniz.
-Elif stands immediately north of Burak.
-Ece stands immediately northeast of Elif.
+Deniz stands immediately southwest of Selin.
+Ali stands immediately southeast of Deniz.
 
-Question: In which direction is Ece from Ali?
+Question: In which direction is Ali from Selin?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S038,4,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S011,3,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Ece, Mert'in hemen kuzeybatısında duruyor.
+Emre, Cem'in hemen güneyinde duruyor.
+Ece, Emre'nin hemen doğusunda duruyor.
+Can, Ece'nin hemen kuzeydoğusunda duruyor.
+
+Soru: Can, Cem'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Emre stands immediately south of Cem.
+Ece stands immediately east of Emre.
+Can stands immediately northeast of Ece.
+
+Question: In which direction is Can from Cem?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S012,3,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ece, Zeynep'in hemen batısında duruyor.
 Selin, Ece'nin hemen kuzeyinde duruyor.
-Emre, Selin'in hemen batısında duruyor.
-Deniz, Emre'nin hemen kuzeybatısında duruyor.
+Ayşe, Selin'in hemen güneybatısında duruyor.
 
-Soru: Deniz, Mert'e göre hangi yöndedir?
+Soru: Ayşe, Zeynep'e göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Ece stands immediately northwest of Mert.
+Ece stands immediately west of Zeynep.
 Selin stands immediately north of Ece.
-Emre stands immediately west of Selin.
-Deniz stands immediately northwest of Emre.
+Ayşe stands immediately southwest of Selin.
 
-Question: In which direction is Deniz from Mert?
+Question: In which direction is Ayşe from Zeynep?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S039,4,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S013,3,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Ali, Can'ın hemen kuzeydoğusunda duruyor.
-Zeynep, Ali'nin hemen güneyinde duruyor.
-Deniz, Zeynep'in hemen doğusunda duruyor.
-Cem, Deniz'in hemen güneybatısında duruyor.
+Selin, Cem'in hemen kuzeyinde duruyor.
+Deniz, Selin'in hemen doğusunda duruyor.
+Ece, Deniz'in hemen kuzeydoğusunda duruyor.
+
+Soru: Ece, Cem'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Selin stands immediately north of Cem.
+Deniz stands immediately east of Selin.
+Ece stands immediately northeast of Deniz.
+
+Question: In which direction is Ece from Cem?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S014,3,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Burak, Ayşe'nin hemen batısında duruyor.
+Zeynep, Burak'ın hemen batısında duruyor.
+Ali, Zeynep'in hemen kuzeydoğusunda duruyor.
+
+Soru: Ali, Ayşe'ye göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Burak stands immediately west of Ayşe.
+Zeynep stands immediately west of Burak.
+Ali stands immediately northeast of Zeynep.
+
+Question: In which direction is Ali from Ayşe?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S015,3,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Zeynep, Selin'in hemen güneydoğusunda duruyor.
+Deniz, Zeynep'in hemen güneydoğusunda duruyor.
+Ali, Deniz'in hemen güneydoğusunda duruyor.
+
+Soru: Ali, Selin'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Zeynep stands immediately southeast of Selin.
+Deniz stands immediately southeast of Zeynep.
+Ali stands immediately southeast of Deniz.
+
+Question: In which direction is Ali from Selin?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S016,4,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Selin, Can'ın hemen batısında duruyor.
+Burak, Selin'in hemen güneybatısında duruyor.
+Emre, Burak'ın hemen doğusunda duruyor.
+Cem, Emre'nin hemen güneybatısında duruyor.
 
 Soru: Cem, Can'a göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Ali stands immediately northeast of Can.
-Zeynep stands immediately south of Ali.
-Deniz stands immediately east of Zeynep.
-Cem stands immediately southwest of Deniz.
+Selin stands immediately west of Can.
+Burak stands immediately southwest of Selin.
+Emre stands immediately east of Burak.
+Cem stands immediately southwest of Emre.
 
 Question: In which direction is Cem from Can?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S040,4,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S017,4,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
+Zeynep, Deniz'in hemen güneybatısında duruyor.
+Emre, Zeynep'in hemen kuzeyinde duruyor.
+Selin, Emre'nin hemen kuzeyinde duruyor.
+Ali, Selin'in hemen doğusunda duruyor.
+
+Soru: Ali, Deniz'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Zeynep stands immediately southwest of Deniz.
+Emre stands immediately north of Zeynep.
+Selin stands immediately north of Emre.
+Ali stands immediately east of Selin.
+
+Question: In which direction is Ali from Deniz?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S018,4,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Deniz, Burak'ın hemen batısında duruyor.
+Mert, Deniz'in hemen güneydoğusunda duruyor.
+Zeynep, Mert'in hemen güneydoğusunda duruyor.
+Ece, Zeynep'in hemen güneybatısında duruyor.
+
+Soru: Ece, Burak'a göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Deniz stands immediately west of Burak.
+Mert stands immediately southeast of Deniz.
+Zeynep stands immediately southeast of Mert.
+Ece stands immediately southwest of Zeynep.
+
+Question: In which direction is Ece from Burak?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S019,4,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Can, Ece'nin hemen kuzeyinde duruyor.
+Deniz, Can'ın hemen doğusunda duruyor.
+Elif, Deniz'in hemen doğusunda duruyor.
+Burak, Elif'in hemen güneydoğusunda duruyor.
+
+Soru: Burak, Ece'ye göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Can stands immediately north of Ece.
+Deniz stands immediately east of Can.
+Elif stands immediately east of Deniz.
+Burak stands immediately southeast of Elif.
+
+Question: In which direction is Burak from Ece?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S020,4,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ali, Mert'in hemen batısında duruyor.
+Deniz, Ali'nin hemen güneybatısında duruyor.
+Selin, Deniz'in hemen batısında duruyor.
+Ayşe, Selin'in hemen kuzeyinde duruyor.
+
+Soru: Ayşe, Mert'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ali stands immediately west of Mert.
+Deniz stands immediately southwest of Ali.
+Selin stands immediately west of Deniz.
+Ayşe stands immediately north of Selin.
+
+Question: In which direction is Ayşe from Mert?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S021,5,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ece, Zeynep'in hemen kuzeydoğusunda duruyor.
+Mert, Ece'nin hemen doğusunda duruyor.
+Elif, Mert'in hemen kuzeydoğusunda duruyor.
+Emre, Elif'in hemen kuzeybatısında duruyor.
+Burak, Emre'nin hemen doğusunda duruyor.
+
+Soru: Burak, Zeynep'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ece stands immediately northeast of Zeynep.
+Mert stands immediately east of Ece.
+Elif stands immediately northeast of Mert.
+Emre stands immediately northwest of Elif.
+Burak stands immediately east of Emre.
+
+Question: In which direction is Burak from Zeynep?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S022,5,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Deniz, Can'ın hemen batısında duruyor.
+Zeynep, Deniz'in hemen kuzeybatısında duruyor.
+Mert, Zeynep'in hemen kuzeybatısında duruyor.
+Cem, Mert'in hemen batısında duruyor.
+Emre, Cem'in hemen kuzeydoğusunda duruyor.
+
+Soru: Emre, Can'a göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Deniz stands immediately west of Can.
+Zeynep stands immediately northwest of Deniz.
+Mert stands immediately northwest of Zeynep.
+Cem stands immediately west of Mert.
+Emre stands immediately northeast of Cem.
+
+Question: In which direction is Emre from Can?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S023,5,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Mert, Deniz'in hemen kuzeydoğusunda duruyor.
+Zeynep, Mert'in hemen doğusunda duruyor.
+Emre, Zeynep'in hemen güneybatısında duruyor.
+Ece, Emre'nin hemen güneybatısında duruyor.
+Ali, Ece'nin hemen doğusunda duruyor.
+
+Soru: Ali, Deniz'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Mert stands immediately northeast of Deniz.
+Zeynep stands immediately east of Mert.
+Emre stands immediately southwest of Zeynep.
+Ece stands immediately southwest of Emre.
+Ali stands immediately east of Ece.
+
+Question: In which direction is Ali from Deniz?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S024,5,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Cem, Elif'in hemen güneydoğusunda duruyor.
+Burak, Cem'in hemen güneyinde duruyor.
+Ece, Burak'ın hemen kuzeybatısında duruyor.
+Ayşe, Ece'nin hemen batısında duruyor.
+Can, Ayşe'nin hemen güneybatısında duruyor.
+
+Soru: Can, Elif'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Cem stands immediately southeast of Elif.
+Burak stands immediately south of Cem.
+Ece stands immediately northwest of Burak.
+Ayşe stands immediately west of Ece.
+Can stands immediately southwest of Ayşe.
+
+Question: In which direction is Can from Elif?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S025,5,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ayşe, Selin'in hemen güneyinde duruyor.
+Mert, Ayşe'nin hemen güneybatısında duruyor.
+Cem, Mert'in hemen kuzeyinde duruyor.
+Ece, Cem'in hemen kuzeyinde duruyor.
+Emre, Ece'nin hemen kuzeydoğusunda duruyor.
+
+Soru: Emre, Selin'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ayşe stands immediately south of Selin.
+Mert stands immediately southwest of Ayşe.
+Cem stands immediately north of Mert.
+Ece stands immediately north of Cem.
+Emre stands immediately northeast of Ece.
+
+Question: In which direction is Emre from Selin?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S026,6,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Elif, Deniz'in hemen güneydoğusunda duruyor.
+Selin, Elif'in hemen batısında duruyor.
+Ayşe, Selin'in hemen güneydoğusunda duruyor.
+Ece, Ayşe'nin hemen doğusunda duruyor.
+Ali, Ece'nin hemen güneybatısında duruyor.
+Cem, Ali'nin hemen güneybatısında duruyor.
+
+Soru: Cem, Deniz'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Elif stands immediately southeast of Deniz.
+Selin stands immediately west of Elif.
+Ayşe stands immediately southeast of Selin.
+Ece stands immediately east of Ayşe.
+Ali stands immediately southwest of Ece.
+Cem stands immediately southwest of Ali.
+
+Question: In which direction is Cem from Deniz?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S027,6,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ayşe, Mert'in hemen kuzeybatısında duruyor.
+Ece, Ayşe'nin hemen kuzeydoğusunda duruyor.
+Deniz, Ece'nin hemen güneydoğusunda duruyor.
+Selin, Deniz'in hemen güneyinde duruyor.
+Can, Selin'in hemen güneyinde duruyor.
+Cem, Can'ın hemen kuzeydoğusunda duruyor.
+
+Soru: Cem, Mert'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ayşe stands immediately northwest of Mert.
+Ece stands immediately northeast of Ayşe.
+Deniz stands immediately southeast of Ece.
+Selin stands immediately south of Deniz.
+Can stands immediately south of Selin.
+Cem stands immediately northeast of Can.
+
+Question: In which direction is Cem from Mert?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S028,6,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Emre, Selin'in hemen güneybatısında duruyor.
+Ali, Emre'nin hemen güneybatısında duruyor.
+Mert, Ali'nin hemen güneyinde duruyor.
+Ece, Mert'in hemen kuzeybatısında duruyor.
+Deniz, Ece'nin hemen kuzeydoğusunda duruyor.
+Elif, Deniz'in hemen kuzeybatısında duruyor.
+
+Soru: Elif, Selin'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Emre stands immediately southwest of Selin.
+Ali stands immediately southwest of Emre.
+Mert stands immediately south of Ali.
+Ece stands immediately northwest of Mert.
+Deniz stands immediately northeast of Ece.
+Elif stands immediately northwest of Deniz.
+
+Question: In which direction is Elif from Selin?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S029,6,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ali, Selin'in hemen batısında duruyor.
+Emre, Ali'nin hemen kuzeydoğusunda duruyor.
+Cem, Emre'nin hemen batısında duruyor.
+Burak, Cem'in hemen kuzeyinde duruyor.
+Ayşe, Burak'ın hemen doğusunda duruyor.
+Can, Ayşe'nin hemen güneydoğusunda duruyor.
+
+Soru: Can, Selin'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ali stands immediately west of Selin.
+Emre stands immediately northeast of Ali.
+Cem stands immediately west of Emre.
+Burak stands immediately north of Cem.
+Ayşe stands immediately east of Burak.
+Can stands immediately southeast of Ayşe.
+
+Question: In which direction is Can from Selin?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S030,6,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Deniz, Cem'in hemen kuzeybatısında duruyor.
+Burak, Deniz'in hemen batısında duruyor.
+Emre, Burak'ın hemen batısında duruyor.
+Selin, Emre'nin hemen batısında duruyor.
+Elif, Selin'in hemen kuzeydoğusunda duruyor.
+Can, Elif'in hemen doğusunda duruyor.
+
+Soru: Can, Cem'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Deniz stands immediately northwest of Cem.
+Burak stands immediately west of Deniz.
+Emre stands immediately west of Burak.
+Selin stands immediately west of Emre.
+Elif stands immediately northeast of Selin.
+Can stands immediately east of Elif.
+
+Question: In which direction is Can from Cem?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S031,7,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Mert, Selin'in hemen kuzeyinde duruyor.
+Zeynep, Mert'in hemen doğusunda duruyor.
+Ece, Zeynep'in hemen güneydoğusunda duruyor.
+Elif, Ece'nin hemen doğusunda duruyor.
+Ali, Elif'in hemen güneybatısında duruyor.
+Ayşe, Ali'nin hemen güneydoğusunda duruyor.
+Deniz, Ayşe'nin hemen güneyinde duruyor.
+
+Soru: Deniz, Selin'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Mert stands immediately north of Selin.
+Zeynep stands immediately east of Mert.
+Ece stands immediately southeast of Zeynep.
+Elif stands immediately east of Ece.
+Ali stands immediately southwest of Elif.
+Ayşe stands immediately southeast of Ali.
+Deniz stands immediately south of Ayşe.
+
+Question: In which direction is Deniz from Selin?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S032,7,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Zeynep, Cem'in hemen batısında duruyor.
+Emre, Zeynep'in hemen güneybatısında duruyor.
+Ece, Emre'nin hemen güneyinde duruyor.
+Elif, Ece'nin hemen güneydoğusunda duruyor.
+Can, Elif'in hemen batısında duruyor.
+Mert, Can'ın hemen kuzeydoğusunda duruyor.
+Ali, Mert'in hemen kuzeyinde duruyor.
+
+Soru: Ali, Cem'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Zeynep stands immediately west of Cem.
+Emre stands immediately southwest of Zeynep.
+Ece stands immediately south of Emre.
+Elif stands immediately southeast of Ece.
+Can stands immediately west of Elif.
+Mert stands immediately northeast of Can.
+Ali stands immediately north of Mert.
+
+Question: In which direction is Ali from Cem?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S033,7,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ece, Deniz'in hemen kuzeydoğusunda duruyor.
+Zeynep, Ece'nin hemen doğusunda duruyor.
+Emre, Zeynep'in hemen doğusunda duruyor.
+Ali, Emre'nin hemen kuzeybatısında duruyor.
+Mert, Ali'nin hemen kuzeyinde duruyor.
+Cem, Mert'in hemen güneybatısında duruyor.
+Selin, Cem'in hemen güneybatısında duruyor.
+
+Soru: Selin, Deniz'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ece stands immediately northeast of Deniz.
+Zeynep stands immediately east of Ece.
+Emre stands immediately east of Zeynep.
+Ali stands immediately northwest of Emre.
+Mert stands immediately north of Ali.
+Cem stands immediately southwest of Mert.
+Selin stands immediately southwest of Cem.
+
+Question: In which direction is Selin from Deniz?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S034,7,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Mert, Selin'in hemen kuzeydoğusunda duruyor.
+Emre, Mert'in hemen kuzeybatısında duruyor.
+Can, Emre'nin hemen güneyinde duruyor.
+Deniz, Can'ın hemen güneybatısında duruyor.
+Ali, Deniz'in hemen güneybatısında duruyor.
+Elif, Ali'nin hemen güneydoğusunda duruyor.
+Ece, Elif'in hemen kuzeydoğusunda duruyor.
+
+Soru: Ece, Selin'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Mert stands immediately northeast of Selin.
+Emre stands immediately northwest of Mert.
+Can stands immediately south of Emre.
+Deniz stands immediately southwest of Can.
+Ali stands immediately southwest of Deniz.
+Elif stands immediately southeast of Ali.
+Ece stands immediately northeast of Elif.
+
+Question: In which direction is Ece from Selin?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S035,7,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Elif, Cem'in hemen doğusunda duruyor.
+Zeynep, Elif'in hemen kuzeybatısında duruyor.
+Emre, Zeynep'in hemen kuzeydoğusunda duruyor.
+Deniz, Emre'nin hemen güneyinde duruyor.
+Ali, Deniz'in hemen kuzeydoğusunda duruyor.
+Mert, Ali'nin hemen güneydoğusunda duruyor.
+Ayşe, Mert'in hemen güneydoğusunda duruyor.
+
+Soru: Ayşe, Cem'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Elif stands immediately east of Cem.
+Zeynep stands immediately northwest of Elif.
+Emre stands immediately northeast of Zeynep.
+Deniz stands immediately south of Emre.
+Ali stands immediately northeast of Deniz.
+Mert stands immediately southeast of Ali.
+Ayşe stands immediately southeast of Mert.
+
+Question: In which direction is Ayşe from Cem?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S036,8,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Emre, Mert'in hemen güneyinde duruyor.
+Can, Emre'nin hemen doğusunda duruyor.
+Deniz, Can'ın hemen güneybatısında duruyor.
+Burak, Deniz'in hemen kuzeybatısında duruyor.
+Elif, Burak'ın hemen kuzeybatısında duruyor.
+Ayşe, Elif'in hemen güneyinde duruyor.
 Zeynep, Ayşe'nin hemen batısında duruyor.
-Elif, Zeynep'in hemen güneybatısında duruyor.
-Ali, Elif'in hemen doğusunda duruyor.
-Mert, Ali'nin hemen güneybatısında duruyor.
+Ece, Zeynep'in hemen kuzeyinde duruyor.
 
-Soru: Mert, Ayşe'ye göre hangi yöndedir?
+Soru: Ece, Mert'e göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
+Emre stands immediately south of Mert.
+Can stands immediately east of Emre.
+Deniz stands immediately southwest of Can.
+Burak stands immediately northwest of Deniz.
+Elif stands immediately northwest of Burak.
+Ayşe stands immediately south of Elif.
 Zeynep stands immediately west of Ayşe.
-Elif stands immediately southwest of Zeynep.
-Ali stands immediately east of Elif.
-Mert stands immediately southwest of Ali.
+Ece stands immediately north of Zeynep.
 
-Question: In which direction is Mert from Ayşe?
+Question: In which direction is Ece from Mert?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S041,5,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S037,8,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Emre, Ali'nin hemen batısında duruyor.
-Ece, Emre'nin hemen kuzeydoğusunda duruyor.
-Cem, Ece'nin hemen batısında duruyor.
-Can, Cem'in hemen kuzeyinde duruyor.
-Mert, Can'ın hemen doğusunda duruyor.
+Ali, Ayşe'nin hemen kuzeybatısında duruyor.
+Mert, Ali'nin hemen kuzeyinde duruyor.
+Ece, Mert'in hemen doğusunda duruyor.
+Emre, Ece'nin hemen doğusunda duruyor.
+Burak, Emre'nin hemen kuzeybatısında duruyor.
+Deniz, Burak'ın hemen doğusunda duruyor.
+Elif, Deniz'in hemen doğusunda duruyor.
+Can, Elif'in hemen doğusunda duruyor.
 
-Soru: Mert, Ali'ye göre hangi yöndedir?
+Soru: Can, Ayşe'ye göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Emre stands immediately west of Ali.
-Ece stands immediately northeast of Emre.
-Cem stands immediately west of Ece.
-Can stands immediately north of Cem.
-Mert stands immediately east of Can.
+Ali stands immediately northwest of Ayşe.
+Mert stands immediately north of Ali.
+Ece stands immediately east of Mert.
+Emre stands immediately east of Ece.
+Burak stands immediately northwest of Emre.
+Deniz stands immediately east of Burak.
+Elif stands immediately east of Deniz.
+Can stands immediately east of Elif.
 
-Question: In which direction is Mert from Ali?
+Question: In which direction is Can from Ayşe?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S042,5,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S038,8,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Deniz, Zeynep'in hemen güneybatısında duruyor.
-Burak, Deniz'in hemen güneybatısında duruyor.
-Ece, Burak'ın hemen güneydoğusunda duruyor.
-Mert, Ece'nin hemen güneydoğusunda duruyor.
-Elif, Mert'in hemen kuzeyinde duruyor.
+Can, Cem'in hemen güneybatısında duruyor.
+Ece, Can'ın hemen güneybatısında duruyor.
+Emre, Ece'nin hemen kuzeybatısında duruyor.
+Ali, Emre'nin hemen kuzeybatısında duruyor.
+Burak, Ali'nin hemen kuzeyinde duruyor.
+Ayşe, Burak'ın hemen güneydoğusunda duruyor.
+Selin, Ayşe'nin hemen kuzeyinde duruyor.
+Deniz, Selin'in hemen kuzeydoğusunda duruyor.
 
-Soru: Elif, Zeynep'e göre hangi yöndedir?
+Soru: Deniz, Cem'e göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Deniz stands immediately southwest of Zeynep.
-Burak stands immediately southwest of Deniz.
-Ece stands immediately southeast of Burak.
-Mert stands immediately southeast of Ece.
-Elif stands immediately north of Mert.
+Can stands immediately southwest of Cem.
+Ece stands immediately southwest of Can.
+Emre stands immediately northwest of Ece.
+Ali stands immediately northwest of Emre.
+Burak stands immediately north of Ali.
+Ayşe stands immediately southeast of Burak.
+Selin stands immediately north of Ayşe.
+Deniz stands immediately northeast of Selin.
 
-Question: In which direction is Elif from Zeynep?
+Question: In which direction is Deniz from Cem?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S043,5,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S039,8,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Deniz, Emre'nin hemen güneybatısında duruyor.
-Cem, Deniz'in hemen güneydoğusunda duruyor.
-Mert, Cem'in hemen kuzeydoğusunda duruyor.
-Can, Mert'in hemen kuzeyinde duruyor.
-Ali, Can'ın hemen doğusunda duruyor.
+Ayşe, Can'ın hemen güneybatısında duruyor.
+Mert, Ayşe'nin hemen güneydoğusunda duruyor.
+Deniz, Mert'in hemen kuzeydoğusunda duruyor.
+Ece, Deniz'in hemen doğusunda duruyor.
+Cem, Ece'nin hemen doğusunda duruyor.
+Emre, Cem'in hemen güneybatısında duruyor.
+Zeynep, Emre'nin hemen doğusunda duruyor.
+Ali, Zeynep'in hemen güneyinde duruyor.
+
+Soru: Ali, Can'a göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ayşe stands immediately southwest of Can.
+Mert stands immediately southeast of Ayşe.
+Deniz stands immediately northeast of Mert.
+Ece stands immediately east of Deniz.
+Cem stands immediately east of Ece.
+Emre stands immediately southwest of Cem.
+Zeynep stands immediately east of Emre.
+Ali stands immediately south of Zeynep.
+
+Question: In which direction is Ali from Can?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S040,8,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Can, Emre'nin hemen doğusunda duruyor.
+Zeynep, Can'ın hemen kuzeybatısında duruyor.
+Ece, Zeynep'in hemen güneybatısında duruyor.
+Elif, Ece'nin hemen güneydoğusunda duruyor.
+Deniz, Elif'in hemen güneybatısında duruyor.
+Selin, Deniz'in hemen kuzeybatısında duruyor.
+Ayşe, Selin'in hemen güneybatısında duruyor.
+Ali, Ayşe'nin hemen güneyinde duruyor.
 
 Soru: Ali, Emre'ye göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Deniz stands immediately southwest of Emre.
-Cem stands immediately southeast of Deniz.
-Mert stands immediately northeast of Cem.
-Can stands immediately north of Mert.
-Ali stands immediately east of Can.
+Can stands immediately east of Emre.
+Zeynep stands immediately northwest of Can.
+Ece stands immediately southwest of Zeynep.
+Elif stands immediately southeast of Ece.
+Deniz stands immediately southwest of Elif.
+Selin stands immediately northwest of Deniz.
+Ayşe stands immediately southwest of Selin.
+Ali stands immediately south of Ayşe.
 
 Question: In which direction is Ali from Emre?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S044,5,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S041,9,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Cem, Mert'in hemen güneybatısında duruyor.
-Ayşe, Cem'in hemen batısında duruyor.
-Selin, Ayşe'nin hemen güneyinde duruyor.
-Can, Selin'in hemen kuzeybatısında duruyor.
-Ali, Can'ın hemen kuzeybatısında duruyor.
-
-Soru: Ali, Mert'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Cem stands immediately southwest of Mert.
-Ayşe stands immediately west of Cem.
-Selin stands immediately south of Ayşe.
-Can stands immediately northwest of Selin.
-Ali stands immediately northwest of Can.
-
-Question: In which direction is Ali from Mert?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S045,5,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Burak, Ayşe'nin hemen güneydoğusunda duruyor.
+Deniz, Elif'in hemen doğusunda duruyor.
+Selin, Deniz'in hemen kuzeyinde duruyor.
+Ayşe, Selin'in hemen kuzeyinde duruyor.
+Cem, Ayşe'nin hemen batısında duruyor.
+Ece, Cem'in hemen kuzeybatısında duruyor.
+Zeynep, Ece'nin hemen kuzeybatısında duruyor.
+Burak, Zeynep'in hemen kuzeyinde duruyor.
 Mert, Burak'ın hemen doğusunda duruyor.
-Deniz, Mert'in hemen kuzeybatısında duruyor.
-Zeynep, Deniz'in hemen kuzeydoğusunda duruyor.
-Cem, Zeynep'in hemen kuzeyinde duruyor.
+Ali, Mert'in hemen güneydoğusunda duruyor.
 
-Soru: Cem, Ayşe'ye göre hangi yöndedir?
+Soru: Ali, Elif'e göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Burak stands immediately southeast of Ayşe.
+Deniz stands immediately east of Elif.
+Selin stands immediately north of Deniz.
+Ayşe stands immediately north of Selin.
+Cem stands immediately west of Ayşe.
+Ece stands immediately northwest of Cem.
+Zeynep stands immediately northwest of Ece.
+Burak stands immediately north of Zeynep.
 Mert stands immediately east of Burak.
-Deniz stands immediately northwest of Mert.
-Zeynep stands immediately northeast of Deniz.
-Cem stands immediately north of Zeynep.
+Ali stands immediately southeast of Mert.
 
-Question: In which direction is Cem from Ayşe?
+Question: In which direction is Ali from Elif?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S046,5,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S042,9,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
+Elif, Burak'ın hemen güneyinde duruyor.
 Ece, Elif'in hemen güneybatısında duruyor.
-Emre, Ece'nin hemen kuzeyinde duruyor.
-Can, Emre'nin hemen güneybatısında duruyor.
-Mert, Can'ın hemen kuzeyinde duruyor.
-Selin, Mert'in hemen kuzeydoğusunda duruyor.
+Zeynep, Ece'nin hemen güneybatısında duruyor.
+Ali, Zeynep'in hemen doğusunda duruyor.
+Selin, Ali'nin hemen güneydoğusunda duruyor.
+Can, Selin'in hemen doğusunda duruyor.
+Mert, Can'ın hemen güneybatısında duruyor.
+Ayşe, Mert'in hemen doğusunda duruyor.
+Cem, Ayşe'nin hemen güneybatısında duruyor.
 
-Soru: Selin, Elif'e göre hangi yöndedir?
+Soru: Cem, Burak'a göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
+Elif stands immediately south of Burak.
 Ece stands immediately southwest of Elif.
-Emre stands immediately north of Ece.
-Can stands immediately southwest of Emre.
-Mert stands immediately north of Can.
-Selin stands immediately northeast of Mert.
+Zeynep stands immediately southwest of Ece.
+Ali stands immediately east of Zeynep.
+Selin stands immediately southeast of Ali.
+Can stands immediately east of Selin.
+Mert stands immediately southwest of Can.
+Ayşe stands immediately east of Mert.
+Cem stands immediately southwest of Ayşe.
 
-Question: In which direction is Selin from Elif?
+Question: In which direction is Cem from Burak?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"
-S047,5,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+S043,9,east,doğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
 Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
 
-Emre, Ece'nin hemen güneydoğusunda duruyor.
-Deniz, Emre'nin hemen kuzeyinde duruyor.
+Burak, Cem'in hemen güneybatısında duruyor.
+Zeynep, Burak'ın hemen güneyinde duruyor.
+Elif, Zeynep'in hemen güneyinde duruyor.
+Emre, Elif'in hemen kuzeydoğusunda duruyor.
+Deniz, Emre'nin hemen kuzeydoğusunda duruyor.
+Ali, Deniz'in hemen güneyinde duruyor.
+Mert, Ali'nin hemen kuzeydoğusunda duruyor.
+Ece, Mert'in hemen kuzeydoğusunda duruyor.
+Selin, Ece'nin hemen batısında duruyor.
+
+Soru: Selin, Cem'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Burak stands immediately southwest of Cem.
+Zeynep stands immediately south of Burak.
+Elif stands immediately south of Zeynep.
+Emre stands immediately northeast of Elif.
+Deniz stands immediately northeast of Emre.
+Ali stands immediately south of Deniz.
+Mert stands immediately northeast of Ali.
+Ece stands immediately northeast of Mert.
+Selin stands immediately west of Ece.
+
+Question: In which direction is Selin from Cem?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S044,9,west,batı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Can, Burak'ın hemen doğusunda duruyor.
+Cem, Can'ın hemen kuzeyinde duruyor.
+Emre, Cem'in hemen doğusunda duruyor.
+Ece, Emre'nin hemen kuzeybatısında duruyor.
+Deniz, Ece'nin hemen batısında duruyor.
+Zeynep, Deniz'in hemen güneybatısında duruyor.
+Selin, Zeynep'in hemen güneybatısında duruyor.
+Ayşe, Selin'in hemen güneyinde duruyor.
+Elif, Ayşe'nin hemen kuzeybatısında duruyor.
+
+Soru: Elif, Burak'a göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Can stands immediately east of Burak.
+Cem stands immediately north of Can.
+Emre stands immediately east of Cem.
+Ece stands immediately northwest of Emre.
+Deniz stands immediately west of Ece.
+Zeynep stands immediately southwest of Deniz.
+Selin stands immediately southwest of Zeynep.
+Ayşe stands immediately south of Selin.
+Elif stands immediately northwest of Ayşe.
+
+Question: In which direction is Elif from Burak?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S045,9,northeast,kuzeydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Cem, Deniz'in hemen kuzeyinde duruyor.
+Ece, Cem'in hemen kuzeydoğusunda duruyor.
+Zeynep, Ece'nin hemen kuzeyinde duruyor.
+Elif, Zeynep'in hemen kuzeybatısında duruyor.
+Ali, Elif'in hemen kuzeybatısında duruyor.
+Mert, Ali'nin hemen kuzeydoğusunda duruyor.
+Can, Mert'in hemen güneydoğusunda duruyor.
+Emre, Can'ın hemen güneydoğusunda duruyor.
+Burak, Emre'nin hemen güneydoğusunda duruyor.
+
+Soru: Burak, Deniz'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Cem stands immediately north of Deniz.
+Ece stands immediately northeast of Cem.
+Zeynep stands immediately north of Ece.
+Elif stands immediately northwest of Zeynep.
+Ali stands immediately northwest of Elif.
+Mert stands immediately northeast of Ali.
+Can stands immediately southeast of Mert.
+Emre stands immediately southeast of Can.
+Burak stands immediately southeast of Emre.
+
+Question: In which direction is Burak from Deniz?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S046,10,northwest,kuzeybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ali, Cem'in hemen batısında duruyor.
+Zeynep, Ali'nin hemen kuzeybatısında duruyor.
+Emre, Zeynep'in hemen güneybatısında duruyor.
+Ece, Emre'nin hemen güneyinde duruyor.
+Ayşe, Ece'nin hemen kuzeybatısında duruyor.
+Deniz, Ayşe'nin hemen kuzeydoğusunda duruyor.
+Burak, Deniz'in hemen kuzeybatısında duruyor.
+Elif, Burak'ın hemen kuzeydoğusunda duruyor.
+Can, Elif'in hemen doğusunda duruyor.
+Mert, Can'ın hemen güneyinde duruyor.
+
+Soru: Mert, Cem'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Ali stands immediately west of Cem.
+Zeynep stands immediately northwest of Ali.
+Emre stands immediately southwest of Zeynep.
+Ece stands immediately south of Emre.
+Ayşe stands immediately northwest of Ece.
+Deniz stands immediately northeast of Ayşe.
+Burak stands immediately northwest of Deniz.
+Elif stands immediately northeast of Burak.
+Can stands immediately east of Elif.
+Mert stands immediately south of Can.
+
+Question: In which direction is Mert from Cem?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S047,10,southeast,güneydoğu,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Burak, Zeynep'in hemen kuzeyinde duruyor.
+Deniz, Burak'ın hemen güneydoğusunda duruyor.
+Ayşe, Deniz'in hemen güneyinde duruyor.
+Cem, Ayşe'nin hemen güneydoğusunda duruyor.
+Emre, Cem'in hemen kuzeyinde duruyor.
+Ali, Emre'nin hemen doğusunda duruyor.
+Can, Ali'nin hemen güneyinde duruyor.
+Mert, Can'ın hemen güneyinde duruyor.
+Elif, Mert'in hemen doğusunda duruyor.
+Selin, Elif'in hemen güneyinde duruyor.
+
+Soru: Selin, Zeynep'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Burak stands immediately north of Zeynep.
+Deniz stands immediately southeast of Burak.
+Ayşe stands immediately south of Deniz.
+Cem stands immediately southeast of Ayşe.
+Emre stands immediately north of Cem.
+Ali stands immediately east of Emre.
+Can stands immediately south of Ali.
+Mert stands immediately south of Can.
+Elif stands immediately east of Mert.
+Selin stands immediately south of Elif.
+
+Question: In which direction is Selin from Zeynep?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S048,10,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Elif, Zeynep'in hemen kuzeybatısında duruyor.
+Selin, Elif'in hemen güneyinde duruyor.
+Emre, Selin'in hemen güneybatısında duruyor.
+Ayşe, Emre'nin hemen kuzeyinde duruyor.
+Deniz, Ayşe'nin hemen güneybatısında duruyor.
+Ece, Deniz'in hemen kuzeybatısında duruyor.
+Burak, Ece'nin hemen güneyinde duruyor.
+Cem, Burak'ın hemen güneybatısında duruyor.
+Can, Cem'in hemen güneydoğusunda duruyor.
+Ali, Can'ın hemen doğusunda duruyor.
+
+Soru: Ali, Zeynep'e göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Elif stands immediately northwest of Zeynep.
+Selin stands immediately south of Elif.
+Emre stands immediately southwest of Selin.
+Ayşe stands immediately north of Emre.
+Deniz stands immediately southwest of Ayşe.
+Ece stands immediately northwest of Deniz.
+Burak stands immediately south of Ece.
+Cem stands immediately southwest of Burak.
+Can stands immediately southeast of Cem.
+Ali stands immediately east of Can.
+
+Question: In which direction is Ali from Zeynep?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S049,10,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Elif, Burak'ın hemen kuzeydoğusunda duruyor.
+Can, Elif'in hemen kuzeybatısında duruyor.
+Selin, Can'ın hemen kuzeyinde duruyor.
+Zeynep, Selin'in hemen güneybatısında duruyor.
+Ayşe, Zeynep'in hemen kuzeyinde duruyor.
+Ece, Ayşe'nin hemen kuzeydoğusunda duruyor.
+Cem, Ece'nin hemen kuzeydoğusunda duruyor.
+Mert, Cem'in hemen kuzeyinde duruyor.
+Emre, Mert'in hemen kuzeyinde duruyor.
+Deniz, Emre'nin hemen güneybatısında duruyor.
+
+Soru: Deniz, Burak'a göre hangi yöndedir?
+Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
+Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
+Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
+
+Elif stands immediately northeast of Burak.
+Can stands immediately northwest of Elif.
+Selin stands immediately north of Can.
+Zeynep stands immediately southwest of Selin.
+Ayşe stands immediately north of Zeynep.
+Ece stands immediately northeast of Ayşe.
+Cem stands immediately northeast of Ece.
+Mert stands immediately north of Cem.
+Emre stands immediately north of Mert.
+Deniz stands immediately southwest of Emre.
+
+Question: In which direction is Deniz from Burak?
+Options: north, south, east, west, northeast, northwest, southeast, southwest.
+Write only one line: Answer: <direction>"
+S050,10,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
+Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
+
+Ayşe, Ece'nin hemen güneybatısında duruyor.
+Elif, Ayşe'nin hemen doğusunda duruyor.
+Deniz, Elif'in hemen güneybatısında duruyor.
 Ali, Deniz'in hemen güneydoğusunda duruyor.
-Can, Ali'nin hemen güneydoğusunda duruyor.
-Selin, Can'ın hemen güneyinde duruyor.
+Mert, Ali'nin hemen güneydoğusunda duruyor.
+Burak, Mert'in hemen güneyinde duruyor.
+Selin, Burak'ın hemen güneybatısında duruyor.
+Zeynep, Selin'in hemen batısında duruyor.
+Emre, Zeynep'in hemen güneydoğusunda duruyor.
+Can, Emre'nin hemen güneyinde duruyor.
 
-Soru: Selin, Ece'ye göre hangi yöndedir?
+Soru: Can, Ece'ye göre hangi yöndedir?
 Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
 Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
 Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
 
-Emre stands immediately southeast of Ece.
-Deniz stands immediately north of Emre.
+Ayşe stands immediately southwest of Ece.
+Elif stands immediately east of Ayşe.
+Deniz stands immediately southwest of Elif.
 Ali stands immediately southeast of Deniz.
-Can stands immediately southeast of Ali.
-Selin stands immediately south of Can.
+Mert stands immediately southeast of Ali.
+Burak stands immediately south of Mert.
+Selin stands immediately southwest of Burak.
+Zeynep stands immediately west of Selin.
+Emre stands immediately southeast of Zeynep.
+Can stands immediately south of Emre.
 
-Question: In which direction is Selin from Ece?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S048,5,southwest,güneybatı,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Ece, Zeynep'in hemen kuzeybatısında duruyor.
-Selin, Ece'nin hemen güneybatısında duruyor.
-Deniz, Selin'in hemen güneybatısında duruyor.
-Emre, Deniz'in hemen güneydoğusunda duruyor.
-Cem, Emre'nin hemen kuzeydoğusunda duruyor.
-
-Soru: Cem, Zeynep'e göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Ece stands immediately northwest of Zeynep.
-Selin stands immediately southwest of Ece.
-Deniz stands immediately southwest of Selin.
-Emre stands immediately southeast of Deniz.
-Cem stands immediately northeast of Emre.
-
-Question: In which direction is Cem from Zeynep?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S049,5,north,kuzey,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Elif, Can'ın hemen güneybatısında duruyor.
-Ece, Elif'in hemen kuzeyinde duruyor.
-Ali, Ece'nin hemen batısında duruyor.
-Selin, Ali'nin hemen kuzeydoğusunda duruyor.
-Deniz, Selin'in hemen kuzeydoğusunda duruyor.
-
-Soru: Deniz, Can'a göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Elif stands immediately southwest of Can.
-Ece stands immediately north of Elif.
-Ali stands immediately west of Ece.
-Selin stands immediately northeast of Ali.
-Deniz stands immediately northeast of Selin.
-
-Question: In which direction is Deniz from Can?
-Options: north, south, east, west, northeast, northwest, southeast, southwest.
-Write only one line: Answer: <direction>"
-S050,5,south,güney,"Kişiler kare bir ızgara üzerinde duruyor. Kuzey yukarı, doğu sağ taraftır.
-Her cümle, bir kişinin diğerinden tam bir birim uzakta olduğunu söyler (çapraz yönlerde bir çapraz birim).
-
-Emre, Ece'nin hemen güneyinde duruyor.
-Ali, Emre'nin hemen güneydoğusunda duruyor.
-Deniz, Ali'nin hemen güneyinde duruyor.
-Elif, Deniz'in hemen güneyinde duruyor.
-Selin, Elif'in hemen güneybatısında duruyor.
-
-Soru: Selin, Ece'ye göre hangi yöndedir?
-Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı.
-Yalnızca tek satır yaz: Cevap: <yön>","People stand on a square grid. North is up and east is to the right.
-Each sentence says that one person is exactly one unit away from another (one diagonal unit for diagonal directions).
-
-Emre stands immediately south of Ece.
-Ali stands immediately southeast of Emre.
-Deniz stands immediately south of Ali.
-Elif stands immediately south of Deniz.
-Selin stands immediately southwest of Elif.
-
-Question: In which direction is Selin from Ece?
+Question: In which direction is Can from Ece?
 Options: north, south, east, west, northeast, northwest, southeast, southwest.
 Write only one line: Answer: <direction>"

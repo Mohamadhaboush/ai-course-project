@@ -2,8 +2,9 @@
 
 Rule:
 1. Remove any <think>...</think> block.
-2. Take the LAST line of the form "Cevap: X" (Turkish) or "Answer: X" (English).
-   If there is no such line, use the whole response.
+2. Take the text after the LAST "Cevap:" (Turkish) or "Answer:" (English), up to the
+   end of that line. It may follow other text on the same line.
+   If there is no such marker, use the whole response.
 3. Normalize X: lower-case (Turkish rules for Turkish), remove markdown/punctuation,
    join "north-east" / "north east" into "northeast".
 4. X must be EXACTLY one of the 8 labels of that language. Otherwise the answer is
@@ -40,7 +41,7 @@ def parse_answer(response, lang):
     if response is None:
         return None
     text = re.sub(r"<think>.*?</think>", "", response, flags=re.S | re.I)
-    pattern = re.compile(rf"^\W*{KEY[lang]}\W*\s*:\s*(.+)$", re.I | re.M)
+    pattern = re.compile(rf"^.*\b{KEY[lang]}\W*:\s*(.+)$", re.I | re.M)
     if lang == "tr":
         matches = [m.group(1) for m in pattern.finditer(lower(text, "tr"))]
     else:
