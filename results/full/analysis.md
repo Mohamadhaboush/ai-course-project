@@ -5,7 +5,7 @@
 | gpt-oss-120b | EN | 25/25 | 25/25 | 15/15 |
 | gpt-oss-120b | TR | 25/25 | 25/25 | 15/15 |
 | gpt-oss-20b | EN | 25/25 | 25/25 | 15/15 |
-| gpt-oss-20b | TR | 25/25 | 19/25 | 12/15 |
+| gpt-oss-20b | TR | 25/25 | 20/25 | 13/15 |
 | qwen3.8-27b | EN | 25/25 | 20/25 | 11/15 |
 | qwen3.8-27b | TR | 15/25 | 9/25 | 6/15 |
 
@@ -13,11 +13,11 @@
 
 | model | language | tokens min / mean / max | answers with written steps: correct | bare answers: correct |
 |---|---|---|---|---|
-| gpt-oss-120b | EN | 19 / 142 / 243 | - | 50/50 |
-| gpt-oss-120b | TR | 40 / 165 / 319 | - | 50/50 |
-| gpt-oss-20b | EN | 19 / 118 / 214 | - | 50/50 |
-| gpt-oss-20b | TR | 36 / 138 / 271 | - | 44/50 |
-| qwen3.8-27b | EN | 4 / 278 / 526 | 37/38 | 8/12 |
+| gpt-oss-120b | EN | 19 / 142 / 247 | - | 50/50 |
+| gpt-oss-120b | TR | 40 / 164 / 309 | - | 50/50 |
+| gpt-oss-20b | EN | 15 / 120 / 214 | - | 50/50 |
+| gpt-oss-20b | TR | 34 / 138 / 260 | - | 45/50 |
+| qwen3.8-27b | EN | 4 / 279 / 524 | 37/38 | 8/12 |
 | qwen3.8-27b | TR | 7 / 9 / 10 | - | 24/50 |
 
 Written steps versus bare answers on the longest chains (8-10 hops):
@@ -29,8 +29,8 @@ Written steps versus bare answers on the longest chains (8-10 hops):
 | model | only TR correct | only EN correct | exact sign test p |
 |---|---|---|---|
 | gpt-oss-120b | 0 | 0 | 1 |
-| gpt-oss-20b | 0 | 6 | 0.031 |
-| qwen3.8-27b | 1 | 22 | 5.7e-06 |
+| gpt-oss-20b | 0 | 5 | 0.062 |
+| qwen3.8-27b | 2 | 23 | 1.9e-05 |
 
 ## Error types
 
@@ -39,8 +39,8 @@ Written steps versus bare answers on the longest chains (8-10 hops):
 | gpt-oss-120b | EN | 0 | 0 | 0 | 0 | 0 of 0 | 0 of 0 |
 | gpt-oss-120b | TR | 0 | 0 | 0 | 0 | 0 of 0 | 0 of 0 |
 | gpt-oss-20b | EN | 0 | 0 | 0 | 0 | 0 of 0 | 0 of 0 |
-| gpt-oss-20b | TR | 6 | 2 | 1 | 3 | 3 of 6 | 0 of 6 |
-| qwen3.8-27b | EN | 5 | 2 | 0 | 3 | 1 of 4 | 0 of 5 |
+| gpt-oss-20b | TR | 5 | 2 | 1 | 2 | 2 of 5 | 0 of 5 |
+| qwen3.8-27b | EN | 5 | 3 | 0 | 2 | 0 of 4 | 0 of 5 |
 | qwen3.8-27b | TR | 26 | 14 | 5 | 7 | 9 of 25 | 1 of 21 |
 
 ## Correct direction type: straight or diagonal
@@ -50,8 +50,8 @@ Written steps versus bare answers on the longest chains (8-10 hops):
 | gpt-oss-120b | EN | 26/26 | 24/24 |
 | gpt-oss-120b | TR | 26/26 | 24/24 |
 | gpt-oss-20b | EN | 26/26 | 24/24 |
-| gpt-oss-20b | TR | 24/26 | 20/24 |
-| qwen3.8-27b | EN | 23/26 | 22/24 |
+| gpt-oss-20b | TR | 24/26 | 21/24 |
+| qwen3.8-27b | EN | 22/26 | 23/24 |
 | qwen3.8-27b | TR | 10/26 | 14/24 |
 
 ## Every wrong answer
@@ -63,10 +63,9 @@ Written steps versus bare answers on the longest chains (8-10 hops):
 | gpt-oss-20b | TR | S034 | 7 | south | southeast | extra axis | no | northeast |
 | gpt-oss-20b | TR | S040 | 8 | southwest | south | missing axis | no | south |
 | gpt-oss-20b | TR | S041 | 9 | north | northeast | extra axis | no | southeast |
-| gpt-oss-20b | TR | S045 | 9 | northeast | southeast | other | no | southeast |
 | qwen3.8-27b | EN | S034 | 7 | south | north | other | yes | northeast |
 | qwen3.8-27b | EN | S036 | 8 | west | northwest | extra axis | no | north |
-| qwen3.8-27b | EN | S038 | 8 | northwest | northeast | other | no | northeast |
+| qwen3.8-27b | EN | S041 | 9 | north | northeast | extra axis | no | southeast |
 | qwen3.8-27b | EN | S046 | 10 | northwest | southeast | other | no | south |
 | qwen3.8-27b | EN | S050 | 10 | south | southeast | extra axis | no | south |
 | qwen3.8-27b | TR | S007 | 2 | southeast | northeast | other | no | east |

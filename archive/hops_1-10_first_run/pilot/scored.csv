@@ -1,0 +1,214 @@
+﻿id,model,lang,hops,gold,pred,valid,correct,response
+S001,gpt-oss-120b,en,1,north,north,True,True,Answer: north
+S006,gpt-oss-120b,en,2,northwest,northwest,True,True,Answer: northwest
+S011,gpt-oss-120b,en,3,east,east,True,True,Answer: east
+S016,gpt-oss-120b,en,4,southwest,southwest,True,True,Answer: southwest
+S021,gpt-oss-120b,en,5,northeast,northeast,True,True,Answer: northeast
+S026,gpt-oss-120b,en,6,south,south,True,True,Answer: south
+S031,gpt-oss-120b,en,7,southeast,southeast,True,True,Answer: southeast
+S036,gpt-oss-120b,en,8,west,west,True,True,Answer: west
+S041,gpt-oss-120b,en,9,north,north,True,True,Answer: north
+S046,gpt-oss-120b,en,10,northwest,northwest,True,True,Answer: northwest
+S001,gpt-oss-120b,tr,1,north,north,True,True,Cevap: kuzey
+S006,gpt-oss-120b,tr,2,northwest,northwest,True,True,Cevap: kuzeybatı
+S011,gpt-oss-120b,tr,3,east,east,True,True,Cevap: doğu
+S016,gpt-oss-120b,tr,4,southwest,southwest,True,True,Cevap: güneybatı
+S021,gpt-oss-120b,tr,5,northeast,northeast,True,True,Cevap: kuzeydoğu
+S026,gpt-oss-120b,tr,6,south,south,True,True,Cevap: güney
+S031,gpt-oss-120b,tr,7,southeast,southeast,True,True,Cevap: güneydoğu
+S036,gpt-oss-120b,tr,8,west,west,True,True,Cevap: batı
+S041,gpt-oss-120b,tr,9,north,north,True,True,Cevap: kuzey
+S046,gpt-oss-120b,tr,10,northwest,northwest,True,True,Cevap: kuzeybatı
+S001,gpt-oss-20b,en,1,north,north,True,True,Answer: north
+S006,gpt-oss-20b,en,2,northwest,northwest,True,True,Answer: northwest
+S011,gpt-oss-20b,en,3,east,east,True,True,Answer: east
+S016,gpt-oss-20b,en,4,southwest,southwest,True,True,Answer: southwest
+S021,gpt-oss-20b,en,5,northeast,northeast,True,True,Answer: northeast
+S026,gpt-oss-20b,en,6,south,south,True,True,Answer: south
+S031,gpt-oss-20b,en,7,southeast,southeast,True,True,Answer: southeast
+S036,gpt-oss-20b,en,8,west,west,True,True,Answer: west
+S041,gpt-oss-20b,en,9,north,north,True,True,Answer: north
+S046,gpt-oss-20b,en,10,northwest,northwest,True,True,Answer: northwest
+S001,gpt-oss-20b,tr,1,north,north,True,True,Cevap: kuzey
+S006,gpt-oss-20b,tr,2,northwest,northwest,True,True,Cevap: kuzeybatı
+S011,gpt-oss-20b,tr,3,east,east,True,True,Cevap: doğu
+S016,gpt-oss-20b,tr,4,southwest,southwest,True,True,Cevap: güneybatı
+S021,gpt-oss-20b,tr,5,northeast,northeast,True,True,Cevap: kuzeydoğu
+S026,gpt-oss-20b,tr,6,south,south,True,True,Cevap: güney
+S031,gpt-oss-20b,tr,7,southeast,southeast,True,True,Cevap: güneydoğu
+S036,gpt-oss-20b,tr,8,west,west,True,True,Cevap: batı
+S041,gpt-oss-20b,tr,9,north,northeast,True,False,Cevap: kuzeydoğu
+S046,gpt-oss-20b,tr,10,northwest,northwest,True,True,Cevap: kuzeybatı
+S001,qwen3.8-27b,en,1,north,north,True,True,Answer: north
+S006,qwen3.8-27b,en,2,northwest,northwest,True,True,"Let's assign coordinates to the people on the square grid. Let $(x, y)$ represent a position, where $x$ increases to the east and $y$ increases to the north.
+
+1.  **Ece stands immediately northwest of Ayşe.**
+    *   ""Northwest"" means one unit north and one unit west.
+    *   Let Ayşe's position be $(x_A, y_A)$.
+    *   Then Ece's position is $(x_A - 1, y_A + 1)$.
+
+2.  **Zeynep stands immediately northwest of Ece.**
+    *   Using Ece's position $(x_E, y_E) = (x_A - 1, y_A + 1)$.
+    *   Zeynep's position is $(x_E - 1, y_E + 1)$.
+    *   Substituting Ece's coordinates:
+        $x_Z = (x_A - 1) - 1 = x_A - 2$
+        $y_Z = (y_A + 1) + 1 = y_A + 2$
+
+3.  **Determine the direction of Zeynep from Ayşe.**
+    *   Ayşe is at $(x_A, y_A)$.
+    *   Zeynep is at $(x_A - 2, y_A + 2)$.
+    *   The displacement from Ayşe to Zeynep is $\Delta x = -2$ (2 units West) and $\Delta y = +2$ (2 units North).
+    *   A displacement that is equal parts North and West corresponds to the **Northwest** direction.
+
+Answer: northwest"
+S011,qwen3.8-27b,en,3,east,east,True,True,"Let's assign coordinates to the people on the grid. Let Cem be at position $(0, 0)$.
+
+1.  **Emre stands immediately south of Cem.**
+    South means decreasing the y-coordinate by 1.
+    Emre is at $(0, -1)$.
+
+2.  **Ece stands immediately east of Emre.**
+    East means increasing the x-coordinate by 1.
+    Ece is at $(0 + 1, -1) = (1, -1)$.
+
+3.  **Can stands immediately northeast of Ece.**
+    Northeast means increasing the x-coordinate by 1 and increasing the y-coordinate by 1.
+    Can is at $(1 + 1, -1 + 1) = (2, 0)$.
+
+Now we determine the direction of Can from Cem.
+Cem is at $(0, 0)$.
+Can is at $(2, 0)$.
+
+The vector from Cem to Can is $(2 - 0, 0 - 0) = (2, 0)$.
+This vector points directly to the right, which is East.
+
+Answer: east"
+S016,qwen3.8-27b,en,4,southwest,southwest,True,True,"Let's assign coordinates to the people, starting with Can at $(0, 0)$.
+
+1.  **Selin stands immediately west of Can.**
+    *   West means decreasing x-coordinate.
+    *   Selin is at $(-1, 0)$.
+
+2.  **Burak stands immediately southwest of Selin.**
+    *   Southwest means decreasing x and decreasing y.
+    *   Burak is at $(-1 - 1, 0 - 1) = (-2, -1)$.
+
+3.  **Emre stands immediately east of Burak.**
+    *   East means increasing x-coordinate.
+    *   Emre is at $(-2 + 1, -1) = (-1, -1)$.
+
+4.  **Cem stands immediately southwest of Emre.**
+    *   Southwest means decreasing x and decreasing y.
+    *   Cem is at $(-1 - 1, -1 - 1) = (-2, -2)$.
+
+Now we determine the direction of Cem from Can.
+*   Can is at $(0, 0)$.
+*   Cem is at $(-2, -2)$.
+
+The vector from Can to Cem is $(-2, -2)$.
+*   The x-coordinate is negative (West).
+*   The y-coordinate is negative (South).
+*   Since the magnitudes are equal, the direction is exactly Southwest.
+
+Answer: southwest"
+S021,qwen3.8-27b,en,5,northeast,northeast,True,True,"Let's assign coordinates to each person, starting with Zeynep at $(0,0)$.
+1.  **Ece** stands immediately northeast of Zeynep.
+    *   Northeast means $+1$ in x (east) and $+1$ in y (north).
+    *   Ece is at $(1, 1)$.
+2.  **Mert** stands immediately east of Ece.
+    *   East means $+1$ in x and $0$ in y.
+    *   Mert is at $(1+1, 1) = (2, 1)$.
+3.  **Elif** stands immediately northeast of Mert.
+    *   Northeast means $+1$ in x and $+1$ in y.
+    *   Elif is at $(2+1, 1+1) = (3, 2)$.
+4.  **Emre** stands immediately northwest of Elif.
+    *   Northwest means $-1$ in x and $+1$ in y.
+    *   Emre is at $(3-1, 2+1) = (2, 3)$.
+5.  **Burak** stands immediately east of Emre.
+    *   East means $+1$ in x and $0$ in y.
+    *   Burak is at $(2+1, 3) = (3, 3)$.
+
+Now we determine the direction of Burak $(3, 3)$ from Zeynep $(0, 0)$.
+*   Change in x: $3 - 0 = +3$ (East)
+*   Change in y: $3 - 0 = +3$ (North)
+
+Since Burak is both East and North of Zeynep by equal amounts, the direction is Northeast.
+
+Answer: northeast"
+S026,qwen3.8-27b,en,6,south,south,True,True,"Let's assign coordinates to each person, starting with Deniz at $(0,0)$.
+North is $+y$, East is $+x$.
+
+1.  **Deniz**: $(0, 0)$
+2.  **Elif** stands immediately southeast of Deniz.
+    Southeast means $+x, -y$.
+    Elif: $(1, -1)$
+3.  **Selin** stands immediately west of Elif.
+    West means $-x$.
+    Selin: $(1-1, -1) = (0, -1)$
+4.  **Ayşe** stands immediately southeast of Selin.
+    Southeast means $+x, -y$.
+    Ayşe: $(0+1, -1-1) = (1, -2)$
+5.  **Ece** stands immediately east of Ayşe.
+    East means $+x$.
+    Ece: $(1+1, -2) = (2, -2)$
+6.  **Ali** stands immediately southwest of Ece.
+    Southwest means $-x, -y$.
+    Ali: $(2-1, -2-1) = (1, -3)$
+7.  **Cem** stands immediately southwest of Ali.
+    Southwest means $-x, -y$.
+    Cem: $(1-1, -3-1) = (0, -4)$
+
+Now we determine the direction of Cem from Deniz.
+Deniz is at $(0, 0)$.
+Cem is at $(0, -4)$.
+
+The x-coordinate is the same ($0$), so there is no east or west component.
+The y-coordinate of Cem is less than Deniz ($-4 < 0$), which means Cem is directly south of Deniz.
+
+Answer: south"
+S031,qwen3.8-27b,en,7,southeast,southeast,True,True,"Let Selin be at $(0,0)$.
+1.  Mert is immediately north of Selin: Mert is at $(0,1)$.
+2.  Zeynep is immediately east of Mert: Zeynep is at $(1,1)$.
+3.  Ece is immediately southeast of Zeynep: Southeast means $+1$ east, $-1$ north. Ece is at $(1+1, 1-1) = (2,0)$.
+4.  Elif is immediately east of Ece: Elif is at $(2+1, 0) = (3,0)$.
+5.  Ali is immediately southwest of Elif: Southwest means $-1$ east, $-1$ north. Ali is at $(3-1, 0-1) = (2,-1)$.
+6.  Ayşe is immediately southeast of Ali: Southeast means $+1$ east, $-1$ north. Ayşe is at $(2+1, -1-1) = (3,-2)$.
+7.  Deniz is immediately south of Ayşe: South means $0$ east, $-1$ north. Deniz is at $(3, -2-1) = (3,-3)$.
+
+Selin is at $(0,0)$.
+Deniz is at $(3,-3)$.
+
+The vector from Selin to Deniz is $(3, -3)$.
+Since the x-coordinate is positive (East) and the y-coordinate is negative (South), the direction is Southeast.
+
+Answer: southeast"
+S036,qwen3.8-27b,en,8,west,northwest,True,False,Answer: northwest
+S041,qwen3.8-27b,en,9,north,north,True,True,"Let's assign coordinates to each person, starting with Elif at $(0,0)$.
+1.  **Elif**: $(0,0)$
+2.  **Deniz** is immediately east of Elif: $(1,0)$
+3.  **Selin** is immediately north of Deniz: $(1,1)$
+4.  **Ayşe** is immediately north of Selin: $(1,2)$
+5.  **Cem** is immediately west of Ayşe: $(0,2)$
+6.  **Ece** is immediately northwest of Cem: $(-1,3)$
+7.  **Zeynep** is immediately northwest of Ece: $(-2,4)$
+8.  **Burak** is immediately north of Zeynep: $(-2,5)$
+9.  **Mert** is immediately east of Burak: $(-1,5)$
+10. **Ali** is immediately southeast of Mert: $(0,4)$
+
+Now, we determine the direction of Ali $(0,4)$ from Elif $(0,0)$.
+The change in x-coordinate is $0 - 0 = 0$.
+The change in y-coordinate is $4 - 0 = 4$.
+Since the x-coordinate is the same and the y-coordinate is positive (north), Ali is directly north of Elif.
+
+Answer: north"
+S046,qwen3.8-27b,en,10,northwest,southeast,True,False,Answer: southeast
+S001,qwen3.8-27b,tr,1,north,north,True,True,Cevap: kuzey
+S006,qwen3.8-27b,tr,2,northwest,northwest,True,True,Cevap: kuzeybatı
+S011,qwen3.8-27b,tr,3,east,northeast,True,False,Cevap: kuzeydoğu
+S016,qwen3.8-27b,tr,4,southwest,southwest,True,True,Cevap: güneybatı
+S021,qwen3.8-27b,tr,5,northeast,northeast,True,True,Cevap: kuzeydoğu
+S026,qwen3.8-27b,tr,6,south,southwest,True,False,Cevap: güneybatı
+S031,qwen3.8-27b,tr,7,southeast,southeast,True,True,Cevap: güneydoğu
+S036,qwen3.8-27b,tr,8,west,northwest,True,False,Cevap: kuzeybatı
+S041,qwen3.8-27b,tr,9,north,north,True,True,Cevap: kuzey
+S046,qwen3.8-27b,tr,10,northwest,north,True,False,Cevap: kuzey

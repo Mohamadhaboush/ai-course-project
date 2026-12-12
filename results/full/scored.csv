@@ -193,7 +193,7 @@ S041,gpt-oss-20b,tr,9,north,northeast,True,False,Cevap: kuzeydoğu
 S042,gpt-oss-20b,tr,9,south,south,True,True,Cevap: güney
 S043,gpt-oss-20b,tr,9,east,east,True,True,Cevap: doğu
 S044,gpt-oss-20b,tr,9,west,west,True,True,Cevap: batı
-S045,gpt-oss-20b,tr,9,northeast,southeast,True,False,Cevap: güneydoğu
+S045,gpt-oss-20b,tr,9,northeast,northeast,True,True,Cevap: kuzeydoğu
 S046,gpt-oss-20b,tr,10,northwest,northwest,True,True,Cevap: kuzeybatı
 S047,gpt-oss-20b,tr,10,southeast,southeast,True,True,Cevap: güneydoğu
 S048,gpt-oss-20b,tr,10,southwest,southwest,True,True,Cevap: güneybatı
@@ -207,7 +207,7 @@ S005,qwen3.8-27b,en,1,northeast,northeast,True,True,Answer: northeast
 S006,qwen3.8-27b,en,2,northwest,northwest,True,True,"Let's assign coordinates to the people on the square grid. Let $(x, y)$ represent a position, where $x$ increases to the east and $y$ increases to the north.
 
 1.  **Ece stands immediately northwest of Ayşe.**
-    *   ""Northwest"" means one unit north and one unit west.
+    *   ""Immediately northwest"" means one unit west and one unit north.
     *   Let Ayşe's position be $(x_A, y_A)$.
     *   Then Ece's position is $(x_A - 1, y_A + 1)$.
 
@@ -217,12 +217,13 @@ S006,qwen3.8-27b,en,2,northwest,northwest,True,True,"Let's assign coordinates to
     *   Substituting Ece's coordinates:
         $x_Z = (x_A - 1) - 1 = x_A - 2$
         $y_Z = (y_A + 1) + 1 = y_A + 2$
+    *   So, Zeynep's position is $(x_A - 2, y_A + 2)$.
 
 3.  **Determine the direction of Zeynep from Ayşe.**
-    *   Ayşe is at $(x_A, y_A)$.
-    *   Zeynep is at $(x_A - 2, y_A + 2)$.
-    *   The displacement from Ayşe to Zeynep is $\Delta x = -2$ (2 units West) and $\Delta y = +2$ (2 units North).
-    *   A displacement that is equal parts North and West corresponds to the **Northwest** direction.
+    *   The vector from Ayşe to Zeynep is $(x_Z - x_A, y_Z - y_A)$.
+    *   $\Delta x = (x_A - 2) - x_A = -2$ (2 units West)
+    *   $\Delta y = (y_A + 2) - y_A = +2$ (2 units North)
+    *   A displacement of equal magnitude West and North corresponds to the **northwest** direction.
 
 Answer: northwest"
 S007,qwen3.8-27b,en,2,southeast,southeast,True,True,"Let's assign coordinates to the people to determine their relative positions. Let Deniz be at position $(0, 0)$.
@@ -311,27 +312,24 @@ S012,qwen3.8-27b,en,3,west,west,True,True,"Let's assign coordinates to the peopl
     Since Ece is immediately west, Ece's position is $(x_Z - 1, y_Z)$.
 
 2.  **Selin stands immediately north of Ece.**
-    Selin's position is $(x_E, y_E + 1)$.
-    Substituting Ece's coordinates: Selin is at $((x_Z - 1), y_Z + 1)$.
+    Selin's position is one unit north of Ece.
+    Selin's position is $(x_Z - 1, y_Z + 1)$.
 
 3.  **Ayşe stands immediately southwest of Selin.**
-    ""Southwest"" means one unit south and one unit west.
-    Ayşe's position is $(x_S - 1, y_S - 1)$.
+    ""Immediately southwest"" means one unit west and one unit south.
+    Ayşe's position is $(x_{Selin} - 1, y_{Selin} - 1)$.
     Substituting Selin's coordinates:
-    $x_A = (x_Z - 1) - 1 = x_Z - 2$
-    $y_A = (y_Z + 1) - 1 = y_Z$
-    So, Ayşe is at $(x_Z - 2, y_Z)$.
+    Ayşe's position is $((x_Z - 1) - 1, (y_Z + 1) - 1) = (x_Z - 2, y_Z)$.
 
-Now, we determine the direction of Ayşe from Zeynep.
+Now, we need to determine the direction of Ayşe from Zeynep.
 Zeynep is at $(x_Z, y_Z)$.
 Ayşe is at $(x_Z - 2, y_Z)$.
 
 The difference in coordinates is:
-$\Delta x = x_A - x_Z = (x_Z - 2) - x_Z = -2$
-$\Delta y = y_A - y_Z = y_Z - y_Z = 0$
+$\Delta x = x_{Ayse} - x_{Zeynep} = (x_Z - 2) - x_Z = -2$
+$\Delta y = y_{Ayse} - y_{Zeynep} = y_Z - y_Z = 0$
 
-A negative $\Delta x$ indicates a direction to the west. A zero $\Delta y$ indicates no change in the north-south direction.
-Therefore, Ayşe is directly west of Zeynep.
+Since $\Delta x$ is negative and $\Delta y$ is zero, Ayşe is directly to the west of Zeynep.
 
 Answer: west"
 S013,qwen3.8-27b,en,3,northeast,northeast,True,True,"Let's assign coordinates to the people on the grid. Let Cem be at the origin $(0,0)$.
@@ -383,35 +381,32 @@ Moving 1 unit West and 1 unit North corresponds to the **northwest** direction.
 
 Answer: northwest"
 S015,qwen3.8-27b,en,3,southeast,southeast,True,True,Answer: southeast
-S016,qwen3.8-27b,en,4,southwest,southwest,True,True,"Let's assign coordinates to the people on the grid. Let $(x, y)$ represent a position where $x$ is the east-west coordinate (increasing to the east) and $y$ is the north-south coordinate (increasing to the north).
+S016,qwen3.8-27b,en,4,southwest,southwest,True,True,"Let's assign coordinates to the people, starting with Can at $(0, 0)$.
 
 1.  **Selin stands immediately west of Can.**
-    Let Can be at $(0, 0)$.
-    Then Selin is at $(-1, 0)$.
+    *   West means decreasing x-coordinate.
+    *   Selin is at $(-1, 0)$.
 
 2.  **Burak stands immediately southwest of Selin.**
-    Southwest means one unit west and one unit south.
-    Selin is at $(-1, 0)$.
-    Burak is at $(-1 - 1, 0 - 1) = (-2, -1)$.
+    *   Southwest means decreasing x and decreasing y.
+    *   Burak is at $(-1 - 1, 0 - 1) = (-2, -1)$.
 
 3.  **Emre stands immediately east of Burak.**
-    East means one unit to the right (increase $x$ by 1).
-    Burak is at $(-2, -1)$.
-    Emre is at $(-2 + 1, -1) = (-1, -1)$.
+    *   East means increasing x-coordinate.
+    *   Emre is at $(-2 + 1, -1) = (-1, -1)$.
 
 4.  **Cem stands immediately southwest of Emre.**
-    Southwest means one unit west and one unit south.
-    Emre is at $(-1, -1)$.
-    Cem is at $(-1 - 1, -1 - 1) = (-2, -2)$.
+    *   Southwest means decreasing x and decreasing y.
+    *   Cem is at $(-1 - 1, -1 - 1) = (-2, -2)$.
 
 Now we determine the direction of Cem from Can.
-Can is at $(0, 0)$.
-Cem is at $(-2, -2)$.
+*   Can is at $(0, 0)$.
+*   Cem is at $(-2, -2)$.
 
-The vector from Can to Cem is $(-2 - 0, -2 - 0) = (-2, -2)$.
-A negative $x$ component indicates West.
-A negative $y$ component indicates South.
-Therefore, Cem is to the Southwest of Can.
+The vector from Can to Cem is $(-2, -2)$.
+*   The x-coordinate is negative (West).
+*   The y-coordinate is negative (South).
+*   Since the magnitudes are equal, the direction is exactly Southwest.
 
 Answer: southwest"
 S017,qwen3.8-27b,en,4,north,north,True,True,"Let's assign coordinates to the people on the grid. Let Deniz be at the origin $(0,0)$.
@@ -844,29 +839,21 @@ S037,qwen3.8-27b,en,8,northeast,northeast,True,True,"Let's assign coordinates to
 North is $+y$, East is $+x$.
 
 1.  **Ayşe**: $(0,0)$
-2.  **Ali** stands immediately northwest of Ayşe.
-    Northwest means $x-1, y+1$.
+2.  **Ali**: Immediately northwest of Ayşe. Northwest means $x-1, y+1$.
     Ali: $(-1, 1)$
-3.  **Mert** stands immediately north of Ali.
-    North means $x, y+1$.
+3.  **Mert**: Immediately north of Ali. North means $x, y+1$.
     Mert: $(-1, 2)$
-4.  **Ece** stands immediately east of Mert.
-    East means $x+1, y$.
+4.  **Ece**: Immediately east of Mert. East means $x+1, y$.
     Ece: $(0, 2)$
-5.  **Emre** stands immediately east of Ece.
-    East means $x+1, y$.
+5.  **Emre**: Immediately east of Ece. East means $x+1, y$.
     Emre: $(1, 2)$
-6.  **Burak** stands immediately northwest of Emre.
-    Northwest means $x-1, y+1$.
+6.  **Burak**: Immediately northwest of Emre. Northwest means $x-1, y+1$.
     Burak: $(0, 3)$
-7.  **Deniz** stands immediately east of Burak.
-    East means $x+1, y$.
+7.  **Deniz**: Immediately east of Burak. East means $x+1, y$.
     Deniz: $(1, 3)$
-8.  **Elif** stands immediately east of Deniz.
-    East means $x+1, y$.
+8.  **Elif**: Immediately east of Deniz. East means $x+1, y$.
     Elif: $(2, 3)$
-9.  **Can** stands immediately east of Elif.
-    East means $x+1, y$.
+9.  **Can**: Immediately east of Elif. East means $x+1, y$.
     Can: $(3, 3)$
 
 Now, we determine the direction of Can $(3,3)$ from Ayşe $(0,0)$.
@@ -876,7 +863,42 @@ The change in $y$ is $3 - 0 = +3$ (North).
 Since Can is both East and North of Ayşe by equal amounts, the direction is Northeast.
 
 Answer: northeast"
-S038,qwen3.8-27b,en,8,northwest,northeast,True,False,Answer: northeast
+S038,qwen3.8-27b,en,8,northwest,northwest,True,True,"Let's assign coordinates to each person, starting with Cem at (0, 0).
+North is +y, East is +x.
+
+1.  **Cem**: (0, 0)
+2.  **Can** stands immediately southwest of Cem.
+    Southwest means x-1, y-1.
+    Can: (-1, -1)
+3.  **Ece** stands immediately southwest of Can.
+    Ece: (-1-1, -1-1) = (-2, -2)
+4.  **Emre** stands immediately northwest of Ece.
+    Northwest means x-1, y+1.
+    Emre: (-2-1, -2+1) = (-3, -1)
+5.  **Ali** stands immediately northwest of Emre.
+    Ali: (-3-1, -1+1) = (-4, 0)
+6.  **Burak** stands immediately north of Ali.
+    North means x, y+1.
+    Burak: (-4, 0+1) = (-4, 1)
+7.  **Ayşe** stands immediately southeast of Burak.
+    Southeast means x+1, y-1.
+    Ayşe: (-4+1, 1-1) = (-3, 0)
+8.  **Selin** stands immediately north of Ayşe.
+    Selin: (-3, 0+1) = (-3, 1)
+9.  **Deniz** stands immediately northeast of Selin.
+    Northeast means x+1, y+1.
+    Deniz: (-3+1, 1+1) = (-2, 2)
+
+Now we determine the direction of Deniz from Cem.
+Cem is at (0, 0).
+Deniz is at (-2, 2).
+
+The vector from Cem to Deniz is (-2, 2).
+The x-coordinate is negative (West).
+The y-coordinate is positive (North).
+Therefore, Deniz is to the **northwest** of Cem.
+
+Answer: northwest"
 S039,qwen3.8-27b,en,8,southeast,southeast,True,True,"Let's assign coordinates to each person, starting with Can at $(0,0)$.
 North is $+y$, East is $+x$.
 
@@ -949,24 +971,7 @@ The vector from Emre to Ali is $(-3, -3)$.
 Since the x-coordinate is negative (West) and the y-coordinate is negative (South), the direction is Southwest.
 
 Answer: southwest"
-S041,qwen3.8-27b,en,9,north,north,True,True,"Let's assign coordinates to each person, starting with Elif at $(0,0)$.
-1.  **Elif**: $(0,0)$
-2.  **Deniz** is immediately east of Elif: $(1,0)$
-3.  **Selin** is immediately north of Deniz: $(1,1)$
-4.  **Ayşe** is immediately north of Selin: $(1,2)$
-5.  **Cem** is immediately west of Ayşe: $(0,2)$
-6.  **Ece** is immediately northwest of Cem: $(-1,3)$
-7.  **Zeynep** is immediately northwest of Ece: $(-2,4)$
-8.  **Burak** is immediately north of Zeynep: $(-2,5)$
-9.  **Mert** is immediately east of Burak: $(-1,5)$
-10. **Ali** is immediately southeast of Mert: $(0,4)$
-
-Now, we determine the direction of Ali $(0,4)$ from Elif $(0,0)$.
-The change in x-coordinate is $0 - 0 = 0$.
-The change in y-coordinate is $4 - 0 = 4$.
-Since the x-coordinate is the same and the y-coordinate is positive (north), Ali is directly north of Elif.
-
-Answer: north"
+S041,qwen3.8-27b,en,9,north,northeast,True,False,Answer: northeast
 S042,qwen3.8-27b,en,9,south,south,True,True,"Let's assign coordinates to each person, starting with Burak at $(0, 0)$.
 North is $+y$, South is $-y$, East is $+x$, West is $-x$.
 
@@ -1076,7 +1081,7 @@ Now we determine the direction of Burak $(3,3)$ from Deniz $(0,0)$.
 The change in $x$ is $3 - 0 = 3$ (East).
 The change in $y$ is $3 - 0 = 3$ (North).
 
-Since the displacement is equal in the positive x and positive y directions, Burak is to the **northeast** of Deniz.
+Since the displacement is equal in the East and North directions, Burak is to the **northeast** of Deniz.
 
 Answer: northeast"
 S046,qwen3.8-27b,en,10,northwest,southeast,True,False,Answer: southeast
@@ -1084,7 +1089,7 @@ S047,qwen3.8-27b,en,10,southeast,southeast,True,True,Answer: southeast
 S048,qwen3.8-27b,en,10,southwest,southwest,True,True,"Let's assign coordinates to each person, starting with Zeynep at $(0,0)$.
 North is $+y$, East is $+x$.
 
-1.  **Zeynep**: $(0, 0)$
+1.  **Zeynep**: $(0,0)$
 2.  **Elif** stands immediately northwest of Zeynep.
     Northwest means $x-1, y+1$.
     Elif: $(-1, 1)$
@@ -1117,7 +1122,7 @@ North is $+y$, East is $+x$.
     Ali: $(-3, -3)$
 
 Now we determine the direction of Ali from Zeynep.
-Zeynep is at $(0, 0)$.
+Zeynep is at $(0,0)$.
 Ali is at $(-3, -3)$.
 
 The change in $x$ is $-3$ (West).

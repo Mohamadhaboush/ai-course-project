@@ -1,0 +1,58 @@
+{
+  "accuracy": {
+    "gpt-oss-120b|tr": {
+      "correct": 10,
+      "total": 10,
+      "invalid": 0
+    },
+    "gpt-oss-120b|en": {
+      "correct": 10,
+      "total": 10,
+      "invalid": 0
+    },
+    "gpt-oss-20b|tr": {
+      "correct": 9,
+      "total": 10,
+      "invalid": 0
+    },
+    "gpt-oss-20b|en": {
+      "correct": 10,
+      "total": 10,
+      "invalid": 0
+    },
+    "qwen3.8-27b|tr": {
+      "correct": 6,
+      "total": 10,
+      "invalid": 0
+    },
+    "qwen3.8-27b|en": {
+      "correct": 8,
+      "total": 10,
+      "invalid": 0
+    }
+  },
+  "flips": {
+    "gpt-oss-120b": {
+      "only_tr": [],
+      "only_en": []
+    },
+    "gpt-oss-20b": {
+      "only_tr": [],
+      "only_en": [
+        "S041"
+      ]
+    },
+    "qwen3.8-27b": {
+      "only_tr": [],
+      "only_en": [
+        "S011",
+        "S026"
+      ]
+    }
+  },
+  "majority_baseline": {
+    "label": "north",
+    "count": 2,
+    "total": 10
+  }
+}

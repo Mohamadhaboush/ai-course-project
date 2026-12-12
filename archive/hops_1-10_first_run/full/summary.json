@@ -1,0 +1,85 @@
+{
+  "accuracy": {
+    "gpt-oss-120b|tr": {
+      "correct": 50,
+      "total": 50,
+      "invalid": 0
+    },
+    "gpt-oss-120b|en": {
+      "correct": 50,
+      "total": 50,
+      "invalid": 0
+    },
+    "gpt-oss-20b|tr": {
+      "correct": 44,
+      "total": 50,
+      "invalid": 0
+    },
+    "gpt-oss-20b|en": {
+      "correct": 50,
+      "total": 50,
+      "invalid": 0
+    },
+    "qwen3.8-27b|tr": {
+      "correct": 24,
+      "total": 50,
+      "invalid": 0
+    },
+    "qwen3.8-27b|en": {
+      "correct": 45,
+      "total": 50,
+      "invalid": 0
+    }
+  },
+  "flips": {
+    "gpt-oss-120b": {
+      "only_tr": [],
+      "only_en": []
+    },
+    "gpt-oss-20b": {
+      "only_tr": [],
+      "only_en": [
+        "S029",
+        "S032",
+        "S034",
+        "S040",
+        "S041",
+        "S045"
+      ]
+    },
+    "qwen3.8-27b": {
+      "only_tr": [
+        "S034"
+      ],
+      "only_en": [
+        "S007",
+        "S011",
+        "S012",
+        "S014",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S022",
+        "S023",
+        "S026",
+        "S027",
+        "S028",
+        "S030",
+        "S032",
+        "S033",
+        "S035",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S048"
+      ]
+    }
+  },
+  "majority_baseline": {
+    "label": "north",
+    "count": 7,
+    "total": 50
+  }
+}
